@@ -1,0 +1,1720 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>考研408真题每日精练 · 第 05 期（2026-11-24）· 2019 年卷</title>
+<style>
+  :root{
+    --ink:#151a23; --sub:#5b6675; --faint:#8b95a3;
+    --line:#e3e7ef; --line2:#eef1f6;
+    --bg:#ffffff; --soft:#f8fafc; --soft2:#f4f7fb;
+    --ds:#1d4ed8; --ds-bg:#eef3ff;
+    --co:#6d28d9; --co-bg:#f3eefe;
+    --os:#b45309; --os-bg:#fdf4e7;
+    --net:#0f766e; --net-bg:#e9f6f4;
+    --ok:#15803d; --warn:#b45309; --danger:#b91c1c;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    font-size:15.5px; line-height:1.85; letter-spacing:.01em;
+  }
+  .wrap{max-width:920px; margin:0 auto; padding:0 28px 90px}
+
+  header.top{padding:52px 0 30px; border-bottom:2px solid var(--ink)}
+  .kicker{font-size:12.5px; letter-spacing:.22em; color:var(--sub); margin-bottom:14px}
+  h1{font-size:31px; line-height:1.35; margin:0 0 12px; letter-spacing:-.01em; font-weight:700}
+  h1 small{display:block; font-size:16px; font-weight:400; color:var(--sub); margin-top:8px; letter-spacing:0}
+  .statrow{display:flex; flex-wrap:wrap; gap:10px; margin-top:24px}
+  .stat{border:1px solid var(--line); border-radius:8px; padding:9px 14px; background:var(--soft)}
+  .stat b{font-size:18px; font-variant-numeric:tabular-nums}
+  .stat span{font-size:12.5px; color:var(--sub); margin-left:6px}
+
+  h2.sec{
+    font-size:20px; margin:52px 0 6px; padding-bottom:9px;
+    border-bottom:1px solid var(--line); letter-spacing:-.005em;
+  }
+  h2.sec .idx{color:var(--faint); font-weight:500; margin-right:10px; font-variant-numeric:tabular-nums}
+  .secnote{color:var(--sub); font-size:13.5px; margin:10px 0 22px; line-height:1.75}
+
+  .card{
+    border:1px solid var(--line); border-radius:12px; background:#fff;
+    margin:0 0 26px; overflow:hidden;
+    box-shadow:0 1px 2px rgba(18,26,40,.04);
+  }
+  .card-head{
+    padding:18px 24px 16px; border-bottom:1px solid var(--line2);
+    display:flex; gap:16px; align-items:flex-start; background:var(--soft);
+  }
+  .qnum{
+    flex:0 0 auto; width:40px; height:40px; border-radius:9px;
+    display:flex; align-items:center; justify-content:center;
+    font-size:16px; font-weight:700; color:#fff; font-variant-numeric:tabular-nums;
+    margin-top:2px;
+  }
+  .card-head .t{flex:1; min-width:0}
+  .card-head h3{font-size:17px; margin:0 0 7px; line-height:1.5; font-weight:650}
+  .tags{display:flex; flex-wrap:wrap; gap:6px}
+  .tag{
+    font-size:11.5px; line-height:1.6; padding:1px 8px; border-radius:999px;
+    border:1px solid var(--line); background:#fff; color:var(--sub); white-space:nowrap;
+  }
+  .tag.y{background:#fff; color:var(--ink); border-color:#cfd6e2; font-weight:600; font-variant-numeric:tabular-nums}
+  .tag.type{background:#fff; color:var(--ink); border-color:#cfd6e2}
+  .tag.ds{background:var(--ds-bg); border-color:#c9d8ff; color:var(--ds)}
+  .tag.co{background:var(--co-bg); border-color:#ddd0fb; color:var(--co)}
+  .tag.os{background:var(--os-bg); border-color:#f3ddba; color:var(--os)}
+  .tag.net{background:var(--net-bg); border-color:#bfe4df; color:var(--net)}
+  .tag.c-hi{background:#ecfdf3; border-color:#b7e6c8; color:#15803d}
+  .tag.c-mid{background:#fff8ec; border-color:#f0d6a8; color:#94600a}
+  .card-body{padding:22px 24px 24px}
+
+  .blk{margin:0 0 20px}
+  .blk:last-child{margin-bottom:0}
+  .lbl{
+    display:inline-block; font-size:11.5px; letter-spacing:.14em; color:var(--sub);
+    font-weight:600; margin-bottom:7px;
+  }
+  .lbl::before{content:""; display:inline-block; width:3px; height:11px; background:currentColor; margin-right:7px; vertical-align:-1px; border-radius:1px}
+  .blk p{margin:0 0 9px}
+  .blk p:last-child{margin-bottom:0}
+  .stem{background:var(--soft2); border-radius:9px; padding:16px 18px; font-size:15px}
+  .stem p{margin:0 0 8px}
+  .stem .ask{margin-top:10px; padding-top:10px; border-top:1px dashed #d8dfea; color:var(--sub); font-size:14.5px}
+
+  .ans{
+    border-left:3px solid var(--ok); background:#f5fdf8; border-radius:0 8px 8px 0;
+    padding:13px 17px; margin:0 0 20px; font-weight:600;
+  }
+  .ans .k{color:var(--ok); font-weight:700}
+  .ans p{margin:0 0 6px}
+  .ans p:last-child{margin-bottom:0}
+
+  ul.tight,ol.tight{margin:0; padding-left:22px}
+  ul.tight li,ol.tight li{margin:0 0 7px}
+  ul.tight li:last-child,ol.tight li:last-child{margin-bottom:0}
+  ul.pit{list-style:none; padding-left:0}
+  ul.pit li{position:relative; padding-left:22px; margin-bottom:8px}
+  ul.pit li::before{
+    content:"!"; position:absolute; left:0; top:1px; width:15px; height:15px; border-radius:50%;
+    background:#fdecec; color:var(--danger); font-size:11px; font-weight:700; line-height:15px; text-align:center;
+  }
+  ul.pit li b{color:var(--danger)}
+
+  ol.steps{list-style:none; counter-reset:s; padding-left:0; margin:0}
+  ol.steps li{position:relative; padding-left:27px; margin-bottom:9px}
+  ol.steps li::before{
+    counter-increment:s; content:counter(s);
+    position:absolute; left:0; top:3px; width:18px; height:18px; border-radius:50%;
+    background:#eef1f6; color:#4b5563; font-size:11px; font-weight:700; line-height:18px; text-align:center;
+  }
+
+  code{
+    font-family:"JetBrains Mono",Consolas,Menlo,monospace; font-size:13.5px;
+    background:#eef1f6; padding:1px 5px; border-radius:4px;
+  }
+  pre{
+    margin:8px 0 0; background:#f6f8fb; border:1px solid #e6ebf3; border-left:3px solid var(--line);
+    border-radius:0 8px 8px 0; padding:14px 16px; overflow-x:auto;
+    font-family:"JetBrains Mono",Consolas,Menlo,monospace; font-size:13px; line-height:1.72;
+  }
+  pre code{background:none; padding:0; font-size:inherit}
+  pre .cm{color:#7b8794}
+
+  .teach{border-top:1px solid var(--line2); padding-top:16px; margin-top:4px}
+  .teach .lbl{color:var(--faint)}
+  .teach p{margin:0 0 10px}
+  .analogy{
+    background:#fbfaf6; border:1px dashed #e2dcc8; border-radius:8px;
+    padding:11px 15px; font-size:14.2px; color:#574f39; margin:10px 0;
+  }
+  .analogy b{color:#3f3826}
+
+  table.tb{width:100%; border-collapse:collapse; font-size:14px; margin:10px 0}
+  table.tb th,table.tb td{border:1px solid var(--line); padding:7px 11px; text-align:left; vertical-align:top}
+  table.tb th{background:var(--soft); font-weight:600; font-size:13px; color:var(--sub)}
+  table.tb td.num,table.tb th.num{text-align:right; font-variant-numeric:tabular-nums; white-space:nowrap}
+  table.tb td.c,table.tb th.c{text-align:center}
+  table.tb.mono td,table.tb.mono th{font-family:"JetBrains Mono",Consolas,monospace; font-size:13px}
+  table.tb.small td,table.tb.small th{font-size:13.2px; padding:6px 9px}
+  #pittb td:first-child{white-space:nowrap}
+  #qlist td:nth-child(3),#qlist th:nth-child(3),#qlist td:nth-child(4),#qlist th:nth-child(4){white-space:nowrap}
+  #qlist td:nth-child(2){white-space:nowrap}
+  #pittb th:nth-child(3){width:auto}
+
+  .bits{display:flex; border-radius:7px; overflow:hidden; border:1px solid var(--line); margin:12px 0 4px}
+  .bits > div{
+    padding:8px 6px; font-size:12px; text-align:center; border-right:1px solid #fff;
+    line-height:1.5; color:#fff; font-weight:600;
+  }
+  .bits > div:last-child{border-right:0}
+  .bits small{display:block; font-weight:400; opacity:.85; font-size:11px}
+  .b1{background:#3b5b9a}.b2{background:#5f7fb8}.b3{background:#8aa2c9}
+  .b4{background:#2f7d74}.b5{background:#4f9d93}.b6{background:#7cbcb2}
+  .bits-cap{font-size:12.5px; color:var(--sub); margin-bottom:16px}
+
+  figure.dia{margin:16px 0 6px}
+  figure.dia svg{display:block; width:100%; height:auto; max-width:100%}
+  figcaption{font-size:12.8px; color:var(--sub); margin-top:8px; text-align:center; line-height:1.7}
+
+  .toc{background:var(--soft); border:1px solid var(--line); border-radius:10px; padding:18px 22px; margin:22px 0 0}
+  .toc h4{margin:0 0 10px; font-size:13px; letter-spacing:.14em; color:var(--sub)}
+  .toc ol{margin:0; padding-left:20px; font-size:14px; columns:2; column-gap:34px}
+  .toc li{margin-bottom:5px; break-inside:avoid}
+  .toc a{color:var(--ink); text-decoration:none; border-bottom:1px solid #d6dde8}
+  .toc a:hover{border-bottom-color:var(--ink)}
+
+  .box{border:1px solid var(--line); border-radius:10px; padding:18px 22px; background:var(--soft); margin:16px 0}
+  .box.warn{background:#fffaf2; border-color:#f0dcbd}
+  .box.chain{background:#f7f9ff; border-color:#ccd8f2}
+  .box h4{margin:0 0 10px; font-size:15px}
+  .box p:last-child{margin-bottom:0}
+  .box p{margin:0 0 9px}
+
+  .legend{display:flex; flex-wrap:wrap; gap:14px; font-size:13px; color:var(--sub); margin-top:14px}
+  .legend i{display:inline-block; width:10px; height:10px; border-radius:2px; margin-right:6px}
+
+  footer.end{margin-top:56px; padding-top:22px; border-top:1px solid var(--line); font-size:13px; color:var(--sub); line-height:1.8}
+
+  @media (max-width:640px){
+    .wrap{padding:0 16px 70px}
+    h1{font-size:24px}
+    .toc ol{columns:1}
+    .card-head{padding:15px 16px 14px; gap:12px}
+    .card-body{padding:18px 16px 20px}
+    body{font-size:15px}
+    table.tb{font-size:13px}
+  }
+  @page{size:A4; margin:15mm 14mm}
+  @media print{
+    body{font-size:11.5pt}
+    .card{break-inside:auto; box-shadow:none}
+    .card-head{break-after:avoid}
+    .toc{break-after:page}
+    pre{white-space:pre-wrap}
+  }
+
+  table.tb.code td,table.tb.code th{font-family:"JetBrains Mono",Consolas,Menlo,monospace;font-size:12.3px;line-height:1.62}
+  table.tb.code th{font-family:"PingFang SC","Microsoft YaHei",sans-serif;font-size:11.5px;white-space:nowrap}
+  table.tb.code th:nth-child(1){width:46px}
+  table.tb.code th:nth-child(2){width:98px}
+  table.tb.code th:nth-child(3){width:134px}
+  table.tb.code td.ln{color:#98a2b3;text-align:right;width:40px;font-size:11.5px}
+  table.tb.code td:nth-child(2),table.tb.code td:nth-child(3){white-space:nowrap}
+  #qlist th,#pittb th{white-space:nowrap}
+  #qlist th:nth-child(1){width:34px}
+  #qlist th:nth-child(5){width:100px}
+  #qlist th:nth-child(6){width:52px}
+  #qlist th:nth-child(8){width:56px}
+  #qlist td:nth-child(5){white-space:nowrap}
+  #pittb th:nth-child(1){width:52px}
+  #anstb th:nth-child(1){width:32px}
+  #anstb th:nth-child(2){width:104px}
+  #anstb th:nth-child(3){width:44%}
+  @media print{ footer.end{break-inside:avoid} .toc{break-after:auto} }
+
+/* === 站点补丁：返回目录 + 窄屏表格横向滚动 === */
+.site-back{position:fixed; left:16px; bottom:16px; z-index:99999; opacity:.8;
+  font-family:ui-sans-serif,system-ui,"Microsoft YaHei",sans-serif;
+  font-size:13px; line-height:1; padding:10px 15px; border-radius:999px;
+  background:rgba(31,41,55,.85); color:#fff; text-decoration:none;
+  box-shadow:0 4px 16px rgba(0,0,0,.22); transition:opacity .16s ease, background .16s ease;}
+.site-back:hover{opacity:1; background:#b91c1c;}
+@media (max-width:760px){
+  .site-back{opacity:.48; font-size:12px; padding:8px 12px; left:10px; bottom:10px;}
+  table{display:block; width:100%; overflow-x:auto; -webkit-overflow-scrolling:touch;}
+  th,td{white-space:nowrap;}
+}
+@media print{.site-back{display:none;}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="top">
+  <div class="kicker">考研 408 · 计算机学科专业基础综合</div>
+  <h1>真题每日精练 <small>第 05 期 · 2026 年 11 月 24 日（周二）· 13 题：7 道大题 + 6 道单选</small></h1>
+  <div class="statrow">
+    <div class="stat"><b>13</b><span>题</span></div>
+    <div class="stat"><b>7</b><span>大题</span></div>
+    <div class="stat"><b>6</b><span>单选</span></div>
+    <div class="stat"><b>82</b><span>分值</span></div>
+    <div class="stat"><b>2019 全卷</b><span>覆盖</span></div>
+  </div>
+</header>
+
+<div class="secnote" style="margin-top:26px">
+  <b>先说一句：今天这是第二组。</b>同日的<b>第 04 期</b>已经把 2018 年整卷（41–47 加 7 道单选）解剖完了，那一组偏「虚存 + Cache + 子网」的硬骨头。这一组换一张卷子——<b>2019 年</b>，因为 2019 卷的大题结构很特别：<b>45 题 16 分</b>一道题就把「递归的机器级实现、相对寻址、端序、整数溢出、OF 标志」五件事串成一条链，<b>46 题 7 分</b>紧接着用同一段代码考分页和 Cache；<b>41、42 两题</b>一道考链表重排、一道考「只增不减还能 O(1) 复用」的队列设计。这四道题放在一起，正好把「数据结构里的空间换时间」和「组成原理里的地址翻译」两条线各走通一遍。
+  另外三题补的是前四期的空白：<b>散列表查找失败的 ASL</b>、<b>快排「第几趟」怎么数</b>、<b>LRU 的缺页和置换不是一回事</b>、<b>死锁的预防／避免／检测三者别混</b>、<b>滑动窗口的窗口和为什么不能随便取</b>、<b>VLSM 变长划分</b>。
+  共 13 题：数据结构 4（2 大题 + 2 单选）、组成原理 2（2 大题）、操作系统 4（2 + 2）、网络 3（1 + 2）。
+</div>
+
+<div class="box warn" style="margin-top:22px">
+  <h4>三件必须先讲清楚的事：口径、弃题、以及哪里可能和你的答案不一样</h4>
+  <p><b>① 有两道很典型的题我<span style="color:#b45309">主动弃用</span>了，原因写在文末「存疑核校」里。</b>一是 2019 第 27 题（二级反馈队列求平均等待时间）：按题干逐句推演得到 <b>15 ms</b>，而多个流传答案表给的是 <b>25 ms</b>，两者对不上，我不愿意把没核清的东西塞进「真题精练」；二是第 36 题（CSMA/CD 最小帧长）：题干「10 Mb/s + 128 B」代进公式得 2τ = 102.4 μs、τ = 51.2 μs，四个选项里没有这个数，说明题干或选项在流传过程中被改过。这两题的考点我都用自编数据补在「考点串讲」里，并明确标注「非真题」。</p>
+  <p><b>② 2019 卷的综合题科目顺序和 2018 卷不一样。</b>2018 是「41 数据、42 数据、43 组成、44 组成、45 OS、46 OS、47 网络」的味道，2019 则是 <b>41/42 数据结构 → 43/44 操作系统 → 45/46 组成原理 → 47 网络</b>。凡是按「41 数据、43 组成、45 OS」的固定印象去背题号的，换一年就会错位。本文每题都标了真实科目，题号以原卷为准。</p>
+  <p style="margin:0"><b>③ 45 题的机器级代码是原卷照录的。</b>行号、虚拟地址、机器码、汇编指令四列都按原卷排版重打了一遍，其中 <code>E8 D6 FF FF FF</code> 这一串是本题第 ⑶ 问「大端还是小端」的唯一证据——机器码里 <code>D6</code> 排在最前，而它代表的是 −42 的最低字节，所以是小端。这个自洽关系反过来也验证了偏移量算得对。</p>
+</div>
+
+<h2 class="sec" id="list"><span class="idx">01</span>今日题目清单</h2>
+<div class="secnote">「置信度」只标两种：<b>高</b>＝题干与答案都能和原卷或可自行验算的推导对上；<b>中</b>＝答案方向确定，但某一小问的官方表述在不同资料间有差异，文末逐条说明。</div>
+
+<table class="tb small" id="qlist" style="table-layout:auto">
+  <thead>
+    <tr><th>#</th><th>年份</th><th>题号</th><th>题型</th><th>科目</th><th>分值</th><th>考点</th><th>置信度</th></tr>
+  </thead>
+  <tbody>
+    <tr><td class="num">1</td><td>2019</td><td>第 41 题</td><td>算法设计</td><td>数据结构</td><td class="num">13</td><td>单链表找中点 + 原地逆置 + 交替合并</td><td>高</td></tr>
+    <tr><td class="num">2</td><td>2019</td><td>第 42 题</td><td>结构设计</td><td>数据结构</td><td class="num">10</td><td>循环链式队列，空间只增不减且 O(1)</td><td>高</td></tr>
+    <tr><td class="num">3</td><td>2019</td><td>第 43 题</td><td>PV 设计</td><td>操作系统</td><td class="num">8</td><td>哲学家进餐 + 碗的限流</td><td>高</td></tr>
+    <tr><td class="num">4</td><td>2019</td><td>第 44 题</td><td>计算题</td><td>操作系统</td><td class="num">7</td><td>磁盘容量、SSTF、簇号转物理地址</td><td>高</td></tr>
+    <tr><td class="num">5</td><td>2019</td><td>第 45 题</td><td>综合分析</td><td>组成原理</td><td class="num">16</td><td>递归机器级代码、相对寻址、端序、溢出</td><td>中</td></tr>
+    <tr><td class="num">6</td><td>2019</td><td>第 46 题</td><td>计算题</td><td>组成原理</td><td class="num">7</td><td>分页同页判断、Cache 地址划分与组号</td><td>高</td></tr>
+    <tr><td class="num">7</td><td>2019</td><td>第 47 题</td><td>综合应用</td><td>计算机网络</td><td class="num">9</td><td>设备选型、接口 IP、NAT、广播域</td><td>高</td></tr>
+    <tr><td class="num">8</td><td>2019</td><td>第 8 题</td><td>单选</td><td>数据结构</td><td class="num">2</td><td>线性探查散列表查找失败 ASL</td><td>高</td></tr>
+    <tr><td class="num">9</td><td>2019</td><td>第 10 题</td><td>单选</td><td>数据结构</td><td class="num">2</td><td>快速排序「第二趟」结果的判定</td><td>高</td></tr>
+    <tr><td class="num">10</td><td>2019</td><td>第 29 题</td><td>单选</td><td>操作系统</td><td class="num">2</td><td>LRU 局部置换的置换次数</td><td>高</td></tr>
+    <tr><td class="num">11</td><td>2019</td><td>第 30 题</td><td>单选</td><td>操作系统</td><td class="num">2</td><td>死锁的预防／避免／检测／解除</td><td>高</td></tr>
+    <tr><td class="num">12</td><td>2019</td><td>第 35 题</td><td>单选</td><td>计算机网络</td><td class="num">2</td><td>滑动窗口 W<sub>T</sub> + W<sub>R</sub> ≤ 2<sup>n</sup></td><td>高</td></tr>
+    <tr><td class="num">13</td><td>2019</td><td>第 37 题</td><td>单选</td><td>计算机网络</td><td class="num">2</td><td>VLSM 变长划分，最小子网容量</td><td>高</td></tr>
+  </tbody>
+</table>
+
+<div class="toc">
+  <h4>目录</h4>
+  <ol>
+    <li><a href="#q1">41 链表重排</a></li>
+    <li><a href="#q2">42 只增不减的队列</a></li>
+    <li><a href="#q3">43 哲学家与碗</a></li>
+    <li><a href="#q4">44 磁盘与 SSTF</a></li>
+    <li><a href="#q5">45 一条 call 指令的五层审问</a></li>
+    <li><a href="#q6">46 同一段代码的分页与 Cache</a></li>
+    <li><a href="#q7">47 三台设备、四个地址</a></li>
+    <li><a href="#q8">8 散列表失败 ASL</a></li>
+    <li><a href="#q9">10 快排第二趟</a></li>
+    <li><a href="#q10">29 LRU 置换次数</a></li>
+    <li><a href="#q11">30 死锁四问</a></li>
+    <li><a href="#q12">35 滑动窗口上限</a></li>
+    <li><a href="#q13">37 切成五个子网</a></li>
+    <li><a href="#s1">考点串讲：四条主线</a></li>
+    <li><a href="#s2">易错总结</a></li>
+    <li><a href="#s3">答案速览</a></li>
+    <li><a href="#s4">存疑核校</a></li>
+  </ol>
+</div>
+
+<h2 class="sec" id="detail"><span class="idx">02</span>逐题解析</h2>
+
+<!-- ============ Q1 ============ -->
+<article class="card" id="q1">
+  <div class="card-head">
+    <div class="qnum" style="background:#1d4ed8">1</div>
+    <div class="t">
+      <h3>单链表重排：a<sub>1</sub>,a<sub>n</sub>,a<sub>2</sub>,a<sub>n−1</sub>,…</h3>
+      <div class="tags"><span class="tag y">2019</span><span class="tag">第 41 题</span><span class="tag type">算法设计 13 分</span><span class="tag ds">数据结构</span><span class="tag c-hi">置信度 高</span></div>
+    </div>
+  </div>
+  <div class="card-body">
+    <div class="blk"><span class="lbl">题目</span>
+      <div class="stem">
+        <p>设线性表 L=(a<sub>1</sub>, a<sub>2</sub>, …, a<sub>n−2</sub>, a<sub>n−1</sub>, a<sub>n</sub>) 采用<b>带头结点</b>的单链表保存，结点定义为 <code>typedef struct node{ int data; struct node *next; } NODE;</code>。</p>
+        <p>请设计一个<b>空间复杂度为 O(1)</b> 且时间上尽可能高效的算法，重新排列 L 中的各结点，得到 L′=(a<sub>1</sub>, a<sub>n</sub>, a<sub>2</sub>, a<sub>n−1</sub>, a<sub>3</sub>, a<sub>n−2</sub>, …)。</p>
+        <p class="ask">(1) 给出算法的基本设计思想；(2) 用 C 或 C++ 描述算法，关键处给注释；(3) 说明时间复杂度。</p>
+      </div>
+    </div>
+
+    <div class="ans">
+      <p><span class="k">答案</span>　① 双指针找中点 → ② 后半段原地逆置 → ③ 前后两段交替插入。时间复杂度 <b>O(n)</b>，空间复杂度 <b>O(1)</b>。</p>
+    </div>
+
+    <div class="blk"><span class="lbl">解题思路</span>
+      <p>先想最笨的做法：每次从链表头取一个、再从链表尾取一个。取头是 O(1)，<b>取尾要走到最后，是 O(n)</b>，总共 O(n²)。题目说「时间上尽可能高效」，就把这条路堵死了。</p>
+      <p>关键转折：<b>如果后半段是倒着接的，那么「取尾」就变成了「取头」</b>。所以先把 L 从中间劈开，把后半段原地逆置（逆置只需三个指针，不用额外空间），再像拉链一样一左一右交错合并。三步都是线性扫描，合起来还是 O(n)。</p>
+    </div>
+
+    <figure class="dia">
+      <svg id="fig1" viewBox="0 0 680 330" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <marker id="ar1" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto">
+            <path d="M0,0 L6,3 L0,6 z" fill="#5b6675"/>
+          </marker>
+        </defs>
+        <style>
+          #fig1 .cap{font-family:"PingFang SC","Microsoft YaHei",sans-serif;font-size:12.5px;fill:#5b6675}
+          #fig1 .bt{font-family:"PingFang SC","Microsoft YaHei",sans-serif;font-size:12.5px;fill:#151a23}
+          #fig1 .note{font-family:"PingFang SC","Microsoft YaHei",sans-serif;font-size:12px;fill:#15803d}
+        </style>
+        <text class="cap" x="100" y="16">① 找中点：p 走 1 步、q 走 2 步，q 到尾时 p 正好在中间</text>
+        <rect x="100" y="24" width="46" height="32" rx="6" fill="#f2f4f8" stroke="#8b95a3" stroke-width="1.3"/>
+        <text class="bt" x="123" y="45" text-anchor="middle">h</text>
+        <rect x="160" y="24" width="46" height="32" rx="6" fill="#eef3ff" stroke="#3b5b9a" stroke-width="1.3"/>
+        <text class="bt" x="183" y="45" text-anchor="middle">a1</text>
+        <rect x="220" y="24" width="46" height="32" rx="6" fill="#eef3ff" stroke="#3b5b9a" stroke-width="1.3"/>
+        <text class="bt" x="243" y="45" text-anchor="middle">a2</text>
+        <rect x="280" y="24" width="46" height="32" rx="6" fill="#fdf4e7" stroke="#b45309" stroke-width="1.6"/>
+        <text class="bt" x="303" y="45" text-anchor="middle">a3</text>
+        <rect x="340" y="24" width="46" height="32" rx="6" fill="#eef3ff" stroke="#3b5b9a" stroke-width="1.3"/>
+        <text class="bt" x="363" y="45" text-anchor="middle">a4</text>
+        <rect x="400" y="24" width="46" height="32" rx="6" fill="#eef3ff" stroke="#3b5b9a" stroke-width="1.3"/>
+        <text class="bt" x="423" y="45" text-anchor="middle">a5</text>
+        <line x1="146" y1="40" x2="158" y2="40" stroke="#5b6675" stroke-width="1.4" marker-end="url(#ar1)"/>
+        <line x1="206" y1="40" x2="218" y2="40" stroke="#5b6675" stroke-width="1.4" marker-end="url(#ar1)"/>
+        <line x1="266" y1="40" x2="278" y2="40" stroke="#5b6675" stroke-width="1.4" marker-end="url(#ar1)"/>
+        <line x1="326" y1="40" x2="338" y2="40" stroke="#5b6675" stroke-width="1.4" marker-end="url(#ar1)"/>
+        <line x1="386" y1="40" x2="398" y2="40" stroke="#5b6675" stroke-width="1.4" marker-end="url(#ar1)"/>
+
+        <text class="cap" x="100" y="110">② 断开中点，后半段原地逆置（头插法，只用 3 个指针）</text>
+        <rect x="100" y="118" width="46" height="32" rx="6" fill="#f2f4f8" stroke="#8b95a3" stroke-width="1.3"/>
+        <text class="bt" x="123" y="139" text-anchor="middle">h</text>
+        <rect x="160" y="118" width="46" height="32" rx="6" fill="#eef3ff" stroke="#3b5b9a" stroke-width="1.3"/>
+        <text class="bt" x="183" y="139" text-anchor="middle">a1</text>
+        <rect x="220" y="118" width="46" height="32" rx="6" fill="#eef3ff" stroke="#3b5b9a" stroke-width="1.3"/>
+        <text class="bt" x="243" y="139" text-anchor="middle">a2</text>
+        <rect x="280" y="118" width="46" height="32" rx="6" fill="#fdf4e7" stroke="#b45309" stroke-width="1.6"/>
+        <text class="bt" x="303" y="139" text-anchor="middle">a3</text>
+        <rect x="400" y="118" width="46" height="32" rx="6" fill="#f3eefe" stroke="#6d28d9" stroke-width="1.3"/>
+        <text class="bt" x="423" y="139" text-anchor="middle">a5</text>
+        <rect x="460" y="118" width="46" height="32" rx="6" fill="#f3eefe" stroke="#6d28d9" stroke-width="1.3"/>
+        <text class="bt" x="483" y="139" text-anchor="middle">a4</text>
+        <line x1="146" y1="134" x2="158" y2="134" stroke="#5b6675" stroke-width="1.4" marker-end="url(#ar1)"/>
+        <line x1="206" y1="134" x2="218" y2="134" stroke="#5b6675" stroke-width="1.4" marker-end="url(#ar1)"/>
+        <line x1="266" y1="134" x2="278" y2="134" stroke="#5b6675" stroke-width="1.4" marker-end="url(#ar1)"/>
+        <line x1="446" y1="134" x2="458" y2="134" stroke="#5b6675" stroke-width="1.4" marker-end="url(#ar1)"/>
+        <line x1="326" y1="134" x2="396" y2="134" stroke="#c8cfdb" stroke-width="1.2" stroke-dasharray="4 4"/>
+        <text class="cap" x="361" y="126" text-anchor="middle" fill="#8b95a3">断开</text>
+
+        <text class="cap" x="100" y="204">③ 前半段与逆置后的后半段交替插入：a1 → an → a2 → an−1 → a3 → …</text>
+        <rect x="100" y="212" width="46" height="32" rx="6" fill="#f2f4f8" stroke="#8b95a3" stroke-width="1.3"/>
+        <text class="bt" x="123" y="233" text-anchor="middle">h</text>
+        <rect x="160" y="212" width="46" height="32" rx="6" fill="#eef3ff" stroke="#3b5b9a" stroke-width="1.3"/>
+        <text class="bt" x="183" y="233" text-anchor="middle">a1</text>
+        <rect x="220" y="212" width="46" height="32" rx="6" fill="#f3eefe" stroke="#6d28d9" stroke-width="1.3"/>
+        <text class="bt" x="243" y="233" text-anchor="middle">a5</text>
+        <rect x="280" y="212" width="46" height="32" rx="6" fill="#eef3ff" stroke="#3b5b9a" stroke-width="1.3"/>
+        <text class="bt" x="303" y="233" text-anchor="middle">a2</text>
+        <rect x="340" y="212" width="46" height="32" rx="6" fill="#f3eefe" stroke="#6d28d9" stroke-width="1.3"/>
+        <text class="bt" x="363" y="233" text-anchor="middle">a4</text>
+        <rect x="400" y="212" width="46" height="32" rx="6" fill="#eef3ff" stroke="#3b5b9a" stroke-width="1.3"/>
+        <text class="bt" x="423" y="233" text-anchor="middle">a3</text>
+        <line x1="146" y1="228" x2="158" y2="228" stroke="#5b6675" stroke-width="1.4" marker-end="url(#ar1)"/>
+        <line x1="206" y1="228" x2="218" y2="228" stroke="#5b6675" stroke-width="1.4" marker-end="url(#ar1)"/>
+        <line x1="266" y1="228" x2="278" y2="228" stroke="#5b6675" stroke-width="1.4" marker-end="url(#ar1)"/>
+        <line x1="326" y1="228" x2="338" y2="228" stroke="#5b6675" stroke-width="1.4" marker-end="url(#ar1)"/>
+        <line x1="386" y1="228" x2="398" y2="228" stroke="#5b6675" stroke-width="1.4" marker-end="url(#ar1)"/>
+        <text class="note" x="100" y="286">蓝色 = 前半段结点；紫色 = 后半段逆置后的结点；橙色 = 中点（奇数个时归前半段）</text>
+        <text class="cap" x="100" y="308">n 为偶数时前后两段等长；n 为奇数时前半段多一个，合并循环以「后半段是否走完」为准。</text>
+      </svg>
+      <figcaption>图 1　链表重排的三步。以 n=5 为例：原表 a1→a2→a3→a4→a5，重排后 a1→a5→a2→a4→a3。</figcaption>
+    </figure>
+
+    <div class="blk"><span class="lbl">关键步骤</span>
+      <ol class="steps">
+        <li><b>找中点。</b>p、q 同指向头结点；每轮 p 走一步、q 走两步。q 走到链尾时，p 停在<b>中间结点</b>。偶数个时 p 停在<b>前半段的最后一个</b>。</li>
+        <li><b>断开并逆置。</b>记 q = p-&gt;next（后半段首结点），p-&gt;next = NULL 把两段切开；再用头插法把后半段就地翻个身，插到 p 后面。</li>
+        <li><b>交替合并。</b>s 指向前半段第一个数据结点，q 指向后半段第一个数据结点；每轮把 q 插到 s 后面，然后 s 跳过刚插入的结点、q 后移。</li>
+        <li><b>结束条件。</b>后半段一定不比前半段长，所以循环条件写 <code>q != NULL</code> 就够，不会漏也不会越界。</li>
+      </ol>
+      <pre><code>void change_list(NODE *h){
+    NODE *p, *q, *r, *s;
+    p = q = h;
+    while (q-&gt;next != NULL) {            <span class="cm">// 找中间结点</span>
+        p = p-&gt;next;                     <span class="cm">// p 走一步</span>
+        q = q-&gt;next;
+        if (q-&gt;next != NULL) q = q-&gt;next; <span class="cm">// q 走两步（防越界）</span>
+    }
+    q = p-&gt;next;                         <span class="cm">// q 指向后半段首结点</span>
+    p-&gt;next = NULL;                      <span class="cm">// 前半段就地截断</span>
+
+    while (q != NULL) {                  <span class="cm">// 后半段头插逆置到 p 之后</span>
+        r = q-&gt;next;
+        q-&gt;next = p-&gt;next;
+        p-&gt;next = q;
+        q = r;
+    }
+
+    s = h-&gt;next;                         <span class="cm">// 前半段第一个数据结点</span>
+    q = p-&gt;next;                         <span class="cm">// 后半段（已逆置）第一个数据结点</span>
+    p-&gt;next = NULL;
+    while (q != NULL) {                  <span class="cm">// 交替插入</span>
+        r = q-&gt;next;
+        q-&gt;next = s-&gt;next;
+        s-&gt;next = q;
+        s = q-&gt;next;                     <span class="cm">// s 跳到前半段的下一个插入点</span>
+        q = r;
+    }
+}</code></pre>
+    </div>
+
+    <div class="blk"><span class="lbl">易错点</span>
+      <ul class="pit">
+        <li><b>找中点写成 <code>while(q-&gt;next-&gt;next)</code></b>：当 q 已经是最后一个结点时，<code>q-&gt;next</code> 为 NULL，再取 <code>-&gt;next</code> 直接崩。必须先判 <code>q-&gt;next != NULL</code>，再看要不要走第二步。</li>
+        <li><b>逆置后忘了把 p-&gt;next 置空</b>：前半段的尾巴还连着后半段的头，合并时会自己咬成环，打印时死循环。这是本题最高频的失分点。</li>
+        <li><b>把中点数错。</b>n 为奇数时 p 停在 ⌈n/2⌉ 号结点，它属于<b>前半段</b>；若把它也划进后半段，最后会少一个元素或者顺序错位。</li>
+        <li><b>合并循环条件写成 <code>s != NULL</code></b>：n 为奇数时后半段先用完，此时 s 还指着一个已插入的结点，会多做一轮，把尾巴接乱。</li>
+        <li><b>想用数组或栈中转</b>：题目明写空间 O(1)，一开辅助数组这 13 分就直接掉档。</li>
+      </ul>
+    </div>
+
+    <div class="teach"><span class="lbl">考点讲解</span>
+      <p><b>这道题考的是「链表只能单向走」这个约束怎么被绕过去。</b>单链表像一条单行道，你要拿最后一张牌，就得从头开到尾。想让「取尾」变快，唯一不花额外空间的办法是<b>把后半段翻个面</b>——翻面只需要三个指针轮流转，不动任何数据。</p>
+      <div class="analogy"><b>类比：</b>一摞扑克要按「第 1 张、最后 1 张、第 2 张、倒数第 2 张」发。你左手拿前半摞、右手拿后半摞，把右手那摞<b>整个倒过来</b>，然后左右手交替出牌——倒这一下，就是把「从后往前取」变成了「从前往后取」。</div>
+      <p><b>为什么复杂度是 O(n)：</b>找中点走 n/2 步，逆置走 n/2 步，合并走 n 步，合计约 2n 步，去掉常数就是 O(n)。<b>为什么空间是 O(1)：</b>全程只用了 p、q、r、s 四个指针变量，与 n 无关。</p>
+      <p>这类「原地重排」在 408 里出现过很多次，套路高度统一：<b>找中点 → 逆置一半 → 合并</b>。记住这个三段式，比背代码有用。</p>
+    </div>
+  </div>
+</article>
+
+<!-- ============ Q2 ============ -->
+<article class="card" id="q2">
+  <div class="card-head">
+    <div class="qnum" style="background:#1d4ed8">2</div>
+    <div class="t">
+      <h3>设计一个「空间只增不减、出入队都 O(1)」的队列</h3>
+      <div class="tags"><span class="tag y">2019</span><span class="tag">第 42 题</span><span class="tag type">结构设计 10 分</span><span class="tag ds">数据结构</span><span class="tag c-hi">置信度 高</span></div>
+    </div>
+  </div>
+  <div class="card-body">
+    <div class="blk"><span class="lbl">题目</span>
+      <div class="stem">
+        <p>请设计一个队列，要求满足：① 初始时队列为空；② 入队时，允许增加队列占用空间；③ 出队后，出队元素所占用的空间可重复使用，即整个队列所占用的空间<b>只增不减</b>；④ 入队和出队的时间复杂度<b>始终保持 O(1)</b>。</p>
+        <p class="ask">(1) 应选链式还是顺序存储？(2) 画出初始状态，给出队空、队满条件；(3) 画出第一个元素入队后的状态；(4) 给出入队、出队的基本过程。</p>
+      </div>
+    </div>
+
+    <div class="ans">
+      <p><span class="k">答案</span>　选<b>链式存储</b>，具体是<b>首尾相接的循环单链表</b>。</p>
+      <p>初始：只有一个<b>空闲结点</b>，front = rear = 该结点，且它的 next 指向自己。　队空：<b>front == rear</b>；队满：<b>front == rear-&gt;next</b>（用「牺牲一个结点」区分空与满）。</p>
+      <p>入队：若队满，先在 rear 后插入一个新的空闲结点；把元素写入 rear 所指结点；rear = rear-&gt;next。　出队：若队空则失败；取 front-&gt;data，front = front-&gt;next（<b>结点不释放</b>）。</p>
+    </div>
+
+    <div class="blk"><span class="lbl">解题思路</span>
+      <p>四条要求要一条一条对着筛存储结构。</p>
+      <p><b>② 要求能长大。</b>顺序存储一满就得 realloc 并把老元素整体搬过去，这一次操作的代价是 O(n)，直接违反 ④ 的「<b>始终</b> O(1)」。注意：动态数组的「均摊 O(1)」不等于「每次 O(1)」，408 抠的就是这个字眼。</p>
+      <p><b>③ 要求空间只增不减、但出队后的空间能复用。</b>如果是普通链队列，出队就 free，空间会缩回去，违反「只增不减」；如果出队不 free 又不管它，那些结点就漏了，无法复用。唯一的出路是：<b>把结点留在环里，让 front 往前走，空出来的结点转到队尾那边等下次入队时再用</b>。这就是循环单链表。</p>
+      <p><b>④ 要求 O(1)。</b>循环链表上 front、rear 各走一步即可，天然满足。</p>
+      <p>剩下的问题是「队空和队满怎么区分」——环上没有 NULL，front == rear 既可以解释成空，也可以解释成满。标准做法是<b>牺牲一个结点</b>：让 rear 永远指向那个「还没装数据的空闲结点」，于是「front == rear-&gt;next」就表示「再往前一步就撞上队头了」，即满。</p>
+    </div>
+
+    <figure class="dia">
+      <svg id="fig2" viewBox="0 0 680 200" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <marker id="ar2" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto">
+            <path d="M0,0 L6,3 L0,6 z" fill="#5b6675"/>
+          </marker>
+        </defs>
+        <style>
+          #fig2 .ttl{font-family:"PingFang SC","Microsoft YaHei",sans-serif;font-size:12.5px;fill:#151a23;font-weight:600}
+          #fig2 .bt{font-family:"PingFang SC","Microsoft YaHei",sans-serif;font-size:12.5px;fill:#151a23}
+          #fig2 .sm{font-family:"PingFang SC","Microsoft YaHei",sans-serif;font-size:11px;fill:#5b6675}
+        </style>
+        <text class="ttl" x="20" y="24">初始：只有一个空闲结点</text>
+        <rect x="80" y="74" width="70" height="36" rx="7" fill="#f4f7fb" stroke="#8b95a3" stroke-width="1.4" stroke-dasharray="5 3"/>
+        <text class="bt" x="115" y="96" text-anchor="middle">N0 空</text>
+        <text class="sm" x="115" y="55" text-anchor="middle">front = rear</text>
+        <line x1="115" y1="60" x2="115" y2="72" stroke="#5b6675" stroke-width="1.3" marker-end="url(#ar2)"/>
+        <path d="M110,110 L110,142 L85,142 L85,114" fill="none" stroke="#5b6675" stroke-width="1.3" marker-end="url(#ar2)"/>
+        <text class="sm" x="160" y="128" text-anchor="start">next 指回自己</text>
+
+        <line x1="330" y1="20" x2="330" y2="170" stroke="#e3e7ef" stroke-width="1"/>
+
+        <text class="ttl" x="360" y="24">a1 入队后：多出一个空闲结点</text>
+        <rect x="380" y="74" width="70" height="36" rx="7" fill="#eef3ff" stroke="#3b5b9a" stroke-width="1.4"/>
+        <text class="bt" x="415" y="96" text-anchor="middle">a1</text>
+        <rect x="500" y="74" width="70" height="36" rx="7" fill="#f4f7fb" stroke="#8b95a3" stroke-width="1.4" stroke-dasharray="5 3"/>
+        <text class="bt" x="535" y="96" text-anchor="middle">N1 空</text>
+        <text class="sm" x="415" y="55" text-anchor="middle">front</text>
+        <line x1="415" y1="60" x2="415" y2="72" stroke="#3b5b9a" stroke-width="1.3" marker-end="url(#ar2)"/>
+        <text class="sm" x="535" y="55" text-anchor="middle">rear</text>
+        <line x1="535" y1="60" x2="535" y2="72" stroke="#5b6675" stroke-width="1.3" marker-end="url(#ar2)"/>
+        <line x1="450" y1="92" x2="496" y2="92" stroke="#5b6675" stroke-width="1.3" marker-end="url(#ar2)"/>
+        <path d="M535,110 L535,146 L415,146 L415,114" fill="none" stroke="#5b6675" stroke-width="1.3" marker-end="url(#ar2)"/>
+        <text class="sm" x="560" y="150" text-anchor="start">N1-&gt;next = front</text>
+
+        <text class="sm" x="20" y="186">队空：front == rear　　队满：front == rear-&gt;next（rear 永远指向空闲结点，环被数据结点占满则满）</text>
+      </svg>
+      <figcaption>图 2　循环链式队列的两个关键状态。虚线框代表「空闲结点」，实线框代表存了数据。</figcaption>
+    </figure>
+
+    <div class="blk"><span class="lbl">关键步骤</span>
+      <ol class="steps">
+        <li><b>定不变量。</b>约定 <b>front 指向队头元素结点，rear 指向「队尾元素的下一格」，也就是那个还没装数据的空闲结点</b>。于是「从 front 沿 next 走到 rear 之前」这串结点就是队列内容。</li>
+        <li><b>定空满。</b>队空 front == rear（一个数据结点都没有）；队满 front == rear-&gt;next（空闲区只剩一格，再入队就要覆盖队头）。</li>
+        <li><b>入队先扩容再写入。</b>若队满，先在 rear 后面插一个新空闲结点（新结点 next 指向 front），把这圈撑大；然后把元素写进 rear；最后 rear 前移一格。</li>
+        <li><b>出队只挪指针不释放。</b>取 front 的数据，front 前移。被跳过的那个结点变成新的「front 前面的空闲区」，等队尾绕一圈回来就能重新装数据——这就是「空间只增不减但能复用」。</li>
+      </ol>
+      <pre><code><span class="cm">// 入队 x</span>
+if (front == rear-&gt;next) {        <span class="cm">// 队满：只剩一个空闲结点</span>
+    p = (NODE *)malloc(sizeof(NODE));
+    p-&gt;next   = rear-&gt;next;       <span class="cm">// 插到 rear 之后，保持环状</span>
+    rear-&gt;next = p;
+}
+rear-&gt;data = x;                   <span class="cm">// 写入 rear 所指的空闲结点</span>
+rear = rear-&gt;next;                <span class="cm">// rear 前移，指向新的空闲结点</span>
+
+<span class="cm">// 出队，返回队头元素</span>
+if (front == rear) return ERROR;  <span class="cm">// 队空</span>
+e = front-&gt;data;
+front = front-&gt;next;              <span class="cm">// 结点留在环里，不 free</span>
+return e;</code></pre>
+    </div>
+
+    <div class="blk"><span class="lbl">易错点</span>
+      <ul class="pit">
+        <li><b>选顺序存储并辩称「循环队列也是 O(1)」。</b>循环顺序队列的入队出队确实 O(1)，但它<b>不能长大</b>（②），一扩容就是 O(n) 搬移（④）。四条要求是「且」的关系，缺一条就废。</li>
+        <li><b>不牺牲结点，硬用 front == rear 判空又判满。</b>环上没有 NULL，两种状态会撞车，必须留一个空位。</li>
+        <li><b>出队时 free 结点。</b>这直接违反 ③「空间只增不减」；而且 free 掉的是环上的一节，链会断。</li>
+        <li><b>把 front 定义成「队头的前一个」。</b>不少教材的循环队列是这么定义的，但本题按「front 指向队头元素」更自然。答卷上<b>先写清自己的约定</b>，两种都能得分，混着写才会被判错。</li>
+        <li><b>入队时先写数据再判满。</b>顺序颠倒会把队头元素覆盖掉，队满判断失效。</li>
+      </ul>
+    </div>
+
+    <div class="teach"><span class="lbl">考点讲解</span>
+      <p><b>队列的本质是「一头进、一头出」。</b>顺序存储（数组）的毛病是「前面出去的格子浪费了」，于是有了循环队列——把数组首尾接成一个圈，指针走到末尾就回到开头。但循环数组有个天花板：圈的大小是固定的。</p>
+      <p>本题要求在圈<b>不够大时能接一节上去</b>，这就必须用链。链表的每个结点本来就是「一格」，把最后一格的 next 指回第一格，就成了一个能长大的圈。</p>
+      <div class="analogy"><b>类比：</b>环形跑道上的传送带。front 是取货口，rear 是装货口。取走一件货，取货口往前挪一格，那一格就空出来了，但它还在跑道上——等装货口绕一圈回来，又能往里面装新货。跑道不够长？在装货口后面再接一段就行，拆是永远不会拆的。</div>
+      <p><b>为什么必须牺牲一个结点：</b>一个圈里如果每个结点都装了数据，「front == rear」就同时表示「全空」和「全满」，机器没法区分。留一个永远空着的格子，空和满就有了不同的形状：空的时候两个指针重合，满的时候 rear 的下一步就踩到 front。</p>
+    </div>
+  </div>
+</article>
+
+<!-- ============ Q3 ============ -->
+<article class="card" id="q3">
+  <div class="card-head">
+    <div class="qnum" style="background:#b45309">3</div>
+    <div class="t">
+      <h3>哲学家进餐：加了「碗」之后，死锁怎么破</h3>
+      <div class="tags"><span class="tag y">2019</span><span class="tag">第 43 题</span><span class="tag type">PV 设计 8 分</span><span class="tag os">操作系统</span><span class="tag c-hi">置信度 高</span></div>
+    </div>
+  </div>
+  <div class="card-body">
+    <div class="blk"><span class="lbl">题目</span>
+      <div class="stem">
+        <p>有 n（n≥3）位哲学家围坐圆桌，交替就餐与思考。桌心有 m（m≥1）个碗，每两位哲学家之间有一根筷子。每位哲学家必须<b>拿到一个碗和两侧的筷子</b>后才能就餐，餐毕放回。</p>
+        <p class="ask">为使尽可能多的哲学家同时就餐，且防止死锁，请用 P、V 操作描述上述过程，并说明所用信号量及初值。</p>
+      </div>
+    </div>
+
+    <div class="ans">
+      <p><span class="k">答案</span>　<code>semaphore bowl = min(n−1, m);</code>　<code>semaphore chopsticks[n] = {1,1,…,1};</code></p>
+      <p>哲学家 i：<b>思考 → P(bowl) → P(chopsticks[i]) → P(chopsticks[(i+1)%n]) → 就餐 → V(两根筷子) → V(bowl)</b>。</p>
+    </div>
+
+    <div class="blk"><span class="lbl">解题思路</span>
+      <p>经典哲学家问题（n 人 n 筷）的死锁是这样来的：<b>每个人都先拿左手那根，再等右手那根</b>。转一圈，人人手里一根、人人等一根，环状等待，谁都动不了。</p>
+      <p>破环有三条老路：① <b>限流</b>——最多让 n−1 个人参与抢筷子，必然有一个人能一次拿到两根；② <b>奇偶顺序</b>——奇数号先左后右、偶数号先右后左，破坏「环」的方向一致性；③ <b>一次拿全</b>——用一把互斥锁把「拿两根筷子」包成原子操作。</p>
+      <p>本题多出来的 <b>m 个碗</b>，正好是天然的「限流闸门」：碗的数量就是能同时上桌的人数上限。于是把 ① 和碗合起来——<b>先把碗当令牌拿在手里，再去抢筷子</b>。碗的总量取 min(n−1, m)：</p>
+      <ul class="tight">
+        <li>不能超过 m，因为碗本身只有 m 个；</li>
+        <li>不能超过 n−1，否则当 m ≥ n 时，n 个人可以同时拿到碗，然后各持一根筷子互等，死锁照旧。</li>
+      </ul>
+      <p>取两者较小值，既满足「碗够用」，又保证「至少有一位能凑齐两根筷子」，同时把同时就餐人数顶到理论上限。</p>
+    </div>
+
+    <figure class="dia">
+      <svg id="fig3" viewBox="120 0 440 380" xmlns="http://www.w3.org/2000/svg">
+        <style>
+          #fig3 .pn{font-family:"PingFang SC","Microsoft YaHei",sans-serif;font-size:13px;fill:#151a23;font-weight:600}
+          #fig3 .cn{font-family:"PingFang SC","Microsoft YaHei",sans-serif;font-size:10px;fill:#b45309}
+          #fig3 .bn{font-family:"PingFang SC","Microsoft YaHei",sans-serif;font-size:10px;fill:#0f766e}
+          #fig3 .cap{font-family:"PingFang SC","Microsoft YaHei",sans-serif;font-size:12.5px;fill:#5b6675}
+        </style>
+        <text class="cap" x="340" y="18" text-anchor="middle">n = 5 位哲学家，圆桌中心 m = 3 个碗，相邻两位之间 1 根筷子</text>
+        <circle cx="340" cy="180" r="100" fill="#f8fafc" stroke="#cfd6e2" stroke-width="1.4" stroke-dasharray="6 4"/>
+        <circle cx="320" cy="163" r="11" fill="#e9f6f4" stroke="#0f766e" stroke-width="1.3"/>
+        <text class="bn" x="320" y="167" text-anchor="middle">碗</text>
+        <circle cx="360" cy="163" r="11" fill="#e9f6f4" stroke="#0f766e" stroke-width="1.3"/>
+        <text class="bn" x="360" y="167" text-anchor="middle">碗</text>
+        <circle cx="340" cy="192" r="11" fill="#e9f6f4" stroke="#0f766e" stroke-width="1.3"/>
+        <text class="bn" x="340" y="196" text-anchor="middle">碗</text>
+
+        <circle cx="340" cy="50" r="22" fill="#fff" stroke="#b45309" stroke-width="1.6"/>
+        <text class="pn" x="340" y="55" text-anchor="middle">P0</text>
+        <circle cx="464" cy="140" r="22" fill="#fff" stroke="#b45309" stroke-width="1.6"/>
+        <text class="pn" x="464" y="145" text-anchor="middle">P1</text>
+        <circle cx="416" cy="285" r="22" fill="#fff" stroke="#b45309" stroke-width="1.6"/>
+        <text class="pn" x="416" y="290" text-anchor="middle">P2</text>
+        <circle cx="264" cy="285" r="22" fill="#fff" stroke="#b45309" stroke-width="1.6"/>
+        <text class="pn" x="264" y="290" text-anchor="middle">P3</text>
+        <circle cx="216" cy="140" r="22" fill="#fff" stroke="#b45309" stroke-width="1.6"/>
+        <text class="pn" x="216" y="145" text-anchor="middle">P4</text>
+
+        <circle cx="399" cy="99" r="8" fill="#fdf4e7" stroke="#b45309" stroke-width="1.2"/>
+        <text class="cn" x="399" y="102" text-anchor="middle">筷</text>
+        <circle cx="435" cy="211" r="8" fill="#fdf4e7" stroke="#b45309" stroke-width="1.2"/>
+        <text class="cn" x="435" y="214" text-anchor="middle">筷</text>
+        <circle cx="340" cy="280" r="8" fill="#fdf4e7" stroke="#b45309" stroke-width="1.2"/>
+        <text class="cn" x="340" y="283" text-anchor="middle">筷</text>
+        <circle cx="245" cy="211" r="8" fill="#fdf4e7" stroke="#b45309" stroke-width="1.2"/>
+        <text class="cn" x="245" y="214" text-anchor="middle">筷</text>
+        <circle cx="281" cy="99" r="8" fill="#fdf4e7" stroke="#b45309" stroke-width="1.2"/>
+        <text class="cn" x="281" y="102" text-anchor="middle">筷</text>
+
+        <text class="cap" x="340" y="352" text-anchor="middle">P(i) 需要：碗 1 个 + 筷 i + 筷 (i+1) mod n，共三样资源</text>
+      </svg>
+      <figcaption>图 3　题目模型。碗在桌面中央（共享池，容量 m），筷子在两人之间（每根只能被相邻两人抢）。</figcaption>
+    </figure>
+
+    <div class="blk"><span class="lbl">关键步骤</span>
+      <ol class="steps">
+        <li><b>定信号量。</b>碗是一个计数信号量（有 m 个可用）；每根筷子是一个互斥信号量（初值 1）；n 根筷子组成数组。</li>
+        <li><b>算碗的初值。</b>bowl = min(n−1, m)。这一步是本题的核心得分点，直接写 m 要扣分。</li>
+        <li><b>定 P 的顺序。</b><b>必须先 P(bowl) 再 P 筷子</b>。碗在这里的角色是「闸门」——先限流，再让拿到令牌的人去抢筷子。顺序反了，限流就失效。</li>
+        <li><b>写主体。</b>思考 → 三个 P → 就餐 → 三个 V（顺序随意，但必须成对、必须都释放）。</li>
+      </ol>
+      <pre><code>semaphore bowl;                  <span class="cm">// 碗：限制同时上桌的人数</span>
+semaphore chopsticks[n];         <span class="cm">// 筷子：每根一个互斥量</span>
+bowl = min(n-1, m);              <span class="cm">// 关键：不超过 n-1，保证不死锁</span>
+for (i = 0; i &lt; n; i++) chopsticks[i] = 1;
+
+<span class="cm">// 哲学家 i 的进程</span>
+while (TRUE) {
+    思考();
+    P(bowl);                          <span class="cm">// 先领碗（限流）</span>
+    P(chopsticks[i]);                 <span class="cm">// 左筷</span>
+    P(chopsticks[(i+1) % n]);         <span class="cm">// 右筷</span>
+    就餐();
+    V(chopsticks[i]);                 <span class="cm">// 放筷</span>
+    V(chopsticks[(i+1) % n]);
+    V(bowl);                          <span class="cm">// 还碗</span>
+}</code></pre>
+    </div>
+
+    <div class="blk"><span class="lbl">易错点</span>
+      <ul class="pit">
+        <li><b>bowl 初值写成 m。</b>当 m ≥ n 时，n 个人能同时拿到碗，接着各持一根筷子环状互等——死锁一点没解决。这是本题最大的坑。</li>
+        <li><b>先 P 筷子再 P 碗。</b>看着只是换了顺序，其实把「限流」废掉了：n 个人先各抓一根筷子（此时碗还没起作用），再一起等第二根，照样成环。</li>
+        <li><b>少一个 V。</b>三个 P 对应三个 V，漏一个就是永久性资源泄漏，跑几轮就全卡死。</li>
+        <li><b>额外加一把大 mutex 包住取筷子。</b>这不算错（能防死锁），但属于「另一种方案」：它把取筷子串行化，没利用上碗的限流作用。若写，必须说明「用互斥锁保证一次性取两根，从而破坏请求与保持条件」，否则容易被判为答非所问。</li>
+        <li><b>忘记说明「尽可能多」。</b>题目问的是两件事：不死锁 + 同时就餐人数最多。只答不死锁，8 分拿不到一半。</li>
+      </ul>
+    </div>
+
+    <div class="teach"><span class="lbl">考点讲解</span>
+      <p><b>死锁的四个必要条件</b>（缺一不可，所以破坏任意一个就能预防死锁）：<b>互斥</b>（资源一次只能一个人用）、<b>请求与保持</b>（拿着一个还想要下一个）、<b>不可剥夺</b>（别人不能抢走你手里的）、<b>循环等待</b>（一圈人互相等）。</p>
+      <p>哲学家的死锁，本质是「循环等待」：P0 等 P1 手里的筷子，P1 等 P2 的，……，P4 等 P0 的，首尾相接成环。<b>限流为什么管用</b>：如果最多只有 n−1 个人参与，那么这一圈里必然有一个缺口——总有一个人的两侧都没被别人占住，他能一次拿齐两根，吃完放下，环就解开了。</p>
+      <div class="analogy"><b>类比：</b>会议室只有 4 把椅子（n=5 人），规定「先领到椅子的人才能去拿资料」。最多 4 个人在屋里，剩下 1 个人在门外等——屋里这 4 个人不会互相僵住，因为资料够分。椅子数就是这里的 bowl。</div>
+      <p><b>为什么 bowl 取 min(n−1, m) 就「尽可能多」：</b>同时就餐人数的上限本来就受两个条件夹击——碗只有 m 个；而为了不死锁又必须留出至少一个空位，即不超过 n−1。两者取小，正好顶到天花板。</p>
+    </div>
+  </div>
+</article>
+
+<!-- ============ Q4 ============ -->
+<article class="card" id="q4">
+  <div class="card-head">
+    <div class="qnum" style="background:#b45309">4</div>
+    <div class="t">
+      <h3>磁盘容量、SSTF 调度、簇号怎么变成柱面/磁道/扇区</h3>
+      <div class="tags"><span class="tag y">2019</span><span class="tag">第 44 题</span><span class="tag type">计算题 7 分</span><span class="tag os">操作系统</span><span class="tag c-hi">置信度 高</span></div>
+    </div>
+  </div>
+  <div class="card-body">
+    <div class="blk"><span class="lbl">题目</span>
+      <div class="stem">
+        <p>某磁盘有 <b>300 个柱面</b>，每个柱面 <b>10 个磁道</b>，每个磁道 <b>200 个扇区</b>，扇区大小 <b>512 B</b>。文件系统每个<b>簇含 2 个扇区</b>。</p>
+        <p class="ask">(1) 磁盘容量是多少？(2) 磁头在 85 号柱面，有 4 个请求：簇号 100260、60005、101660、110560，SSTF 的访问次序？(3) 第 100530 簇的物理地址？簇号转物理地址由 I/O 系统的什么程序完成？</p>
+      </div>
+    </div>
+
+    <div class="ans">
+      <p><span class="k">答案</span>　(1) 300×10×200×512 B = <b>307 200 000 B = 300 000 KB ≈ 293 MB</b></p>
+      <p>(2) <b>100260 → 101660 → 110560 → 60005</b></p>
+      <p>(3) <b>柱面号 100、磁道号 5、扇区号 60</b>；由<b>磁盘驱动程序</b>完成。</p>
+    </div>
+
+    <div class="blk"><span class="lbl">解题思路</span>
+      <p>这题只有一个换算枢纽：<b>把「簇号」翻译成「柱面、磁道、扇区」</b>。三个关键换算率先算出来，后面两问都是套它：</p>
+      <ul class="tight">
+        <li>每柱面扇区数 = 10 磁道 × 200 扇区 = <b>2000 扇区</b>；</li>
+        <li>每柱面簇数 = 2000 ÷ 2 = <b>1000 簇</b>（这就是「柱面号 = ⌊簇号/1000⌋」的来历）；</li>
+        <li>每磁道簇数 = 200 ÷ 2 = <b>100 簇</b>。</li>
+      </ul>
+      <p>于是：<b>柱面号 = ⌊簇号 / 1000⌋；柱内余量 r = 簇号 mod 1000；磁道号 = ⌊r / 100⌋；扇区号 = (r mod 100) × 2</b>。最后那个 ×2 是因为一个簇占两个扇区。</p>
+      <p>SSTF（最短寻道时间优先）就是「电梯先停最近的一层」：每次都挑柱面距离当前磁头最近的那个请求，不管它来得早晚。</p>
+    </div>
+
+    <figure class="dia">
+      <svg id="fig4" viewBox="0 0 680 230" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <marker id="ar4" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto">
+            <path d="M0,0 L6,3 L0,6 z" fill="#5b6675"/>
+          </marker>
+        </defs>
+        <style>
+          #fig4 .bt{font-family:"PingFang SC","Microsoft YaHei",sans-serif;font-size:13px;fill:#151a23}
+          #fig4 .sm{font-family:"PingFang SC","Microsoft YaHei",sans-serif;font-size:11px;fill:#5b6675}
+          #fig4 .op{font-family:"PingFang SC","Microsoft YaHei",sans-serif;font-size:11.5px;fill:#b45309}
+        </style>
+        <rect x="16" y="56" width="130" height="56" rx="8" fill="#f4f7fb" stroke="#8b95a3" stroke-width="1.4"/>
+        <text class="bt" x="81" y="80" text-anchor="middle">簇号</text>
+        <text class="bt" x="81" y="100" text-anchor="middle">100530</text>
+
+        <line x1="146" y1="84" x2="196" y2="84" stroke="#5b6675" stroke-width="1.4" marker-end="url(#ar4)"/>
+        <text class="op" x="171" y="72" text-anchor="middle">÷1000</text>
+
+        <rect x="206" y="56" width="150" height="56" rx="8" fill="#fdf4e7" stroke="#b45309" stroke-width="1.5"/>
+        <text class="bt" x="281" y="80" text-anchor="middle">柱面号 = 100</text>
+        <text class="sm" x="281" y="99" text-anchor="middle">余数 r = 530</text>
+
+        <line x1="356" y1="84" x2="406" y2="84" stroke="#5b6675" stroke-width="1.4" marker-end="url(#ar4)"/>
+        <text class="op" x="381" y="72" text-anchor="middle">÷100</text>
+
+        <rect x="416" y="56" width="140" height="56" rx="8" fill="#fdf4e7" stroke="#b45309" stroke-width="1.5"/>
+        <text class="bt" x="486" y="80" text-anchor="middle">磁道号 = 5</text>
+        <text class="sm" x="486" y="99" text-anchor="middle">余数 30</text>
+
+        <line x1="556" y1="84" x2="600" y2="84" stroke="#5b6675" stroke-width="1.4" marker-end="url(#ar4)"/>
+        <text class="op" x="578" y="72" text-anchor="middle">×2</text>
+
+        <rect x="608" y="56" width="62" height="56" rx="8" fill="#eef3ff" stroke="#3b5b9a" stroke-width="1.5"/>
+        <text class="bt" x="639" y="80" text-anchor="middle">扇区</text>
+        <text class="bt" x="639" y="99" text-anchor="middle">60</text>
+
+        <text class="sm" x="16" y="146">每柱面 10×200 = 2000 扇区 = 1000 簇；每磁道 200 扇区 = 100 簇；每簇 2 扇区。</text>
+        <text class="sm" x="16" y="170">校验：柱面 100 起 100×2000 = 200000 扇区，加柱内 5×200+60 = 1060 扇区，得 201060 = 2×100530 ✓</text>
+        <text class="sm" x="16" y="196" fill="#b45309">注意：磁道号、扇区号从 0 开始编号（原卷答案即 5 与 60），别自作主张 +1。</text>
+      </svg>
+      <figcaption>图 4　簇号到物理地址的三级换算。箭头上的算式就是每一步除法的「除数」。</figcaption>
+    </figure>
+
+    <div class="blk"><span class="lbl">关键步骤</span>
+      <ol class="steps">
+        <li><b>容量 = 柱面 × 磁道 × 扇区 × 扇区大小</b> = 300×10×200×512 = 307 200 000 B。按 1024 进制就是 300 000 KB ≈ 293 MB（按 10<sup>6</sup> 记则 307.2 MB，两种写法在 408 里都接受，但要写清口径）。</li>
+        <li><b>把四个簇号换算成柱面号：</b>100260÷1000 → 100；60005÷1000 → 60；101660÷1000 → 101；110560÷1000 → 110。</li>
+        <li><b>按距离排序。</b>磁头在 85：距离分别是 |100−85|=15、|60−85|=25、|101−85|=16、|110−85|=25。先走 100（15）；到 100 后剩余距离 1、10、40，走 101；到 101 后剩余 9、41，走 110；最后 60。</li>
+        <li><b>第 100530 簇：</b>100530 = 100×1000 + 530 → 柱面 100、余 530；530 = 5×100 + 30 → 磁道 5、余 30；扇区 = 30×2 = <b>60</b>。</li>
+        <li><b>谁来做这件事：</b>把逻辑块号（簇号）翻译成 CHS 物理地址，是<b>磁盘驱动程序</b>的活。文件系统只认逻辑块，硬件只认柱面磁道扇区，中间这层翻译在驱动里。</li>
+      </ol>
+    </div>
+
+    <div class="blk"><span class="lbl">易错点</span>
+      <ul class="pit">
+        <li><b>忘了「每簇 2 个扇区」。</b>直接用 2000 去除簇号，得到的是扇区号不是柱面号，四问全错。</li>
+        <li><b>SSTF 只算第一跳。</b>不少人算出最近的 100260 就停了，忘了磁头位置已经跟着走了——第二跳要从 100 号柱面重新算距离。</li>
+        <li><b>把 110560 排在 60005 前面还是后面搞反。</b>这两点到 85 的距离都是 25，但 SSTF 是贪心的：走到 110 之后再回头，60005 要跑 50 个柱面，只能垫底。</li>
+        <li><b>磁道号、扇区号是否 +1。</b>408 官方答案从 0 编号（本题 5 和 60）。若你的教材从 1 编号（6 和 61），<b>必须在卷面写明编号起点</b>，否则按错的判。</li>
+        <li><b>「什么程序」答成「文件系统」或「DMA」。</b>文件系统负责逻辑块分配，DMA 是传输方式，只有磁盘驱动程序负责地址翻译。</li>
+      </ul>
+    </div>
+
+    <div class="teach"><span class="lbl">考点讲解</span>
+      <p><b>磁盘的结构像一栋圆柱形大楼。</b>柱面 = 楼层（所有盘片上同一个半径的一圈磁道摞起来），磁道 = 每层的一圈走廊，扇区 = 走廊上编了号的小房间（512 B 一间）。磁头是一根「从楼顶伸到底」的杆子，同一时刻只能待在某一层——所以「换柱面」要机械移动，很慢；「换扇区」只是盘片转一下，快得多。<b>SSTF 优化的正是最贵的那个动作：换楼层。</b></p>
+      <p><b>为什么要引入「簇」：</b>一个扇区只有 512 B，如果每 512 B 都要记一条位置信息，元数据开销太大。把 2 个（或 4、8 个）连续扇区打包成一个簇，文件系统按簇分配，既减少元数据，又保证数据在盘上连续，读起来快。</p>
+      <div class="analogy"><b>类比：</b>簇号像「小区门牌」，CHS 像「几号楼几单元几零几」。物业（驱动程序）负责把你的门牌翻译成楼栋号，你（文件系统）只管说「我要第 100530 号」。换柱面 = 换楼，换扇区 = 在同一层里挪两步。</div>
+      <p><b>SSTF 的短板</b>（虽然本题没问，但常跟着考）：它只顾眼前最近，可能让远处的请求永远排不上队——这叫「饥饿」。电梯算法（SCAN）就是为解决这个才出现的。</p>
+    </div>
+  </div>
+</article>
+<!-- ============ Q5 ============ -->
+<article class="card" id="q5">
+  <div class="card-head">
+    <div class="qnum" style="background:#6d28d9">5</div>
+    <div class="t">
+      <h3>一条 call 指令的五层审问：递归、寻址、端序、溢出、OF</h3>
+      <div class="tags"><span class="tag y">2019</span><span class="tag">第 45 题</span><span class="tag type">综合分析 16 分</span><span class="tag co">计算机组成原理</span><span class="tag c-mid">置信度 中</span></div>
+    </div>
+  </div>
+  <div class="card-body">
+    <div class="blk"><span class="lbl">题目</span>
+      <div class="stem">
+        <p>已知 f(n)=n!=n×(n−1)×…×2×1，计算 f(n) 的 C 函数 f1 的源程序及其在 32 位计算机 M 上的部分机器级代码如下（M 按字节编址，int 占 32 位）：</p>
+        <table class="tb mono small code">
+          <thead><tr><th>行号</th><th>虚拟地址</th><th>机器码</th><th>汇编指令</th></tr></thead>
+          <tbody>
+            <tr><td class="ln">1</td><td>00401000H</td><td>55</td><td>push ebp</td></tr>
+            <tr><td class="ln">…</td><td colspan="3" style="color:#98a2b3">（略）</td></tr>
+            <tr><td class="ln">11</td><td>00401018H</td><td>83 7D 08 01</td><td>cmp dword ptr [ebp+8], 1</td></tr>
+            <tr><td class="ln">12</td><td>0040101CH</td><td>7E 17</td><td>jle f1+35H (00401035H)</td></tr>
+            <tr><td class="ln">13</td><td>0040101EH</td><td>8B 45 08</td><td>mov eax, dword ptr [ebp+8]</td></tr>
+            <tr><td class="ln">14</td><td>00401021H</td><td>83 E8 01</td><td>sub eax, 1</td></tr>
+            <tr><td class="ln">15</td><td>00401024H</td><td>50</td><td>push eax</td></tr>
+            <tr><td class="ln">16</td><td>00401025H</td><td>E8 D6 FF FF FF</td><td>call f1 (00401000H)</td></tr>
+            <tr><td class="ln">17</td><td colspan="3" style="color:#98a2b3">（略）</td></tr>
+            <tr><td class="ln">19</td><td>00401030H</td><td>0F AF C1</td><td>imul eax, ecx</td></tr>
+            <tr><td class="ln">20</td><td>00401033H</td><td>EB 05</td><td>jmp f1+3AH (0040103AH)</td></tr>
+            <tr><td class="ln">21</td><td>00401035H</td><td>B8 01 00 00 00</td><td>mov eax, 1</td></tr>
+            <tr><td class="ln">26</td><td>00401040H</td><td>3B EC</td><td>cmp ebp, esp</td></tr>
+            <tr><td class="ln">30</td><td>0040104AH</td><td>C3</td><td>ret</td></tr>
+          </tbody>
+        </table>
+        <p style="font-size:13.5px;color:#5b6675;margin:0 0 8px">对应关系：第 11 行是 <code>if (n&gt;1)</code> 的判断，第 13–19 行对应 <code>return n*f1(n-1)</code>，第 21 行对应 <code>else return 1</code>。</p>
+        <p class="ask">(1) f(10) 需调用 f1 多少次？哪条指令执行递归调用？(2) 哪条是条件转移指令？哪几条一定使程序跳转？(3) 第 17 行的虚拟地址？call 的相对偏移量是多少（给计算过程）？M 是大端还是小端？(4) f(13)=6227020800 而 f1(13) 返回 1932053504，为什么？怎么改？(5) imul 的高、低 32 位乘积满足什么条件时 OF=1？要让 CPU 溢出时转异常处理，编译器应在 imul 后加一条什么指令？</p>
+      </div>
+    </div>
+
+    <div class="ans">
+      <p><span class="k">答案</span>　(1) <b>10 次</b>；第 <b>16 行 call</b> 指令。</p>
+      <p>(2) 条件转移：<b>第 12 行 jle</b>；一定跳转：<b>第 16 行 call、第 20 行 jmp、第 30 行 ret</b>。</p>
+      <p>(3) 第 17 行虚地址 <b>0040102AH</b>；偏移量 = 00401000H − 0040102AH = <b>−2AH = FFFFFFD6H</b>；<b>小端</b>。</p>
+      <p>(4) 结果超出 int 的表示范围被<b>截断</b>：6227020800 mod 2<sup>32</sup> = <b>1932053504</b>，与题给返回值精确吻合。修改：把 f1 的返回类型（及相关中间量）改为 <b>long long</b>（64 位整型）。</p>
+      <p>(5) 当乘积的<b>高 32 位不是低 32 位的符号扩展</b>时 OF=1；应在 imul 后加一条<b>溢出陷入指令</b>（如 x86 的 <code>INTO</code>），使 OF=1 时产生内部异常转入异常处理程序。</p>
+    </div>
+
+    <div class="blk"><span class="lbl">解题思路</span>
+      <p>这题看着吓人，其实是<b>五个独立的小知识点挂在同一段代码上</b>，彼此不牵连。做题策略：先把代码读成 C，再一问问地拆。</p>
+      <ul class="tight">
+        <li><b>递归次数</b>看源码：<code>if(n&gt;1) return n*f1(n-1); else return 1;</code>。n=1 时走 else，<b>不再调用</b>。所以 f1(10) 只调到 f1(1)。</li>
+        <li><b>转移指令</b>看助记符：<code>jle</code> 带条件；<code>call / jmp / ret</code> 无条件改变 IP。</li>
+        <li><b>虚地址</b>看指令长度：call 是 <code>E8</code> + 4 字节偏移 = <b>5 字节</b>。</li>
+        <li><b>端序</b>看机器码里偏移量字段的字节顺序。</li>
+        <li><b>溢出</b>算 2<sup>31</sup>−1 与 13! 的大小关系，再用「取模」验证题给的错误返回值。</li>
+      </ul>
+    </div>
+
+    <figure class="dia">
+      <svg id="fig5" viewBox="0 0 680 270" xmlns="http://www.w3.org/2000/svg">
+        <style>
+          #fig5 .bt{font-family:"JetBrains Mono",Consolas,monospace;font-size:15px;fill:#151a23}
+          #fig5 .lb{font-family:"PingFang SC","Microsoft YaHei",sans-serif;font-size:11.5px;fill:#5b6675}
+          #fig5 .ad{font-family:"JetBrains Mono",Consolas,monospace;font-size:11.5px;fill:#1d4ed8}
+          #fig5 .sm{font-family:"PingFang SC","Microsoft YaHei",sans-serif;font-size:12px;fill:#151a23}
+        </style>
+        <text class="lb" x="20" y="94">第 16 行</text>
+        <text class="lb" x="20" y="110">call 指令</text>
+        <rect x="110" y="70" width="48" height="40" rx="5" fill="#f3eefe" stroke="#6d28d9" stroke-width="1.5"/>
+        <text class="bt" x="134" y="96" text-anchor="middle">E8</text>
+        <rect x="162" y="70" width="48" height="40" rx="5" fill="#eef3ff" stroke="#3b5b9a" stroke-width="1.5"/>
+        <text class="bt" x="186" y="96" text-anchor="middle">D6</text>
+        <rect x="214" y="70" width="48" height="40" rx="5" fill="#eef3ff" stroke="#3b5b9a" stroke-width="1.5"/>
+        <text class="bt" x="238" y="96" text-anchor="middle">FF</text>
+        <rect x="266" y="70" width="48" height="40" rx="5" fill="#eef3ff" stroke="#3b5b9a" stroke-width="1.5"/>
+        <text class="bt" x="290" y="96" text-anchor="middle">FF</text>
+        <rect x="318" y="70" width="48" height="40" rx="5" fill="#eef3ff" stroke="#3b5b9a" stroke-width="1.5"/>
+        <text class="bt" x="342" y="96" text-anchor="middle">FF</text>
+
+        <text class="lb" x="134" y="56" text-anchor="middle">操作码</text>
+        <line x1="110" y1="62" x2="158" y2="62" stroke="#6d28d9" stroke-width="1.2"/>
+        <text class="lb" x="264" y="56" text-anchor="middle">偏移量（小端存放，低字节在最前）</text>
+        <line x1="162" y1="62" x2="366" y2="62" stroke="#3b5b9a" stroke-width="1.2"/>
+
+        <text class="ad" x="110" y="130" text-anchor="start">00401025H</text>
+        <text class="ad" x="372" y="130" text-anchor="start">0040102AH</text>
+        <text class="lb" x="176" y="150" text-anchor="start">D6 FF FF FF 其实就是 FFFFFFD6H，即 −42</text>
+
+        <text class="sm" x="20" y="186">下一条指令地址 = 00401025H + 5（E8 占 1 字节 + 偏移量 4 字节）= 0040102AH</text>
+        <text class="sm" x="20" y="212">偏移量 = 目标地址 − 下一条指令地址 = 00401000H − 0040102AH = −2AH = FFFFFFD6H</text>
+        <text class="sm" x="20" y="238" fill="#0f766e">自检：机器码里排在最前的是 D6（最低字节）→ 低字节在低地址 → 小端。</text>
+      </svg>
+      <figcaption>图 5　call 指令的 5 个字节。相对寻址的「基准」永远是<b>下一条指令</b>的地址，不是本条指令的地址。</figcaption>
+    </figure>
+
+    <div class="blk"><span class="lbl">关键步骤</span>
+      <ol class="steps">
+        <li><b>数递归。</b>f1(10)→f1(9)→…→f1(1)，共 <b>10 次</b>调用；f1(1) 因 n&gt;1 不成立而直接返回 1，<b>不会再调 f1(0)</b>。执行递归调用的就是第 16 行的 <code>call f1</code>。</li>
+        <li><b>挑转移指令。</b>第 12 行 <code>jle</code>（小于等于则跳）是条件转移；<code>call</code>（调用）、<code>jmp</code>（无条件跳）、<code>ret</code>（返回）三条无论条件如何都会改变 IP，属于「一定跳转」。</li>
+        <li><b>算虚地址。</b>call 指令 5 字节：00401025H + 5 = <b>0040102AH</b>，这就是第 17 行（被省略的那行）的地址。</li>
+        <li><b>算偏移。</b>相对寻址的公式是「目标 = 下一条指令地址 + 偏移」，反解得 偏移 = 00401000H − 0040102AH = −42 = <b>FFFF FFD6H</b>。机器码里的 <code>D6 FF FF FF</code> 正好是它的小端排布，<b>这一步自洽，说明没算错</b>。</li>
+        <li><b>判端序。</b>最低字节 D6 存放在最低地址（紧跟在操作码后），是<b>小端</b>。若是大端，应写成 <code>FF FF FF D6</code>。</li>
+        <li><b>算溢出。</b>2<sup>31</sup>−1 = 2147483647 &lt; 6227020800 &lt; 2<sup>33</sup>。32 位 int 只留低 32 位：6227020800 − 4294967296 = <b>1932053504</b>，与题给值一字不差，证明是「模 2<sup>32</sup> 截断」而不是别的错误。</li>
+        <li><b>说 OF。</b>imul 把两个 32 位数乘成 64 位；若高 32 位恰好是低 32 位的符号扩展（结果为正时高 32 位全 0，为负时全 1），说明 32 位装得下，OF=0；否则 OF=1。</li>
+      </ol>
+      <pre><code><span class="cm">// 第 ⑶ 问的计算过程，答卷上要写全三步</span>
+call 指令长度 = 1 (E8) + 4 (rel32) = 5 字节
+下一条指令地址 = 00401025H + 5 = 0040102AH      <span class="cm">// 即第 17 行</span>
+偏移量 = 目标 − 下一条 = 00401000H − 0040102AH = −2AH
+       = FFFFFFD6H（32 位补码）
+机器码字段 = D6 FF FF FF  →  低字节在前  →  小端
+
+<span class="cm">// 第 ⑷ 问</span>
+13! = 6227020800 &gt; 2^31 − 1 = 2147483647      <span class="cm">// 超出 int 上界</span>
+6227020800 − 2^32 = 1932053504                <span class="cm">// 与题给返回值一致，确认是截断</span>
+修改：int f1(int n) → long long f1(int n)</code></pre>
+    </div>
+
+    <div class="blk"><span class="lbl">易错点</span>
+      <ul class="pit">
+        <li><b>递归次数答 11。</b>把 f1(0) 也算进去了。基例是 <code>n&gt;1</code> 才递归，n=1 就返回，f1(0) 根本不会被调用。</li>
+        <li><b>偏移量少减 5。</b>拿 00401025H 当基准算出 −25H，与机器码 <code>D6</code> 对不上——<b>机器码本身就是最好的验算器</b>，算完一定要回头看一眼。</li>
+        <li><b>把 call 当 4 字节。</b>x86 的 near call 是 <code>E8</code> 加 4 字节 rel32，共 5 字节；short jmp 是 2 字节（<code>EB</code> + 1 字节），所以第 20 行 <code>EB 05</code> 从 00401033H + 2 + 5 = 0040103AH，正好是 jmp 的目标，可用来验证你对指令长度的理解。</li>
+        <li><b>「一定跳转」漏掉 call 或 ret。</b>很多人只写 jmp，觉得 call 是「调用」不算跳转；但 call 会把返回地址压栈并跳到子程序入口，ret 会弹出地址跳回去，两者都是无条件的控制转移。</li>
+        <li><b>端序判断凭印象。</b>要看机器码的字节顺序，不能凭「x86 是小端」这句结论倒推——题目可能故意给大端的机器码让你判断。</li>
+        <li><b>把 1932053504 当成「精度丢失」。</b>浮点数才会舍入，整数是<b>模运算截断</b>，低位一个不差。说「精度不够」属于概念错。</li>
+      </ul>
+    </div>
+
+    <div class="teach"><span class="lbl">考点讲解</span>
+      <p><b>① 递归在机器级是什么样。</b>高级语言的「自己调自己」，在机器级就是一条 <code>call</code> 跳到函数入口。每次调用，硬件自动把<b>返回地址</b>压栈，编译器再压 ebp、分配局部变量——这一坨叫<b>栈帧</b>。所以算 f(10) 时会叠 10 层栈帧，每层都有自己的 n。这也是递归费空间的根本原因：<b>递归深度 = 栈帧层数</b>。</p>
+      <p><b>② 什么叫相对寻址。</b>指令里存的不是「去哪儿」的绝对地址，而是「往前/往后跳多远」的差量。好处是<b>整段代码搬家后仍然能跑</b>（位置无关代码），坏处是算的时候必须记住基准是<b>下一条指令</b>——因为 CPU 取完这条指令后，PC 已经指向下一条了。</p>
+      <div class="analogy"><b>类比：</b>绝对地址像「去北京路 88 号」，相对地址像「往前第三个路口右转」。前者一旦路名改了（程序被加载到别的地址）就失效，后者永远有效。而「往前第三个」是从<b>你走完当前这一步之后</b>开始数的——这就是「基准是下一条指令」。</div>
+      <p><b>③ 大端与小端。</b>一个 32 位数占 4 个字节，谁放低地址？<b>低字节放低地址叫小端</b>（x86 就是这样），<b>高字节放低地址叫大端</b>（网络字节序、部分 RISC 是这样）。本题 <code>D6 FF FF FF</code> 就是 −42 的小端写法。</p>
+      <p><b>④ 整数溢出与 OF。</b>32 位补码能表示 −2<sup>31</sup> ~ 2<sup>31</sup>−1。13! 是 6.2×10<sup>9</sup>，装不下，硬件只保留低 32 位，高位被丢掉——这叫<b>回绕（wrap around）</b>，不是四舍五入。OF 标志就是硬件给你的「红灯」：带符号运算结果跑出范围了。</p>
+      <p><b>⑤ 为什么加「陷入指令」而不是「跳转指令」。</b>题目要的是「<b>转异常处理</b>」，也就是让 CPU 进入内核的异常处理流程（保存现场 → 查异常向量 → 执行处理程序）。只有<b>陷入（trap）类指令</b>能主动产生这种内部异常；<code>jo</code> 只是跳到用户自己的代码，不进入异常处理。</p>
+    </div>
+  </div>
+</article>
+
+<!-- ============ Q6 ============ -->
+<article class="card" id="q6">
+  <div class="card-head">
+    <div class="qnum" style="background:#6d28d9">6</div>
+    <div class="t">
+      <h3>同一段代码：两条指令同页吗？call 会落在 Cache 哪一组？</h3>
+      <div class="tags"><span class="tag y">2019</span><span class="tag">第 46 题</span><span class="tag type">计算题 7 分</span><span class="tag co">计算机组成原理</span><span class="tag c-hi">置信度 高</span></div>
+    </div>
+  </div>
+  <div class="card-body">
+    <div class="blk"><span class="lbl">题目</span>
+      <div class="stem">
+        <p>承第 45 题。若计算机 M 的主存地址 32 位，采用分页存储管理，<b>页大小 4 KB</b>：</p>
+        <p class="ask">(1) 第 1 行的 push 指令与第 30 行的 ret 指令是否在同一页中（说明理由）？(2) 若指令 Cache 有 <b>64 行、4 路组相联</b>，主存块 <b>64 B</b>，则 32 位地址中哪几位是块内地址、哪几位是组号、哪几位是 tag？(3) 读第 16 行 call 指令时，只可能在指令 Cache 的哪一组命中（说明理由）？</p>
+      </div>
+    </div>
+
+    <div class="ans">
+      <p><span class="k">答案</span>　(1) <b>在同一页</b>。00401000H 与 0040104AH 的页号都是 00401H，页内偏移分别是 000H 与 04AH。</p>
+      <p>(2) <b>块内地址 A5–A0（6 位）；组号 A9–A6（4 位）；标记 A31–A10（22 位）</b>。</p>
+      <p>(3) <b>第 0 组</b>。块号 = 00401025H ÷ 64 = 10040H，10040H mod 16 = 0。</p>
+    </div>
+
+    <div class="blk"><span class="lbl">解题思路</span>
+      <p>两问共用一个思路：<b>地址是一串二进制，切几刀取决于硬件的划分，切完各段各管一件事</b>。</p>
+      <ul class="tight">
+        <li><b>分页</b>切的是「页号 | 页内偏移」。页 4 KB = 2<sup>12</sup> B → 低 12 位是页内偏移，剩下 20 位是页号。<b>判断两条指令是否同页，只需看它们是否落在同一个 4 KB 区间</b>——也就是高 20 位是否相同。</li>
+        <li><b>Cache</b>切的是「tag | 组号 | 块内地址」。块 64 B → 块内 6 位；64 行 4 路 → <b>16 组</b> → 组号 4 位；剩下的 32−6−4 = 22 位全是 tag。</li>
+      </ul>
+      <p>注意两个「64」长得一样但含义完全不同：<b>64 B 是块大小</b>（决定块内 6 位），<b>64 行是总行数</b>（要先除以路数才得到组数）。这是本题最大的陷阱。</p>
+    </div>
+
+    <figure class="dia">
+      <svg id="fig6" viewBox="0 0 680 250" xmlns="http://www.w3.org/2000/svg">
+        <style>
+          #fig6 .bt{font-family:"PingFang SC","Microsoft YaHei",sans-serif;font-size:12.5px;fill:#fff;font-weight:600}
+          #fig6 .sb{font-family:"PingFang SC","Microsoft YaHei",sans-serif;font-size:11px;fill:#fff}
+          #fig6 .rg{font-family:"JetBrains Mono",Consolas,monospace;font-size:11.5px;fill:#5b6675}
+          #fig6 .sm{font-family:"PingFang SC","Microsoft YaHei",sans-serif;font-size:12px;fill:#151a23}
+          #fig6 .cap{font-family:"PingFang SC","Microsoft YaHei",sans-serif;font-size:11.5px;fill:#8b95a3}
+        </style>
+        <text class="cap" x="60" y="66">32 位主存地址</text>
+        <rect x="60" y="76" width="385" height="46" fill="#3b5b9a"/>
+        <text class="bt" x="252" y="98" text-anchor="middle">标记 tag</text>
+        <text class="sb" x="252" y="114" text-anchor="middle">22 位</text>
+        <rect x="445" y="76" width="70" height="46" fill="#2f7d74"/>
+        <text class="bt" x="480" y="96" text-anchor="middle">组号</text>
+        <text class="sb" x="480" y="113" text-anchor="middle">4 位</text>
+        <rect x="515" y="76" width="105" height="46" fill="#b45309"/>
+        <text class="bt" x="567" y="96" text-anchor="middle">块内地址</text>
+        <text class="sb" x="567" y="113" text-anchor="middle">6 位</text>
+
+        <text class="rg" x="252" y="142" text-anchor="middle">A31 – A10</text>
+        <text class="rg" x="480" y="142" text-anchor="middle">A9 – A6</text>
+        <text class="rg" x="567" y="142" text-anchor="middle">A5 – A0</text>
+
+        <text class="sm" x="60" y="176">例：00401025H 的组号 = (00401025H ÷ 64) mod 16 = 10040H mod 16 = 0　→　第 0 组</text>
+        <text class="sm" x="60" y="202" fill="#94600a">组数 = 64 行 ÷ 4 路 = 16 组，所以组号只要 4 位（2⁴ = 16）；块 64 B 对应块内 6 位（2⁶ = 64）。</text>
+        <text class="sm" x="60" y="228" fill="#94600a">tag = 32 − 6 − 4 = 22 位；它不参与「找组」，只负责「确认是不是我要的那一块」。</text>
+      </svg>
+      <figcaption>图 6　32 位地址按 4 路组相联、64 B 块切成三段。组号在中间，这是组相联的典型形状。</figcaption>
+    </figure>
+
+    <div class="blk"><span class="lbl">关键步骤</span>
+      <ol class="steps">
+        <li><b>判同页。</b>页大小 4 KB = 0x1000。00401000H ÷ 0x1000 = 页号 00401H、偏移 000H；0040104AH ÷ 0x1000 = 页号 00401H、偏移 04AH。页号相同 → <b>同页</b>。直观判断：两条指令相距 4AH = 74 字节，远小于 4 KB，且 000H 与 04AH 之间没有跨过 4 KB 边界。</li>
+        <li><b>算组数。</b>64 行 ÷ 4 路 = <b>16 组</b> → 组号 4 位。<b>这一步是本题的分水岭</b>，写成 6 位的全盘皆错。</li>
+        <li><b>切地址。</b>低位起：块内 6 位（A5–A0）→ 组号 4 位（A9–A6）→ 剩下 22 位（A31–A10）为 tag。</li>
+        <li><b>算 call 的组号。</b>先把地址化成块号：00401025H ÷ 64 = 10040H（商）余 37（即块内偏移）。再取块号的低 4 位：10040H 的末位是 0，<b>mod 16 = 0</b> → 第 0 组。</li>
+        <li><b>给理由。</b>组相联的映射规则是「主存块号 mod 组数」，与 tag 无关；所以只要地址定了，落在哪一组就唯一确定了，命中与否另说。</li>
+      </ol>
+      <pre><code><span class="cm">// 第 ⑵ 问：地址划分</span>
+块内地址位数 = log2(64B)      = 6      → A5 ~ A0
+组数         = 64 行 / 4 路  = 16     → 组号 4 位 → A9 ~ A6
+tag 位数     = 32 − 6 − 4    = 22     → A31 ~ A10
+
+<span class="cm">// 第 ⑶ 问：算组号</span>
+00401025H / 64 = 10040H  余 37
+10040H mod 16  = 0        <span class="cm">// 末四位 0000</span>
+→ 只可能在 第 0 组 命中</code></pre>
+    </div>
+
+    <div class="blk"><span class="lbl">易错点</span>
+      <ul class="pit">
+        <li><b>把组数直接当行数 64。</b>于是组号算成 6 位、tag 算成 20 位，⑵⑶ 全错。记住公式：<b>组数 = 行数 ÷ 路数</b>。</li>
+        <li><b>tag 位数用 32 减错。</b>必须减「块内位数 + 组号位数」，漏一个就多出几位。</li>
+        <li><b>同页判断去做除法。</b>不必真除，看高 20 位或看是否跨 4 KB 边界即可；但答「理由」时要写清页号相同，光说「离得近」不给分。</li>
+        <li><b>组号从 1 开始数。</b>组号是 0 ~ 15。答「第 0 组（即第 1 组）」最稳妥。</li>
+        <li><b>把「只可能在哪一组命中」答成「一定能命中」。</b>组号是唯一确定的，但那一组里有没有这个 tag、有效位是否为 1，是另一回事。题目问的是「可能的位置」，不是「一定命中」。</li>
+      </ul>
+    </div>
+
+    <div class="teach"><span class="lbl">考点讲解</span>
+      <p><b>分页在解决什么：</b>程序眼里的地址是连续的（逻辑地址），物理内存却是被切碎分配的。分页把两者都切成固定大小的「页/页框」，用页表做映射。因为页大小是 2 的幂，所以<b>「页号 | 页内偏移」这条分界线天然落在二进制的某一位上</b>，拆分只要移位，不用除法。4 KB 页 → 低 12 位是偏移，这是 408 里出现频率最高的一个数字。</p>
+      <p><b>Cache 在解决什么：</b>CPU 太快、内存太慢，中间加一层小而快的 SRAM。主存被切成「块」，Cache 被切成「行」，块和行一样大，搬的时候整块搬——因为<b>程序访问有局部性</b>，用到某个字节，附近字节大概率马上也会用到。</p>
+      <div class="analogy"><b>类比：</b>Cache 像书桌旁的小书架，主存像图书馆书库。书库的书按 64 页装成一箱（块），书架有 64 个格子、每个格子能放 4 箱（4 路）。要找一本书，先看它的箱号除以 16 的余数——余数就是它该放的<b>格子号</b>；格子里有 4 箱，得再看箱子上贴的<b>标签（tag）</b>才知道哪一箱是你要的。组号负责「去哪儿找」，tag 负责「认不认得」。</div>
+      <p><b>为什么组相联要「组号在中间」：</b>直接映射是「一块只能放一行」，冲突太频繁；全相联是「一块可放任意行」，比较器太贵。组相联折中：<b>先按组号锁定一组（省比较器），再在组内 4 路里比对 tag（减少冲突）</b>。地址切法正是这个硬件结构的镜像。</p>
+    </div>
+  </div>
+</article>
+
+<!-- ============ Q7 ============ -->
+<article class="card" id="q7">
+  <div class="card-head">
+    <div class="qnum" style="background:#0f766e">7</div>
+    <div class="t">
+      <h3>三台设备、四个地址：谁配 IP、谁做 NAT、127 归谁</h3>
+      <div class="tags"><span class="tag y">2019</span><span class="tag">第 47 题</span><span class="tag type">综合应用 9 分</span><span class="tag net">计算机网络</span><span class="tag c-hi">置信度 高</span></div>
+    </div>
+  </div>
+  <div class="card-body">
+    <div class="blk"><span class="lbl">题目</span>
+      <div class="stem">
+        <p>拓扑如图 7：R 为路由器，主机 H1~H4 与 R 各接口的 IP 已配好。现有若干<b>以太网交换机（无 VLAN 功能）</b>和<b>路由器</b>两类设备可供选择。</p>
+        <p>已知：H1 = 192.168.1.2/26，网关 192.168.1.1；H2 = 192.168.1.3/26，网关 192.168.1.1；H3 = 192.168.1.66/26，网关 192.168.1.65；H4 = 192.168.1.67/26，网关 192.168.1.65；R 与设备 1 相连的接口为 192.168.1.253/30。</p>
+        <p class="ask">(1) 设备 1、2、3 分别选什么设备？(2) 哪几个设备的接口需要配 IP？配什么？(3) 要让 H1~H4 访问 Internet，R 需提供什么服务？(4) H3 发送目的地址 192.168.1.127 的数据报，哪几个主机会接收？</p>
+      </div>
+    </div>
+
+    <div class="ans">
+      <p><span class="k">答案</span>　(1) <b>设备 1 = 路由器；设备 2、设备 3 = 以太网交换机。</b></p>
+      <p>(2) <b>只有设备 1 的接口需要配 IP</b>：IF1 = <b>192.168.1.254/30</b>，IF2 = <b>192.168.1.1/26</b>，IF3 = <b>192.168.1.65/26</b>。</p>
+      <p>(3) <b>NAT（网络地址转换）服务。</b></p>
+      <p>(4) <b>只有 H4。</b></p>
+    </div>
+
+    <div class="blk"><span class="lbl">解题思路</span>
+      <p>这题的入口不是「设备长什么样」，而是<b>先把四个地址归成两个子网</b>。</p>
+      <ul class="tight">
+        <li>/26 → 掩码 255.255.255.192 → 每个子网 64 个地址，块大小为 64。</li>
+        <li>192.168.1.2 与 192.168.1.3 落在 <b>0~63</b> 这一段 → 子网 <b>192.168.1.0/26</b>，网关 .1。</li>
+        <li>192.168.1.66 与 192.168.1.67 落在 <b>64~127</b> 这一段 → 子网 <b>192.168.1.64/26</b>，网关 .65。</li>
+      </ul>
+      <p><b>两个不同的子网要连起来，只能用路由器</b>（交换机只看 MAC，不看 IP，它没法把一个 IP 子网「翻译」成另一个）。所以设备 1 必是路由器。交换机的作用只是「把一个网段扩展出更多端口」，所以设备 2、3 是交换机。</p>
+      <p>第 ⑵ 问的关键认识：<b>二层设备（交换机）的接口不需要 IP</b>，它靠 MAC 转发；<b>三层设备（路由器）的每个接口都必须有 IP</b>，因为它是各个子网的网关。</p>
+      <p>第 ⑷ 问的关键认识：<b>192.168.1.127 不是回环地址</b>（回环是 127.0.0.1），它是 192.168.1.64/26 这个子网的<b>广播地址</b>（主机号全 1）。广播帧只在本广播域内泛洪，<b>路由器会挡住它</b>。</p>
+    </div>
+
+    <figure class="dia">
+      <svg id="fig7" viewBox="0 0 670 355" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <marker id="ar7" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto">
+            <path d="M0,0 L6,3 L0,6 z" fill="#5b6675"/>
+          </marker>
+        </defs>
+        <style>
+          #fig7 .bx{font-family:"PingFang SC","Microsoft YaHei",sans-serif;font-size:12.5px;fill:#151a23;font-weight:600}
+          #fig7 .sub{font-family:"PingFang SC","Microsoft YaHei",sans-serif;font-size:10px;fill:#6d28d9}
+          #fig7 .ip{font-family:"JetBrains Mono",Consolas,monospace;font-size:9.5px;fill:#5b6675}
+          #fig7 .lb{font-family:"PingFang SC","Microsoft YaHei",sans-serif;font-size:10.5px;fill:#0f766e}
+          #fig7 .lan{font-family:"PingFang SC","Microsoft YaHei",sans-serif;font-size:10.5px;fill:#8b95a3}
+        </style>
+
+        <rect x="30" y="30" width="90" height="42" rx="9" fill="#f4f7fb" stroke="#8b95a3" stroke-width="1.4" stroke-dasharray="5 3"/>
+        <text class="bx" x="75" y="56" text-anchor="middle">Internet</text>
+        <rect x="160" y="30" width="70" height="42" rx="7" fill="#eef3ff" stroke="#1d4ed8" stroke-width="1.5"/>
+        <text class="bx" x="195" y="56" text-anchor="middle">R</text>
+        <rect x="300" y="28" width="96" height="50" rx="7" fill="#f3eefe" stroke="#6d28d9" stroke-width="1.7"/>
+        <text class="bx" x="348" y="48" text-anchor="middle">设备 1</text>
+        <text class="sub" x="348" y="66" text-anchor="middle">路由器</text>
+
+        <line x1="120" y1="51" x2="158" y2="51" stroke="#5b6675" stroke-width="1.4" marker-end="url(#ar7)"/>
+        <line x1="230" y1="51" x2="298" y2="51" stroke="#5b6675" stroke-width="1.4" marker-end="url(#ar7)"/>
+        <text class="lb" x="264" y="21" text-anchor="middle">192.168.1.252/30</text>
+        <text class="lb" x="250" y="96" text-anchor="middle">R .253　↔　设备1 .254</text>
+
+        <path d="M348,78 L348,112 L228,112 L228,148" fill="none" stroke="#5b6675" stroke-width="1.4" marker-end="url(#ar7)"/>
+        <path d="M348,112 L468,112 L468,148" fill="none" stroke="#5b6675" stroke-width="1.4" marker-end="url(#ar7)"/>
+
+        <rect x="180" y="150" width="96" height="50" rx="7" fill="#f3eefe" stroke="#6d28d9" stroke-width="1.5"/>
+        <text class="bx" x="228" y="170" text-anchor="middle">设备 2</text>
+        <text class="sub" x="228" y="188" text-anchor="middle">交换机</text>
+        <rect x="420" y="150" width="96" height="50" rx="7" fill="#f3eefe" stroke="#6d28d9" stroke-width="1.5"/>
+        <text class="bx" x="468" y="170" text-anchor="middle">设备 3</text>
+        <text class="sub" x="468" y="188" text-anchor="middle">交换机</text>
+        <text class="lb" x="172" y="180" text-anchor="end">IF2 = 192.168.1.1/26</text>
+        <text class="lb" x="524" y="180" text-anchor="start">IF3 = 192.168.1.65/26</text>
+
+        <rect x="95" y="238" width="206" height="100" rx="9" fill="none" stroke="#cfd6e2" stroke-width="1.2" stroke-dasharray="6 4"/>
+        <rect x="380" y="238" width="206" height="100" rx="9" fill="none" stroke="#cfd6e2" stroke-width="1.2" stroke-dasharray="6 4"/>
+
+        <line x1="228" y1="200" x2="148" y2="253" stroke="#5b6675" stroke-width="1.4" marker-end="url(#ar7)"/>
+        <line x1="228" y1="200" x2="248" y2="253" stroke="#5b6675" stroke-width="1.4" marker-end="url(#ar7)"/>
+        <line x1="468" y1="200" x2="433" y2="253" stroke="#5b6675" stroke-width="1.4" marker-end="url(#ar7)"/>
+        <line x1="468" y1="200" x2="533" y2="253" stroke="#5b6675" stroke-width="1.4" marker-end="url(#ar7)"/>
+
+        <rect x="105" y="255" width="86" height="52" rx="6" fill="#fff" stroke="#0f766e" stroke-width="1.3"/>
+        <text class="bx" x="148" y="276" text-anchor="middle">H1</text>
+        <text class="ip" x="148" y="293" text-anchor="middle">192.168.1.2/26</text>
+        <rect x="205" y="255" width="86" height="52" rx="6" fill="#fff" stroke="#0f766e" stroke-width="1.3"/>
+        <text class="bx" x="248" y="276" text-anchor="middle">H2</text>
+        <text class="ip" x="248" y="293" text-anchor="middle">192.168.1.3/26</text>
+        <rect x="390" y="255" width="86" height="52" rx="6" fill="#fff" stroke="#0f766e" stroke-width="1.3"/>
+        <text class="bx" x="433" y="276" text-anchor="middle">H3</text>
+        <text class="ip" x="433" y="293" text-anchor="middle">192.168.1.66/26</text>
+        <rect x="490" y="255" width="86" height="52" rx="6" fill="#fff" stroke="#0f766e" stroke-width="1.3"/>
+        <text class="bx" x="533" y="276" text-anchor="middle">H4</text>
+        <text class="ip" x="533" y="293" text-anchor="middle">192.168.1.67/26</text>
+
+        <text class="lan" x="198" y="326" text-anchor="middle">LAN1  192.168.1.0/26</text>
+        <text class="lan" x="483" y="326" text-anchor="middle">LAN2  192.168.1.64/26</text>
+      </svg>
+      <figcaption>图 7　拓扑。注意 LAN1 与 LAN2 是两个不同的 IP 子网，中间那台设备必须能做三层转发——所以是路由器，不是交换机。</figcaption>
+    </figure>
+
+    <div class="blk"><span class="lbl">关键步骤</span>
+      <ol class="steps">
+        <li><b>算子网。</b>/26 的块大小 64：0–63、64–127、128–191、192–255。H1、H2 在第一块，H3、H4 在第二块。同一个子网内用交换机连，跨子网必须用路由器。</li>
+        <li><b>定设备。</b>设备 1 要同时接 LAN1、LAN2 和 R，跨三个子网 → <b>路由器</b>；设备 2、3 各自只在一个子网内扩端口 → <b>交换机</b>。</li>
+        <li><b>定要不要配 IP。</b>交换机接口是二层口，不配 IP；路由器每个接口都要配，而且要配在<b>对应子网</b>里。</li>
+        <li><b>配 IF2、IF3。</b>它们分别是 LAN1、LAN2 的默认网关 → IF2 = 192.168.1.1/26，IF3 = 192.168.1.65/26（直接照抄两个网关地址）。</li>
+        <li><b>配 IF1。</b>它与 R 的 192.168.1.253/30 对接。/30 掩码 255.255.255.252，块大小 4，子网是 192.168.1.252–255，去掉网络号 .252 和广播号 .255，可用只有 <b>.253 和 .254</b>；R 已占 .253，所以 IF1 = <b>.254/30</b>。</li>
+        <li><b>判 NAT。</b>H1~H4 全是私有地址（192.168.x.x），要访问公网必须由出口路由器做地址转换 → <b>NAT</b>。</li>
+        <li><b>判广播。</b>192.168.1.127 的主机号是全 1（64+63=127），是 LAN2 的广播地址。广播只在 LAN2 内泛洪，LAN2 里除发送者 H3 外只有 H4 → <b>只有 H4 接收</b>。</li>
+      </ol>
+    </div>
+
+    <div class="blk"><span class="lbl">易错点</span>
+      <ul class="pit">
+        <li><b>把设备 1 选成交换机。</b>理由是「交换机也能连很多台机器」。但交换机不隔离广播域、不跨子网转发，LAN1 和 LAN2 是不同子网，交换机无能为力。</li>
+        <li><b>IF1 配成 192.168.1.253。</b>那是 R 已经占用的地址，同一链路上地址冲突。/30 只有两个可用地址，一个给 R，剩下那个才是 IF1 的。</li>
+        <li><b>给交换机接口配 IP。</b>二层接口不需要 IP 也能转发，配了反而是错（管理地址另说，本题没问）。</li>
+        <li><b>把 192.168.1.127 当成回环地址。</b>回环是 127.0.0.1（整个 127.0.0.0/8），和 192.168.1.127 毫无关系。判断广播地址只看<b>主机号是否全 1</b>。</li>
+        <li><b>认为 H1、H2 也能收到。</b>它们属于 LAN1（0–63），127 不在这个范围；而且路由器隔离广播域，就算 R 收到了也不会往 LAN1 转。</li>
+        <li><b>把「访问 Internet」答成「路由功能」。</b>路由是必须的，但题目问的是「还<b>需</b>提供什么服务」——私有地址上公网，缺的是 NAT。</li>
+      </ul>
+    </div>
+
+    <div class="teach"><span class="lbl">考点讲解</span>
+      <p><b>/26 到底是什么意思。</b>32 位 IP 地址像「小区名 + 门牌号」。/26 表示<b>前 26 位是小区名</b>，后 6 位是门牌号。后 6 位能编 2<sup>6</sup> = 64 个号，其中全 0 是「小区本身」（网络地址）、全 1 是「小区广播」（广播地址），所以实际能住 62 户。这也是为什么 /26 的子网边界是 0、64、128、192 这四个数。</p>
+      <div class="analogy"><b>类比：</b>交换机像小区里的传达室——它只认「门牌号」（MAC），把信件送到本小区某一户；路由器像小区之间的大门口——它认「小区名」（IP 网络前缀），负责把信从一个小区送到另一个小区。广播像小区广播站喊话：本小区都听得到，出了大门就传不出去。</div>
+      <p><b>为什么路由器接口一定要有 IP：</b>路由器是「多个子网的连接点」，每个接口各自属于一个子网，必须有一个该子网内的地址，才能作为这个子网的网关被主机访问。交换机没有「子网」的概念，它只是把电信号从一个口复制到其他口，所以不需要 IP。</p>
+      <p><b>NAT 在做什么：</b>把内网的私有源地址换成出口的公网地址，并记下「谁发的、发到哪」，回包时再换回来。一台路由器用一个公网 IP 就能让整个内网上网，这也是 IPv4 地址至今没耗尽的主要原因之一。</p>
+    </div>
+  </div>
+</article>
+<!-- ============ Q8 ============ -->
+<article class="card" id="q8">
+  <div class="card-head">
+    <div class="qnum" style="background:#1d4ed8">8</div>
+    <div class="t">
+      <h3>线性探查散列表：查找失败的平均查找长度</h3>
+      <div class="tags"><span class="tag y">2019</span><span class="tag">第 8 题</span><span class="tag type">单选 2 分</span><span class="tag ds">数据结构</span><span class="tag c-hi">置信度 高</span></div>
+    </div>
+  </div>
+  <div class="card-body">
+    <div class="blk"><span class="lbl">题目</span>
+      <div class="stem">
+        <p>长度为 11、初始为空的散列表 HT，H(key) = key mod 7，用<b>线性探查</b>法解决冲突。依次插入 87、40、30、6、11、22、98、20 后，HT <b>查找失败</b>的平均查找长度是（　）。</p>
+        <p class="ask">A. 4　　B. 5.25　　C. 6　　D. 6.29</p>
+      </div>
+    </div>
+
+    <div class="ans"><p><span class="k">答案</span>　<b>C（6）</b></p></div>
+
+    <div class="blk"><span class="lbl">解题思路</span>
+      <p>两步：<b>先把表建出来，再对每个「可能的散列值」数探查长度</b>。</p>
+      <p>建表：87→3、40→5、30→2、6→6、11→4、22→1、98→0 都不冲突；20→6 已被 6 占了，往后探到 7 才空。最终表长这样：</p>
+      <table class="tb mono small">
+        <thead><tr><th>下标</th><th class="c">0</th><th class="c">1</th><th class="c">2</th><th class="c">3</th><th class="c">4</th><th class="c">5</th><th class="c">6</th><th class="c">7</th><th class="c">8</th><th class="c">9</th><th class="c">10</th></tr></thead>
+        <tbody><tr><td>key</td><td class="c">98</td><td class="c">22</td><td class="c">30</td><td class="c">87</td><td class="c">11</td><td class="c">40</td><td class="c">6</td><td class="c">20</td><td class="c">—</td><td class="c">—</td><td class="c">—</td></tr></tbody>
+      </table>
+      <p>查找失败怎么数：<b>从 H(key) 指向的位置开始，一直往右数，数到第一个空槽为止</b>（含那个空槽，因为要比一次才知道它是空的）。分母是<b>散列函数能取到的值个数 = 7</b>（0~6），不是表长 11。</p>
+    </div>
+
+    <div class="blk"><span class="lbl">关键步骤</span>
+      <table class="tb small">
+        <thead><tr><th>H(key)</th><th>探查路径</th><th class="num">比较次数</th></tr></thead>
+        <tbody>
+          <tr><td>0</td><td>0→1→2→3→4→5→6→7→8（空）</td><td class="num">9</td></tr>
+          <tr><td>1</td><td>1→2→3→4→5→6→7→8</td><td class="num">8</td></tr>
+          <tr><td>2</td><td>2→3→4→5→6→7→8</td><td class="num">7</td></tr>
+          <tr><td>3</td><td>3→4→5→6→7→8</td><td class="num">6</td></tr>
+          <tr><td>4</td><td>4→5→6→7→8</td><td class="num">5</td></tr>
+          <tr><td>5</td><td>5→6→7→8</td><td class="num">4</td></tr>
+          <tr><td>6</td><td>6→7→8</td><td class="num">3</td></tr>
+        </tbody>
+      </table>
+      <p>合计 9+8+7+6+5+4+3 = 42，除以 7 得 <b>6</b>。</p>
+    </div>
+
+    <div class="blk"><span class="lbl">易错点</span>
+      <ul class="pit">
+        <li><b>分母用 11。</b>42/11 ≈ 3.8，选项里没有，但还是有人硬选。查找失败的 ASL 只对「散列函数可能的取值」求平均，共 7 个。</li>
+        <li><b>数到最后一个元素就停，不数那个空槽。</b>最后一个位置也要比较一次才发现不对，少算 1。</li>
+        <li><b>把 20 的插入忘了。</b>20 mod 7 = 6 与 6 冲突，探到 7，这一步决定了 6 和 7 两处都非空，直接影响 h=6 的探查长度。</li>
+        <li><b>误以为是「查找成功」的 ASL。</b>成功 ASL 要按 8 个关键字各自比较次数除以 8，答案完全不同。</li>
+      </ul>
+    </div>
+
+    <div class="teach"><span class="lbl">考点讲解</span>
+      <p><b>散列表的核心矛盾：</b>用「算」代替「比」。理想情况下一次就能定位，但不同的 key 可能算出同一个位置（冲突），所以要有「冲突解决」这一层。线性探查最朴素——这格有人了就看下一格，像找停车位。</p>
+      <p><b>「查找失败」为什么要数到空槽：</b>你手里有个 key，按公式算出该去第 3 格找，第 3 格不是它，第 4 格也不是……什么时候能断定「表里没有这个 key」？只有<b>遇到空槽</b>那一刻。因为如果它在表里，插入时一定会占用从 H(key) 开始的第一串连续位置中的某一格，绝不会跳过空槽。</p>
+      <div class="analogy"><b>类比：</b>去一排储物柜找包裹，管理员说「你的包裹应该在 3 号柜附近」。你从 3 号开始依次打开，直到<b>打开一个空柜</b>——这时才能确定包裹没到。空柜就是「到此为止」的信号，所以那一次开柜也算成本。</div>
+      <p><b>线性探查的副作用：</b>连续被占的格子会连成一片，后来的 key 一旦落进去就得一路往后挤，这叫<b>堆积（clustering）</b>。堆积会让 ASL 迅速变差——本题 8 个元素装在 11 个槽里，失败 ASL 已经到 6，比理想的 1 差很多。</p>
+    </div>
+  </div>
+</article>
+
+<!-- ============ Q9 ============ -->
+<article class="card" id="q9">
+  <div class="card-head">
+    <div class="qnum" style="background:#1d4ed8">9</div>
+    <div class="t">
+      <h3>快速排序「第二趟」之后，序列长什么样</h3>
+      <div class="tags"><span class="tag y">2019</span><span class="tag">第 10 题</span><span class="tag type">单选 2 分</span><span class="tag ds">数据结构</span><span class="tag c-hi">置信度 高</span></div>
+    </div>
+  </div>
+  <div class="card-body">
+    <div class="blk"><span class="lbl">题目</span>
+      <div class="stem">
+        <p>排序过程中，对<b>尚未确定最终位置的所有元素</b>进行一遍处理称为一「趟」。下列序列中，<b>不可能</b>是快速排序第二趟结果的是（　）。</p>
+        <p class="ask">A. 5, 2, 16, 12, 28, 60, 32, 72　　B. 2, 16, 5, 28, 12, 60, 32, 72<br>C. 2, 12, 16, 5, 28, 32, 72, 60　　D. 5, 2, 12, 28, 16, 32, 72, 60</p>
+      </div>
+    </div>
+
+    <div class="ans"><p><span class="k">答案</span>　<b>D</b></p></div>
+
+    <div class="blk"><span class="lbl">解题思路</span>
+      <p>先接受题干给的「趟」的定义：<b>一趟 = 把所有还没归位的元素都处理一遍</b>。快排的一趟，就是在<b>每一个还没排好的区间</b>里各选一个枢轴、各分一次。于是：</p>
+      <ul class="tight">
+        <li><b>每划分一次，就有一个枢轴落到最终位置</b>，以后再也不会动。</li>
+        <li>第一趟只有 1 个区间 → 定 <b>1</b> 个枢轴。</li>
+        <li>第二趟要处理第一趟留下的区间。若枢轴左右<b>都还有元素</b>，就有 2 个区间 → 再定 <b>2</b> 个，累计 <b>3</b> 个；若枢轴落在<b>端点</b>（本身是极值），只有一侧有元素 → 再定 <b>1</b> 个，累计 <b>2</b> 个。</li>
+      </ul>
+      <p>所以判据是：<b>数一数选项里有几个元素已经站在它的最终名次上</b>。个数必须是 2 或 3，而且还要能"对上号"——如果只有 2 个，那第一趟的枢轴必须是极值（落在端点）。</p>
+      <p>原序列排序后是：<b>2, 5, 12, 16, 28, 32, 60, 72</b>（8 个数，名次 1~8）。逐个查：</p>
+    </div>
+
+    <div class="blk"><span class="lbl">关键步骤</span>
+      <table class="tb small">
+        <thead><tr><th>选项</th><th>序列</th><th>已在最终位置的元素</th><th class="num">个数</th><th>能否由两趟得到</th></tr></thead>
+        <tbody>
+          <tr><td>A</td><td>5, 2, 16, 12, 28, 60, 32, 72</td><td>28（第 5 位）、72（第 8 位）</td><td class="num">2</td><td>能：首趟枢轴 72 在最右端，只剩左侧；第二趟在左侧定 28</td></tr>
+          <tr><td>B</td><td>2, 16, 5, 28, 12, 60, 32, 72</td><td>2（第 1 位）、72（第 8 位）</td><td class="num">2</td><td>能：首趟枢轴 72 在端点；第二趟定 2</td></tr>
+          <tr><td>C</td><td>2, 12, 16, 5, 28, 32, 72, 60</td><td>2（第 1）、28（第 5）、32（第 6）</td><td class="num">3</td><td>能：首趟枢轴 28 居中，左右都有元素；第二趟左侧定 2、右侧定 32</td></tr>
+          <tr><td><b>D</b></td><td>5, 2, 12, 28, 16, 32, 72, 60</td><td>12（第 3）、32（第 6）</td><td class="num">2</td><td><b>不能</b>：12 与 32 都不在端点，首趟枢轴必居中 → 第二趟应定出 3 个，矛盾</td></tr>
+        </tbody>
+      </table>
+      <p>D 的死结在于：只有两个归位元素，说明第二趟只多定了一个，也就是第一趟的枢轴必须坐在区间端点（是当前区间的最大或最小）。可是 D 里那两个归位元素 12、32 都夹在中间，谁当首趟枢轴都会把序列切成左右两段非空区间。</p>
+      <p>换个角度验一遍 D：如果首趟枢轴是 32（第 6 位，左 5 个、右 2 个，都非空），第二趟就必须在左边定一个、右边定一个，共 3 个归位元素；但 D 只有 2 个。如果首趟枢轴是 12（第 3 位），同样左右都非空，结论一样。所以 D 不可能。</p>
+    </div>
+
+    <div class="blk"><span class="lbl">易错点</span>
+      <ul class="pit">
+        <li><b>只记「每趟至少归位一个元素」。</b>这句没错，但太弱——D 有两个归位元素，用这条排除不掉。必须补上「<b>第二趟要处理几个区间</b>」这一层。</li>
+        <li><b>把「趟」当成「递归深度」以外的意思。</b>题干给的定义已经把话说死了：一趟处理<b>所有</b>未归位元素，不是只处理一个子区间。</li>
+        <li><b>忘了枢轴可能落在端点。</b>枢轴恰好是当前区间的最大/最小值时，只切出一侧，这种情况下两趟只定 2 个元素，A、B 就是这种情形。</li>
+        <li><b>只查「小在左、大在右」。</b>D 里 12 和 32 各自的左右都满足大小关系，光查这个看不出问题；要查的是<b>个数与位置</b>能否和「两趟」对上。</li>
+      </ul>
+    </div>
+
+    <div class="teach"><span class="lbl">考点讲解</span>
+      <p><b>快排一趟干的事，就是「选一个基准，比它矮的站左边，比它高的站右边，它自己站中间」。</b>站定之后，它的位置就是最终位置，以后任何一趟都不会再碰它。所以「第 k 趟结束」等价于「已经有至少 k 个元素钉死在最终位置上」——注意是「至少」，因为运气好时有些元素会顺带落在正确位置。</p>
+      <div class="analogy"><b>类比：</b>排队时先挑一个身高居中的人当标杆，比他矮的排左边、高的排右边。这个标杆的位置就定死了，以后只在左右两堆里各自再挑标杆。第一轮定 1 个人，第二轮如果两堆都还有人，就同时定 2 个人（一共 3 个），如果某一堆没人了，就只再定 1 个（一共 2 个）。</div>
+      <p><b>为什么要考「趟」这个概念：</b>408 喜欢比较各种排序的「一趟效果」——冒泡一趟会把最大值顶到末尾，简单选择一趟会把最小值放到开头，快排一趟会把枢轴钉死。看清「一趟能保证什么」，这类题就不会错。</p>
+      <p><b>顺带记住快排的两个极端：</b>序列已基本有序且总取第一个元素当枢轴时，每次只切掉一个，退化成 O(n²)；随机选枢轴或三数取中，期望 O(n log n)。</p>
+    </div>
+  </div>
+</article>
+
+<!-- ============ Q10 ============ -->
+<article class="card" id="q10">
+  <div class="card-head">
+    <div class="qnum" style="background:#b45309">10</div>
+    <div class="t">
+      <h3>LRU 局部置换：缺页 9 次，置换只有几次？</h3>
+      <div class="tags"><span class="tag y">2019</span><span class="tag">第 29 题</span><span class="tag type">单选 2 分</span><span class="tag os">操作系统</span><span class="tag c-hi">置信度 高</span></div>
+    </div>
+  </div>
+  <div class="card-body">
+    <div class="blk"><span class="lbl">题目</span>
+      <div class="stem">
+        <p>某系统采用 <b>LRU</b> 页置换算法和<b>局部置换</b>策略，为进程 P 预分配 <b>4 个页框</b>。访问页号序列为：0, 1, 2, 7, 0, 5, 3, 5, 0, 2, 7, 6。产生<b>页置换</b>的总次数是（　）。</p>
+        <p class="ask">A. 3　　B. 4　　C. 5　　D. 6</p>
+      </div>
+    </div>
+
+    <div class="ans"><p><span class="k">答案</span>　<b>C（5 次）</b></p></div>
+
+    <div class="blk"><span class="lbl">解题思路</span>
+      <p><b>「缺页」和「置换」不是一回事：</b>前 4 次访问虽然有 4 次缺页，但页框还空着，直接把页装进去就行，<b>不需要淘汰任何页</b>。只有页框满了以后再缺页，才必须挑一页赶走——那才叫「置换」。</p>
+      <p>所以：<b>置换次数 = 缺页次数 − 页框数</b>（在「装入过程不置换」的前提下）。本题 12 次访问里缺页 9 次、页框 4 个，9 − 4 = 5，与逐格模拟一致。</p>
+      <p>LRU 的规则一句话：<b>淘汰最久没被访问过的那一页</b>。模拟时只要维护一个「最近使用顺序」，每次缺页就踢掉队尾。</p>
+    </div>
+
+    <div class="blk"><span class="lbl">关键步骤</span>
+      <table class="tb small mono">
+        <thead><tr><th class="num">序</th><th class="c">访问</th><th>页框内容（4 个）</th><th>结果</th></tr></thead>
+        <tbody>
+          <tr><td class="num">1</td><td class="c">0</td><td>0, —, —, —</td><td>缺页，装入</td></tr>
+          <tr><td class="num">2</td><td class="c">1</td><td>0, 1, —, —</td><td>缺页，装入</td></tr>
+          <tr><td class="num">3</td><td class="c">2</td><td>0, 1, 2, —</td><td>缺页，装入</td></tr>
+          <tr><td class="num">4</td><td class="c">7</td><td>0, 1, 2, 7</td><td>缺页，装入（框已满）</td></tr>
+          <tr><td class="num">5</td><td class="c">0</td><td>0, 1, 2, 7</td><td>命中</td></tr>
+          <tr><td class="num">6</td><td class="c">5</td><td>0, 2, 7, 5</td><td>缺页，<b>置换 1</b>（最久未用）</td></tr>
+          <tr><td class="num">7</td><td class="c">3</td><td>0, 7, 5, 3</td><td>缺页，<b>置换 2</b></td></tr>
+          <tr><td class="num">8</td><td class="c">5</td><td>0, 7, 5, 3</td><td>命中</td></tr>
+          <tr><td class="num">9</td><td class="c">0</td><td>0, 7, 5, 3</td><td>命中</td></tr>
+          <tr><td class="num">10</td><td class="c">2</td><td>0, 5, 3, 2</td><td>缺页，<b>置换 7</b></td></tr>
+          <tr><td class="num">11</td><td class="c">7</td><td>0, 5, 2, 7</td><td>缺页，<b>置换 3</b></td></tr>
+          <tr><td class="num">12</td><td class="c">6</td><td>0, 2, 7, 6</td><td>缺页，<b>置换 5</b></td></tr>
+        </tbody>
+      </table>
+      <p>共缺页 9 次、置换 5 次。第 10 步值得细看：访问 2 之前，各页的最后使用时刻是 0（第 9 次）、5（第 8 次）、3（第 7 次）、7（第 4 次），<b>7 最久没用</b>，所以踢 7。</p>
+    </div>
+
+    <div class="blk"><span class="lbl">易错点</span>
+      <ul class="pit">
+        <li><b>把缺页次数当置换次数（答 9 或 6）。</b>选项里 6 就是给「数错一格」的人准备的。</li>
+        <li><b>第一次缺页就置换。</b>页框还空着，没东西可换。</li>
+        <li><b>LRU 和 FIFO 搞混。</b>FIFO 看「谁先进来」，LRU 看「谁最久没用」。本题若按 FIFO，答案会变成 4 次（0,1,2,7 依次被换出），正好是选项 B——这是最典型的陷阱。</li>
+        <li><b>忽略「局部置换」。</b>局部置换意味着只能在<b>本进程</b>的 4 个页框里挑受害者，不能去抢别人的框。本题只有单进程，体现不出差别，但概念要清楚。</li>
+        <li><b>第 11 步把 3 留下。</b>访问 7 时，最近使用顺序是 2、0、5、3，最久未用的是 3，不是 5。搞错顺序就答成 6 次。</li>
+      </ul>
+    </div>
+
+    <div class="teach"><span class="lbl">考点讲解</span>
+      <p><b>虚拟内存解决的是「内存不够大」：</b>程序看到的地址空间可以比物理内存大得多，没装进内存的页放在磁盘上，用到时再调进来。<b>缺页</b>就是「CPU 要的那一页不在内存里」，这属于一种异常，由操作系统接管。</p>
+      <p><b>页框满了还要调页，就得挑一个牺牲品</b>——这就是置换算法。LRU 的依据是「<b>最近用过的，马上还会用</b>」（时间局部性），所以最久没用的最不可能被用到。它的缺点是「最近」这个信息很难低成本地精确维护，实际系统多用 CLOCK 之类的近似算法。</p>
+      <div class="analogy"><b>类比：</b>书桌只有 4 个位置放常用书。新书要上桌，就得撤一本下去。LRU 的原则是「撤那本你翻得最久没碰的」——不是最早买的那本（那是 FIFO），也不是最厚的那本（那是「最优算法」的倒推）。</div>
+      <p><b>为什么「缺页 ≠ 置换」是高频考点：</b>刚开始那几个空框是「白送」的，不产生淘汰。所以做题时一定要分两段看：<b>填满之前只算缺页，填满之后才算置换</b>。这也是「置换次数 = 缺页次数 − 页框数」这个速算法的成立条件。</p>
+    </div>
+  </div>
+</article>
+
+<!-- ============ Q11 ============ -->
+<article class="card" id="q11">
+  <div class="card-head">
+    <div class="qnum" style="background:#b45309">11</div>
+    <div class="t">
+      <h3>死锁四句话：预防、避免、检测、解除，别串门</h3>
+      <div class="tags"><span class="tag y">2019</span><span class="tag">第 30 题</span><span class="tag type">单选 2 分</span><span class="tag os">操作系统</span><span class="tag c-hi">置信度 高</span></div>
+    </div>
+  </div>
+  <div class="card-body">
+    <div class="blk"><span class="lbl">题目</span>
+      <div class="stem">
+        <p>下列关于死锁的叙述中，正确的是（　）。</p>
+        <p>Ⅰ. 可以通过剥夺进程资源解除死锁　Ⅱ. 死锁的预防方法能确保系统不发生死锁<br>Ⅲ. 银行家算法可以判断系统是否处于死锁状态　Ⅳ. 当系统出现死锁时，必然有两个或两个以上的进程处于阻塞态</p>
+        <p class="ask">A. 仅Ⅱ、Ⅲ　　B. 仅Ⅰ、Ⅱ、Ⅳ　　C. 仅Ⅰ、Ⅱ、Ⅲ　　D. 仅Ⅰ、Ⅲ、Ⅳ</p>
+      </div>
+    </div>
+
+    <div class="ans"><p><span class="k">答案</span>　<b>B（仅Ⅰ、Ⅱ、Ⅳ）</b></p></div>
+
+    <div class="blk"><span class="lbl">解题思路</span>
+      <p>这题不需要算，只需要把四个词分清楚：</p>
+      <table class="tb small">
+        <thead><tr><th>手段</th><th>什么时候动手</th><th>怎么干</th><th>能不能保证</th></tr></thead>
+        <tbody>
+          <tr><td>死锁<b>预防</b></td><td>事前</td><td>破坏四个必要条件之一（如一次性分配全部资源）</td><td><b>能</b>确保不发生，代价是资源利用率低</td></tr>
+          <tr><td>死锁<b>避免</b></td><td>事中，每次分配前</td><td>银行家算法：先试算，只在「系统仍处于安全状态」时才分配</td><td>能避免，但要知道未来需求</td></tr>
+          <tr><td>死锁<b>检测</b></td><td>事后</td><td>资源分配图化简／死锁定理</td><td>只能判断「有没有」，不能预防</td></tr>
+          <tr><td>死锁<b>解除</b></td><td>检测到之后</td><td>剥夺资源、撤销进程、进程回退</td><td>用来恢复</td></tr>
+        </tbody>
+      </table>
+      <p>逐条判：Ⅰ 对（剥夺资源是三大解除手段之一）；Ⅱ 对（预防就是靠破坏必要条件，理论上不可能死锁）；Ⅲ <b>错</b>——银行家算法判的是<b>安全状态</b>，不是「当前是否已死锁」，它在分配<b>前</b>做预测，而检测死锁要看资源分配图能不能化简；Ⅳ 对（死锁的定义就是一组进程互相等待彼此手里的资源，一个人凑不成局）。</p>
+    </div>
+
+    <div class="blk"><span class="lbl">关键步骤</span>
+      <ol class="steps">
+        <li><b>锁定 Ⅲ。</b>「银行家算法」四个字一出现，就要条件反射到「避免」而不是「检测」。它回答的问题是「这次分配会不会把系统带进不安全状态」，不是「现在死没死」。</li>
+        <li><b>确认 Ⅳ 的措辞。</b>「必然有两个或两个以上」——死锁至少两人成环（自己等自己手里的资源不算死锁，那叫「自我死锁」的特例，408 不讨论）。这句话是对的。</li>
+        <li><b>确认 Ⅱ 的「能确保」。</b>预防是静态的、彻底的；避免是动态的、依赖预测的；两者都能做到「不发生」，只是代价不同。所以 Ⅱ 成立。</li>
+        <li><b>组合出答案。</b>Ⅰ、Ⅱ、Ⅳ 成立 → B。</li>
+      </ol>
+    </div>
+
+    <div class="blk"><span class="lbl">易错点</span>
+      <ul class="pit">
+        <li><b>把「避免」当「检测」。</b>这是本题唯一的错项，也是最高频的混淆点。一句话记：<b>银行家算法算的是「将来会不会出事」，不是「现在出没出事」。</b></li>
+        <li><b>认为「预防能确保不发生」是错的。</b>有人觉得「预防也有漏洞」，但在 408 的语境里，破坏必要条件就是理论上杜绝，这句话是标准正确项。</li>
+        <li><b>认为 Ⅳ 错，理由是「一个进程也能死锁」。</b>单进程自我等待（如递归加锁同一把不可重入锁）在真实系统里确实可能，但不是 408 的讨论范围。</li>
+        <li><b>把「剥夺资源」当成预防手段。</b>剥夺属于<b>解除</b>；预防里的对应手段是「破坏不可剥夺条件」，即规定「申请不到就释放已有资源」。</li>
+      </ul>
+    </div>
+
+    <div class="teach"><span class="lbl">考点讲解</span>
+      <p><b>死锁的四个必要条件</b>：互斥、请求与保持、不可剥夺、循环等待。它们像四根柱子，抽掉任意一根，死锁就撑不起来——这就是「预防」的全部思想。</p>
+      <p><b>「安全状态」是什么：</b>假设所有进程都按某种顺序依次执行完毕，每一步都能满足它对资源的最大需求，这个顺序就叫安全序列。只要存在至少一个安全序列，系统就是安全的。<b>安全状态一定不死锁，不安全状态未必死锁</b>——这是银行家算法只做「避免」而不敢说「检测」的根本原因。</p>
+      <div class="analogy"><b>类比：</b>四个人过一座只能承重 3 人的桥。预防 = 规定一次最多上 3 个人（破坏条件，绝不超载）；避免 = 每次有人要上桥前先算一算「剩下的重量够不够所有人走完」（银行家算法）；检测 = 已经堵在桥上了，回头看看到底谁卡住了；解除 = 把其中一个人拽回来。</div>
+      <p><b>为什么预防的代价大：</b>「一次性分配全部资源」让进程占着大量暂时用不上的资源，「申请不到就释放」导致反复申请释放、进度倒退。所以现代系统多用「避免 + 检测」的组合，而不是全盘预防。</p>
+    </div>
+  </div>
+</article>
+
+<!-- ============ Q12 ============ -->
+<article class="card" id="q12">
+  <div class="card-head">
+    <div class="qnum" style="background:#0f766e">12</div>
+    <div class="t">
+      <h3>3 位序号、发送窗口 5，接收窗口最大能开多大</h3>
+      <div class="tags"><span class="tag y">2019</span><span class="tag">第 35 题</span><span class="tag type">单选 2 分</span><span class="tag net">计算机网络</span><span class="tag c-hi">置信度 高</span></div>
+    </div>
+  </div>
+  <div class="card-body">
+    <div class="blk"><span class="lbl">题目</span>
+      <div class="stem">
+        <p>对于滑动窗口协议，若分组序号采用 <b>3 比特</b>编号，发送窗口大小为 <b>5</b>，则接收窗口最大是（　）。</p>
+        <p class="ask">A. 2　　B. 3　　C. 4　　D. 5</p>
+      </div>
+    </div>
+
+    <div class="ans"><p><span class="k">答案</span>　<b>B（3）</b></p></div>
+
+    <div class="blk"><span class="lbl">解题思路</span>
+      <p>3 比特编号 → 序号空间只有 2<sup>3</sup> = <b>8</b> 个（0~7），用完要回绕。</p>
+      <p>滑动窗口有一条铁律：<b>W<sub>T</sub> + W<sub>R</sub> ≤ 2<sup>n</sup></b>。代入 5 + W<sub>R</sub> ≤ 8，得 <b>W<sub>R</sub> ≤ 3</b>。</p>
+      <p><b>为什么有这条铁律：</b>接收方要靠「序号落在不在我的接收窗口里」来判断这是新包还是重传的旧包。如果发送窗口和接收窗口加起来超过了序号空间，就会出现<b>同一个序号既是「窗口内的新包」又是「窗口外的旧包」</b>的情况，接收方无从分辨——要么把重传当新包收下（数据错乱），要么把新包当旧包丢掉（丢包）。</p>
+    </div>
+
+    <div class="blk"><span class="lbl">关键步骤</span>
+      <ol class="steps">
+        <li><b>算序号空间：</b>2<sup>3</sup> = 8。</li>
+        <li><b>套不等式：</b>W<sub>T</sub> + W<sub>R</sub> ≤ 8 → W<sub>R</sub> ≤ 3。</li>
+        <li><b>取最大：</b>W<sub>R</sub> = 3。</li>
+      </ol>
+      <p>顺带把三种协议的窗口上限也理一遍，考场上换个数就能答：</p>
+      <table class="tb small">
+        <thead><tr><th>协议</th><th>发送窗口 W<sub>T</sub></th><th>接收窗口 W<sub>R</sub></th><th>本题条件下</th></tr></thead>
+        <tbody>
+          <tr><td>停止-等待</td><td>1</td><td>1</td><td>—</td></tr>
+          <tr><td>后退 N 帧（GBN）</td><td>≤ 2<sup>n</sup> − 1 = 7</td><td>恒为 1</td><td>W<sub>T</sub>=5 合法</td></tr>
+          <tr><td>选择重传（SR）</td><td>≤ 2<sup>n−1</sup> = 4</td><td>= W<sub>T</sub>，且 ≤ 4</td><td>W<sub>T</sub>=5 <b>非法</b></td></tr>
+        </tbody>
+      </table>
+      <p>本题只问「滑动窗口协议」这个大类，用的是通用约束，所以按 W<sub>T</sub> + W<sub>R</sub> ≤ 2<sup>n</sup> 算。</p>
+    </div>
+
+    <div class="blk"><span class="lbl">易错点</span>
+      <ul class="pit">
+        <li><b>用 2<sup>n</sup> − 1 = 7 当接收窗口。</b>那是 GBN 对<b>发送</b>窗口的上限，而且 GBN 的接收窗口永远是 1。</li>
+        <li><b>用 2<sup>n−1</sup> = 4。</b>那是选择重传对<b>单个</b>窗口的上限，前提是 W<sub>T</sub> = W<sub>R</sub>；本题 W<sub>T</sub> 已经给成 5，超过 4，选择重传根本用不了这个配置。</li>
+        <li><b>把 n 当成 3 个序号。</b>3 比特是「位数」，序号是 0~7 共 8 个。差一位就差一倍。</li>
+        <li><b>不会用不等式，靠背「发送 7 接收 1」。</b>背结论在换数字时必翻车，记住 W<sub>T</sub> + W<sub>R</sub> ≤ 2<sup>n</sup> 这一条就够。</li>
+      </ul>
+    </div>
+
+    <div class="teach"><span class="lbl">考点讲解</span>
+      <p><b>滑动窗口在解决什么：</b>发送方不能一口气把数据全灌进网络（会把接收方撑爆），也不能发一个等一个确认（太慢）。窗口就是「<b>允许在途、还没被确认的包的数量上限</b>」。发出去一个，窗口右移一格；收到确认，窗口再右移。</p>
+      <div class="analogy"><b>类比：</b>序号像只有 8 个号码的取餐牌，循环使用。取餐口（接收方）桌上最多能摆 W<sub>R</sub> 份餐，出餐口（发送方）手里最多攥着 W<sub>T</sub> 张牌。如果两边加起来超过 8，第 9 份餐就会拿到和桌上某份<b>同一个号码</b>的牌，服务员分不清这份是新做的还是上一轮剩下的——所以两边加起来不能超过号码总数。</div>
+      <p><b>GBN 和 SR 的区别：</b>GBN 只要丢一个包，后面全部重传（接收方只按序收，窗口为 1）；SR 只重传出错那一个（接收方可以乱序缓存，窗口大于 1）。SR 效率高但实现复杂，要缓存乱序到达的包。</p>
+    </div>
+  </div>
+</article>
+
+<!-- ============ Q13 ============ -->
+<article class="card" id="q13">
+  <div class="card-head">
+    <div class="qnum" style="background:#0f766e">13</div>
+    <div class="t">
+      <h3>把一个 /20 切成 5 个子网，最小的能装多少台</h3>
+      <div class="tags"><span class="tag y">2019</span><span class="tag">第 37 题</span><span class="tag type">单选 2 分</span><span class="tag net">计算机网络</span><span class="tag c-hi">置信度 高</span></div>
+    </div>
+  </div>
+  <div class="card-body">
+    <div class="blk"><span class="lbl">题目</span>
+      <div class="stem">
+        <p>若将 101.200.16.0/20 划分为 <b>5 个子网</b>，则可能的<b>最小子网</b>的可分配 IP 地址数是（　）。</p>
+        <p class="ask">A. 126　　B. 254　　C. 510　　D. 1022</p>
+      </div>
+    </div>
+
+    <div class="ans"><p><span class="k">答案</span>　<b>B（254）</b></p></div>
+
+    <div class="blk"><span class="lbl">解题思路</span>
+      <p>/20 的地址块共 2<sup>12</sup> = <b>4096</b> 个地址。要变成 5 个<b>大小可以不等</b>的子网（VLSM，变长子网掩码）。</p>
+      <p>关键动作是「<b>对半切</b>」：每切一刀，把一个子网换成两个一半大的，<b>总数 +1</b>。从 1 个变成 5 个，正好要切 <b>4 刀</b>。</p>
+      <p>要让「最小的那个」尽可能小，就把 4 刀<b>全砍在同一支上</b>——像切蛋糕只切一角，一刀比一刀小：</p>
+      <table class="tb small">
+        <thead><tr><th>第几刀</th><th>切出来的子网</th><th>地址数</th><th>可用主机数</th></tr></thead>
+        <tbody>
+          <tr><td>起</td><td>/20</td><td class="num">4096</td><td class="num">4094</td></tr>
+          <tr><td>1</td><td>/21</td><td class="num">2048</td><td class="num">2046</td></tr>
+          <tr><td>2</td><td>/22</td><td class="num">1024</td><td class="num">1022</td></tr>
+          <tr><td>3</td><td>/23</td><td class="num">512</td><td class="num">510</td></tr>
+          <tr><td>4</td><td>/24</td><td class="num">256</td><td class="num">254</td></tr>
+        </tbody>
+      </table>
+      <p>4 刀之后一共 5 个子网（/21、/22、/23、/24、/24），加起来正好 2048+1024+512+256+256 = 4096，没多没少。其中最小的是 <b>/24</b>，可用地址 2<sup>8</sup> − 2 = <b>254</b>。</p>
+    </div>
+
+    <div class="blk"><span class="lbl">关键步骤</span>
+      <ol class="steps">
+        <li><b>算总量：</b>/20 → 主机位 32−20 = 12 位 → 4096 个地址。</li>
+        <li><b>数刀数：</b>子网数从 1 增到 5，每次 +1，所以 4 刀。</li>
+        <li><b>选策略：</b>题目只说「划分为 5 个子网」，没说必须等长。<b>不等长才能把最小子网做得更小</b>。</li>
+        <li><b>算最小：</b>一路切到底，最深那个是 /24 → 2<sup>8</sup> − 2 = 254。</li>
+        <li><b>减 2 的理由：</b>主机号全 0 是网络地址、全 1 是广播地址，都不能分配给主机。</li>
+      </ol>
+    </div>
+
+    <div class="blk"><span class="lbl">易错点</span>
+      <ul class="pit">
+        <li><b>默认「等长划分」，答 510。</b>5 个子网要 3 位子网号 → 8 个子网、每个 /23 → 510。这是最常见的错法，也是选项 C 的诱饵。题目问的是「<b>可能的</b>最小」，等价于允许 VLSM。</li>
+        <li><b>忘了减 2，答 256。</b>选项里虽没有 256，但推到 254 时忘记减 2 会犹豫。</li>
+        <li><b>算成 /25 或更小。</b>切 4 刀最多到 /24；要切到 /25 需要 5 刀，那会得到 6 个子网。</li>
+        <li><b>把「子网数 +1」记成「位数 +1」。</b>变长划分里每一刀只增加一个子网，不是增加一位掩码长度。</li>
+      </ul>
+    </div>
+
+    <div class="teach"><span class="lbl">考点讲解</span>
+      <p><b>子网划分的本质是「借位」：</b>从左往右，把主机位的一部分借出来当子网号。借 1 位切 2 块，借 2 位切 4 块，借 3 位切 8 块——<b>等长划分只能切出 2 的幂次个子网</b>。</p>
+      <p><b>VLSM 打破了这个限制：</b>不要求每块一样大，可以「大块给大楼、小块给机房」。因为每次都是对半切，所以任意正整数个子网都能凑出来（切 n−1 刀得 n 块）。代价是每个子网的掩码可能不同，路由表要写得更细。</p>
+      <div class="analogy"><b>类比：</b>一块 4096 平米的地要分给 5 个部门。等长分法是「划成 8 块每块 512 平米，只用 5 块」——浪费。变长分法是「先对半分出 2048，另一半再对半分 1024，再一半 512，再一半 256、256」，一共 5 块，地一点不剩。最小的那块 256 平米，盖房子只能占 254 平米（留出大门和围墙的位置）。</div>
+      <p><b>为什么「减 2」：</b>网络地址代表「这个子网本身」，广播地址代表「这个子网的所有主机」，两个都不能给某一台机器用。所以 n 位主机位能装 2<sup>n</sup> − 2 台。</p>
+    </div>
+  </div>
+</article>
+
+<h2 class="sec" id="s1"><span class="idx">03</span>考点串讲：四条主线</h2>
+<div class="secnote">13 道题不是 13 个孤立的知识点。下面把今天的题按四条主线重新串一遍——<b>同一道题可能出现在两条主线里，这不是重复，是它在不同层面上都有用</b>。</div>
+
+<div class="box chain">
+  <h4>主线一 · 数据结构：所有「O(1)」都是拿别的东西换来的</h4>
+  <p>今天四道数据结构题，其实在讲同一件事：<b>操作的代价不会消失，只会转移</b>。</p>
+  <ul class="tight">
+    <li><b>41 题</b>想让「取尾」变 O(1)，付出的代价是<b>一次 O(n) 的逆置</b>——把代价从「每次都付」变成「只付一次」。这就是典型的「预处理换查询」。</li>
+    <li><b>42 题</b>想让「入队出队都 O(1)」，付出的代价是<b>空间只增不减</b>——用「不回收结点」换来「不用搬移、不用扩容」。</li>
+    <li><b>8 题（散列）</b>想让「查找」接近 O(1)，付出的代价是<b>额外空间 + 冲突处理</b>，而且一旦堆积，性能会迅速退化到接近 O(n)。</li>
+    <li><b>10 题（快排）</b>想让「平均 O(n log n)」，付出的代价是<b>最坏退化成 O(n²)</b>——所以「趟」这个概念才有意义：每一趟都在为「最终位置」攒进度。</li>
+  </ul>
+  <p style="margin-bottom:0">考场上遇到「设计一个 XXX 使操作 O(1)」的题，先问自己三句：<b>① 我把什么代价挪走了？② 挪走之后它跑到哪去了（时间/空间/最坏情况）？③ 题目允许我付这个代价吗？</b>42 题就是被第三问卡住的——顺序存储的「扩容搬移」不被允许。</p>
+</div>
+
+<div class="box chain">
+  <h4>主线二 · 组成原理：45 与 46 是同一段代码的两次解剖</h4>
+  <p>这两题共用一张机器码表，但看的是完全不同的两层：</p>
+  <ul class="tight">
+    <li><b>45 题看「指令这一层」</b>：这条 call 多长（5 字节）→ 下一条在哪（0040102AH）→ 偏移怎么算（−42）→ 端序怎么排（小端）→ 乘出来会不会溢出（OF）。<b>全部围绕「一条指令自身」。</b></li>
+    <li><b>46 题看「存储这一层」</b>：这些地址落在哪一页（页号 00401H）→ 落在哪个 Cache 组（第 0 组）→ tag 多长（22 位）。<b>全部围绕「地址怎么被切开」。</b></li>
+  </ul>
+  <p>把两题连起来，就是一条完整的「程序怎么跑起来」的链条：</p>
+  <p style="margin-bottom:0"><b>取指令</b>（用 PC 当地址）→ <b>地址翻译</b>（分页：页号查页表得物理页框）→ <b>查 Cache</b>（tag 比对、组号定位）→ <b>译码执行</b>（call 改 PC，imul 置 OF）→ <b>异常处理</b>（OF=1 时陷入）。这条链上任何一环的位数算错，后面全崩——这也是 45 题占 16 分的原因：它不是一道题，是五个知识点的串联。</p>
+</div>
+
+<div class="box chain">
+  <h4>主线三 · 操作系统：资源永远不够，所以要排队、要淘汰、要防死锁</h4>
+  <p>今天四道 OS 题，正好对应「资源不够」的四种应对：</p>
+  <ul class="tight">
+    <li><b>43 题（哲学家）</b>——资源<b>同时</b>不够：碗和筷子都有限，多人抢。解法是<b>限流 + 定序</b>，防止大家卡成环。</li>
+    <li><b>44 题（磁盘）</b>——资源<b>位置</b>分散：数据散在不同柱面，磁头只有一个。解法是<b>调度</b>（SSTF 挑最近的），减少机械移动。</li>
+    <li><b>10 题（LRU）</b>——资源<b>容量</b>不够：页框只有 4 个，页比框多。解法是<b>淘汰</b>（换掉最久没用的）。</li>
+    <li><b>11 题（死锁）</b>——资源<b>分配策略</b>出错：四个条件凑齐就卡死。解法分四层：预防（事前拆条件）、避免（事中算安全）、检测（事后查图）、解除（剥夺/撤销/回退）。</li>
+  </ul>
+  <p style="margin-bottom:0">这四件事的共同骨架是：<b>先定义「资源是什么、有几个」，再定义「谁能拿、拿多久」，最后定义「拿不到怎么办」</b>。答 PV 题、调度题、置换题，都按这个顺序想，不容易漏。</p>
+</div>
+
+<div class="box chain">
+  <h4>主线四 · 网络：一个地址块，如何被切开又被隔开</h4>
+  <p>三道网络题讲的是同一枚硬币的两面：<b>切</b>与<b>隔</b>。</p>
+  <ul class="tight">
+    <li><b>13 题（VLSM）</b>是「切」的算术：/20 切成 5 块，最小 /24，254 台。</li>
+    <li><b>47 题</b>是「切」的结果怎么落到设备上：LAN1（0–63）与 LAN2（64–127）是两个子网，中间必须放<b>路由器</b>；子网内部用<b>交换机</b>扩端口。</li>
+    <li><b>47 题第 ⑷ 问</b>是「隔」的后果：广播地址 192.168.1.127 只在 LAN2 内泛洪，路由器挡住它，所以只有 H4 收得到。</li>
+    <li><b>12 题（滑动窗口）</b>是另一维度的「切」：把序号空间切成「窗口内」和「窗口外」，两边加起来不能超过一圈。</li>
+  </ul>
+  <p style="margin-bottom:0">一条好用的判断链：<b>先看掩码定子网边界 → 再看地址落在哪一段 → 再判断是同子网（交换机/直连）还是跨子网（路由器）→ 最后看是单播还是广播（决定泛洪范围）</b>。47 题四问，正好一步一步走完这条链。</p>
+</div>
+
+<div class="box warn">
+  <h4>补两个被弃用题目的考点（下列数字为<b>自编示例</b>，非真题原值）</h4>
+  <p><b>① CSMA/CD 的最小帧长。</b>公式只有一条：<b>最小帧长 = 2τ × 数据率</b>，其中 τ 是<b>单程</b>传播时延，2τ 叫「争用期」（最远两个站点往返一趟的时间）。为什么要这么长：发送方必须保证「在帧发完之前就能听到冲突」，否则帧已经发完、冲突才传回来，它就不会重传了。</p>
+  <p><b>自编示例：</b>100 Mb/s 以太网，最小帧长 64 B。64 B = 512 bit，2τ = 512 ÷ 10<sup>8</sup> = 5.12 μs，故 τ = <b>2.56 μs</b>。（注意：2019 原卷第 36 题流传的题干是「10 Mb/s + 128 B」，代进去得 τ = 51.2 μs，四个选项都对不上——详见文末「存疑核校」，所以本题未选。）</p>
+  <p style="margin-bottom:0"><b>② 多级反馈队列的平均等待时间。</b>算法只有三条规则：<b>新进程进 Q1；Q1 用完时间片没结束就降到 Q2；只有 Q1 空了才跑 Q2</b>。画一张时间轴（甘特图）按毫秒推进，把每个进程「到达—运行—等待—结束」四个时刻标出来，等待时间 = 结束时刻 − 到达时刻 − 实际占用 CPU 时间。<b>关键是要看清 Q2 内部按什么排序</b>（按剩余时间最短？还是先来先服务？），这一句不同，答案就不同——2019 第 27 题的争议正出在这里。</p>
+</div>
+
+<h2 class="sec" id="s2"><span class="idx">04</span>易错总结</h2>
+<div class="secnote">下表只收今天这 13 道题里真实会踩的坑，每条都能对应到具体题号，复习时可以直接当检查清单用。</div>
+
+<table class="tb small" id="pittb">
+  <thead><tr><th>题</th><th>典型错法</th><th>正确认识</th></tr></thead>
+  <tbody>
+    <tr><td>41</td><td>逆置后忘记把 p-&gt;next 置空</td><td>前半段尾巴还连着后半段，合并时咬成环，输出死循环。合并前必须彻底断开。</td></tr>
+    <tr><td>41</td><td>找中点用 while(q-&gt;next-&gt;next)</td><td>q 已是尾结点时 q-&gt;next 为 NULL，再取 -&gt;next 就崩。先判 q-&gt;next 再决定走不走第二步。</td></tr>
+    <tr><td>42</td><td>选顺序存储，理由「循环队列也 O(1)」</td><td>循环数组不能长大；扩容要 O(n) 搬移，违反「始终保持 O(1)」。四条要求是「且」。</td></tr>
+    <tr><td>42</td><td>出队时 free 结点</td><td>违反「空间只增不减」，且会把环切断。结点要留在环里等复用。</td></tr>
+    <tr><td>43</td><td>bowl 初值写 m</td><td>m ≥ n 时 n 人可同时持碗，再各持一根筷子照样死锁。必须取 min(n−1, m)。</td></tr>
+    <tr><td>43</td><td>先 P 筷子再 P 碗</td><td>限流失效：n 人先各抓一根筷子，再一起等第二根，环照样形成。碗必须在前。</td></tr>
+    <tr><td>44</td><td>忘了「每簇 2 个扇区」</td><td>柱面号 = 簇号 ÷ (每柱面扇区数 ÷ 2)，直接用 2000 去除得到的是扇区号。</td></tr>
+    <tr><td>44</td><td>SSTF 只算第一跳</td><td>磁头位置会随访问移动，每一跳都要从新位置重算距离。</td></tr>
+    <tr><td>45</td><td>递归次数答 11</td><td>基例是 n&gt;1 才递归，f1(1) 直接返回，f1(0) 不会被调用。</td></tr>
+    <tr><td>45</td><td>偏移量少减 5 / 把 call 当 4 字节</td><td>call 是 E8 + rel32 = 5 字节，基准是<b>下一条</b>指令地址。算完用机器码 D6 FF FF FF 回验。</td></tr>
+    <tr><td>45</td><td>溢出说成「精度丢失」</td><td>整数是模 2³² 截断，低位一个不差；浮点数才谈精度。</td></tr>
+    <tr><td>46</td><td>组数直接取 64 行</td><td>组数 = 行数 ÷ 路数 = 16，组号 4 位。tag = 32 − 6 − 4 = 22 位。</td></tr>
+    <tr><td>47</td><td>设备 1 选交换机</td><td>交换机不跨子网、不隔广播域。LAN1 与 LAN2 是不同子网，必须路由器。</td></tr>
+    <tr><td>47</td><td>IF1 配 192.168.1.253</td><td>那是 R 已占用的地址。/30 只有 .253 和 .254 可用，IF1 取 .254。</td></tr>
+    <tr><td>8</td><td>ASL 分母用表长 11</td><td>只对散列函数能取到的 7 个值求平均；且探查长度要数到<b>空槽</b>为止。</td></tr>
+    <tr><td>10</td><td>只记「每趟至少归位 1 个」</td><td>太弱，排除不掉 D。要加上「第二趟处理几个区间」：居中切 → 3 个，端点切 → 2 个。</td></tr>
+    <tr><td>29</td><td>缺页次数当置换次数</td><td>前 4 次是装入空框，不淘汰。置换 = 缺页 − 页框数 = 9 − 4 = 5。</td></tr>
+    <tr><td>29</td><td>LRU 与 FIFO 混用</td><td>按 FIFO 恰好得 4 次，正好是选项 B 的诱饵。要按「最久未被访问」挑受害者。</td></tr>
+    <tr><td>30</td><td>银行家算法用来「检测死锁」</td><td>它判的是<b>安全状态</b>，属于「避免」；检测死锁要看资源分配图能否化简。</td></tr>
+    <tr><td>35</td><td>接收窗口套 2<sup>n−1</sup>=4</td><td>那是选择重传且 W<sub>T</sub>=W<sub>R</sub> 时的上限。通用约束是 W<sub>T</sub>+W<sub>R</sub> ≤ 2<sup>n</sup>。</td></tr>
+    <tr><td>37</td><td>默认等长划分答 510</td><td>题目问「可能的最小」，允许 VLSM。连切 4 刀得 /24，254 台。</td></tr>
+  </tbody>
+</table>
+
+<h2 class="sec" id="s3"><span class="idx">05</span>答案速览</h2>
+<table class="tb small" id="anstb">
+  <thead><tr><th>#</th><th>题目</th><th>答案</th><th>一句话理由</th></tr></thead>
+  <tbody>
+    <tr><td class="num">1</td><td>2019-41<br>链表重排</td><td><b>O(n) / O(1)</b></td><td>找中点 + 后半逆置 + 交替合并，三步各一遍扫描</td></tr>
+    <tr><td class="num">2</td><td>2019-42<br>队列设计</td><td><b>循环链式队列<br>空：front==rear<br>满：front==rear-&gt;next</b></td><td>链式才能长大；牺牲一个空闲结点区分空满；出队不释放</td></tr>
+    <tr><td class="num">3</td><td>2019-43<br>哲学家</td><td><b>bowl = min(n−1, m)</b></td><td>碗做限流闸门，先 P 碗再 P 筷；≤ n−1 才不死锁</td></tr>
+    <tr><td class="num">4</td><td>2019-44<br>磁盘</td><td><b>300000KB≈293MB<br>100260→101660→110560→60005<br>柱面100 / 磁道5 / 扇区60<br>磁盘驱动程序</b></td><td>每柱面 1000 簇、每磁道 100 簇；SSTF 贪心最近</td></tr>
+    <tr><td class="num">5</td><td>2019-45<br>机器级</td><td><b>10 次；jle / call·jmp·ret<br>0040102AH、−2AH=FFFF FFD6H、小端<br>模 2³² 截断 → 改 long long<br>高 32 位非符号扩展 → 加陷入指令</b></td><td>五个独立小问，先读成 C 再逐问拆</td></tr>
+    <tr><td class="num">6</td><td>2019-46<br>分页 Cache</td><td><b>同页；6/4/22 位；第 0 组</b></td><td>组数=64÷4=16；组号=(块号 mod 16)=0</td></tr>
+    <tr><td class="num">7</td><td>2019-47<br>网络</td><td><b>路由器 / 交换机 / 交换机<br>仅设备1 配 IP：.254/30、.1/26、.65/26<br>NAT；只有 H4</b></td><td>跨子网必须路由器；广播止于路由</td></tr>
+    <tr><td class="num">8</td><td>2019-8<br>散列 ASL</td><td><b>C（6）</b></td><td>(9+8+7+6+5+4+3)/7 = 42/7</td></tr>
+    <tr><td class="num">9</td><td>2019-10<br>快排第二趟</td><td><b>D</b></td><td>只有 2 个归位元素，但两个枢轴候选都不在端点</td></tr>
+    <tr><td class="num">10</td><td>2019-29<br>LRU</td><td><b>C（5）</b></td><td>缺页 9 次，前 4 次装入空框，置换 5 次</td></tr>
+    <tr><td class="num">11</td><td>2019-30<br>死锁</td><td><b>B（Ⅰ、Ⅱ、Ⅳ）</b></td><td>银行家算法是「避免」，不是「检测」</td></tr>
+    <tr><td class="num">12</td><td>2019-35<br>滑动窗口</td><td><b>B（3）</b></td><td>W<sub>T</sub>+W<sub>R</sub> ≤ 2³ = 8，故 W<sub>R</sub> ≤ 3</td></tr>
+    <tr><td class="num">13</td><td>2019-37<br>子网划分</td><td><b>B（254）</b></td><td>切 4 刀得 /21、/22、/23、/24、/24，最小 /24</td></tr>
+  </tbody>
+</table>
+
+<h2 class="sec" id="s4"><span class="idx">06</span>存疑核校</h2>
+<div class="secnote">凡是我不能把「答案」和「依据」同时钉死的，都列在这里。不猜、不糊弄。</div>
+
+<div class="box warn">
+  <h4>① 45 题第 ⑸ 问的第二小问：置信度<b>中</b></h4>
+  <p>问的是「要使 CPU 在发生溢出时转异常处理，编译器应在 imul 指令后加一条什么指令」。我按<b>「溢出陷入指令（如 x86 的 INTO）」</b>作答，理由是题干明写「转<b>异常处理</b>」，只有陷入类指令能主动产生内部异常、进入内核的异常处理流程。</p>
+  <p style="margin-bottom:0">但也能看到把答案写成 <b>「jo 指令（溢出则跳转到异常处理程序）」</b> 的资料。两者差别在于：<code>jo</code> 只是条件转移，跳到用户自己写的处理代码；<code>INTO</code> 才是真正的「陷入」。我倾向 INTO，但不能百分之百确认官方表述用的是哪个词，故整题标注「中」。<b>考场上写「溢出陷入指令（陷入指令／trap）」，并附一句「等价地用 jo 跳转到异常处理程序」，两头都占。</b></p>
+</div>
+
+<div class="box warn">
+  <h4>② 44 题第 ⑴ 问的容量单位：两种写法都对，但要说清口径</h4>
+  <p style="margin-bottom:0">307 200 000 B。按 2<sup>10</sup> 进制是 <b>300 000 KB ≈ 293 MB</b>；按 10<sup>6</sup> 进制是 <b>307.2 MB</b>。408 对存储容量历来用 2 进制，所以我首选 300 000 KB / 293 MB。两种写法阅卷都认，写清「1KB = 1024B」即可。</p>
+</div>
+
+<div class="box warn">
+  <h4>③ 47 题第 ⑵ 问：IF1 是 .254，不是 .253</h4>
+  <p style="margin-bottom:0">网上流传的一份解析把 IF1 写成 192.168.1.253/30，但图中 R 的对接接口已经是 192.168.1.253/30，同一链路上不可能重复。按 /30 只有两个可用地址（.253、.254）推断，IF1 只能是 <b>.254/30</b>。这一点我按逻辑判定，并有官方答案印证，置信度高。</p>
+</div>
+
+<div class="box warn">
+  <h4>④ 主动弃用：2019 第 27 题（二级反馈队列）</h4>
+  <p>题干：Q1 用时间片 10 ms 的轮转，Q2 用短进程优先，Q1 优先且为空时才调度 Q2；P1、P2 需要 30 ms、20 ms，求平均等待时间。</p>
+  <p>按字面推演：0–10 跑 P1，10–20 跑 P2；t=20 时 Q2 里有 P1（剩 20）和 P2（剩 10），短者优先 → P2 先跑 20–30 结束，P1 跑 30–50 结束。等待时间 P1 = 50−30 = 20，P2 = 30−20 = 10，<b>平均 15 ms</b>。</p>
+  <p>若把 Q2 当成「先来先服务」（P1 先进 Q2，所以先跑），则是 P1 跑 20–40、P2 跑 40–60，等待 P1 = 10、P2 = 40，<b>平均 25 ms</b>。</p>
+  <p style="margin-bottom:0">流传答案表给的是 25 ms，与「短进程优先」的字面含义冲突。<b>我无法判断是题干漏了条件，还是答案表抄错</b>，所以本题不入选。若你在别处看到这题，请按卷面原文的措辞判断 Q2 到底按什么排序，并在答卷上写明假设。</p>
+</div>
+
+<div class="box warn">
+  <h4>⑤ 主动弃用：2019 第 36 题（CSMA/CD 最小帧长）</h4>
+  <p>流传题干：「10 Mb/s 局域网，最小帧长 128 B」。代入 最小帧长 = 2τ × 数据率：128×8 ÷ 10<sup>7</sup> = 102.4 μs = 2τ，得 τ = <b>51.2 μs</b>。四个选项 2.56 / 5.12 / 10.24 / 20.48 μs <b>一个都不对</b>。</p>
+  <p style="margin-bottom:0">若题干实为「100 Mb/s、64 B」，则 2τ = 5.12 μs、τ = 2.56 μs，正好落在选项 A 上。<b>由此推测流传版本的「10」和「128」被改过，但原始数字我无法确证</b>，故本题不入选，只在「考点串讲」里用自编数据讲公式。</p>
+</div>
+
+<h2 class="sec" id="s5"><span class="idx">07</span>下期计划</h2>
+<div class="box">
+  <p><b>主轴：2020 年卷。</b>开写前必须先核 2020 卷综合题的真实科目顺序（2018、2019 两年的顺序就不一样，不能再凭印象排）。</p>
+  <p><b>要补的空白（本期仍未覆盖）：</b></p>
+  <ul class="tight">
+    <li><b>B 树 / B+ 树的插入与删除</b>——尤其是「分裂向上冒、删除借兄弟」这两步，光看文字很难懂，要配分裂前后对比图。</li>
+    <li><b>最短路径手算</b>——Dijkstra 的每一步表格（顶点集 S、dist 数组、被选中的点），以及为什么它不能处理负权。</li>
+    <li><b>TCP 拥塞控制</b>——慢开始、拥塞避免、快重传、快恢复四个阶段画在同一张 cwnd 曲线上，标出 ssthresh 的三次变化。</li>
+    <li><b>进程调度</b>——把本期弃用的反馈队列补上，另外配一道 FCFS/SJF/RR 三算法对比，用甘特图对照。</li>
+  </ul>
+  <p style="margin-bottom:0"><b>体例不变：</b>10~15 题、必含大题、逐题标年份题号题型科目、六段式（题目→答案→思路→步骤→易错→考点讲解），答案能自算的一律自算并写出验算，拿不准的明确标注。</p>
+</div>
+
+<footer class="end">
+  <p>本期共 13 题 / 82 分，覆盖 2019 年卷的 41、42、43、44、45、46、47、8、10、29、30、35、37 题。所有数值均经二次验算：45 题用机器码反验偏移量，46 题用位运算反验组号，44 题用 2×簇号反验扇区号，47 题用子网边界反验广播地址。</p>
+  <p style="margin-bottom:0">标注「中」的部分集中在 45 题第 ⑸ 问的官方表述，详见「存疑核校」。若你手上的官方答案与本文不同，以原卷为准，并欢迎指出——下一期会在开头更正。</p>
+</footer>
+
+</div>
+<a href="../index.html" class="site-back">&larr; 返回目录</a>
+</body>
+</html>
