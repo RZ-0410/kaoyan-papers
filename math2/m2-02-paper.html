@@ -86,6 +86,20 @@
 
   .status{display:flex; gap:10px; align-items:center; font-size:13px; color:var(--ink3); margin-top:8px;}
   .box{display:inline-block; width:20px; height:20px; border:1.5px solid #c3cede; border-radius:4px; background:#fff;}
+
+/* === 站点补丁：窄屏表格改为横向滚动，避免逐字挤压 === */
+@media (max-width:760px){
+  table{display:block; width:100%; overflow-x:auto; -webkit-overflow-scrolling:touch;}
+  th,td{white-space:nowrap;}
+}
+
+.site-back{position:fixed; left:16px; bottom:16px; z-index:99999;
+  font-family:ui-sans-serif,system-ui,"Microsoft YaHei",sans-serif;
+  font-size:13px; line-height:1; padding:10px 15px; border-radius:999px;
+  background:rgba(28,36,49,.85); color:#fff; text-decoration:none;
+  box-shadow:0 4px 16px rgba(0,0,0,.22); transition:background .16s ease;}
+.site-back:hover{background:#9c3226;}
+@media print{.site-back{display:none;}}
 </style>
 </head>
 <body>
@@ -361,5 +375,6 @@
 </section>
 
 </div>
+<a href="../index.html" class="site-back">&larr; 返回目录</a>
 </body>
 </html>

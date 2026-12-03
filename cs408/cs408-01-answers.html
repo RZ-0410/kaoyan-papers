@@ -35,6 +35,20 @@ pre { background: var(--band); padding: 10px 12px; border-radius: 4px; overflow-
   h2 { page-break-after: avoid; }
   @page { size: A4; margin: 16mm 14mm; }
 }
+
+/* === 站点补丁：窄屏表格改为横向滚动，避免逐字挤压 === */
+@media (max-width:760px){
+  table{display:block; width:100%; overflow-x:auto; -webkit-overflow-scrolling:touch;}
+  th,td{white-space:nowrap;}
+}
+
+.site-back{position:fixed; left:16px; bottom:16px; z-index:99999;
+  font-family:ui-sans-serif,system-ui,"Microsoft YaHei",sans-serif;
+  font-size:13px; line-height:1; padding:10px 15px; border-radius:999px;
+  background:rgba(28,36,49,.85); color:#fff; text-decoration:none;
+  box-shadow:0 4px 16px rgba(0,0,0,.22); transition:background .16s ease;}
+.site-back:hover{background:#9c3226;}
+@media print{.site-back{display:none;}}
 </style>
 </head>
 <body>
@@ -1247,5 +1261,6 @@ P5() {  P(S45);
   <p>本册由「考研计算机408命题研判团」编制。全部答案经独立验算。</p>
 </footer>
 
+<a href="../index.html" class="site-back">&larr; 返回目录</a>
 </body>
 </html>
