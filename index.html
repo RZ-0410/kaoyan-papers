@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>考研资料站 · 数学二 &amp; 408</title>
+<meta name="description" content="考研数学二与 408 的考点分析、专项练习卷与答案详解。">
+<style>
+  :root{
+    --ink:#1c2431;
+    --ink-soft:#5b6472;
+    --line:#e4e0d8;
+    --paper:#faf8f4;
+    --card:#ffffff;
+    --accent:#9c3226;
+    --accent-soft:#f4e7e4;
+    --blue:#2f5d8a;
+    --blue-soft:#e8eff6;
+    --green:#3c6b52;
+    --green-soft:#e8f1ea;
+  }
+  *{box-sizing:border-box;}
+  html{-webkit-text-size-adjust:100%;}
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--ink);
+    font-family:"Songti SC","Noto Serif CJK SC",Georgia,"Microsoft YaHei",serif;
+    line-height:1.7;
+    font-size:16px;
+  }
+  .wrap{max-width:880px;margin:0 auto;padding:0 24px 96px;}
+
+  header{
+    padding:72px 0 40px;
+    border-bottom:1px solid var(--line);
+  }
+  .eyebrow{
+    font-family:ui-sans-serif,system-ui,"Microsoft YaHei",sans-serif;
+    font-size:12px;
+    letter-spacing:.22em;
+    text-transform:uppercase;
+    color:var(--accent);
+    margin:0 0 18px;
+  }
+  h1{
+    font-size:clamp(30px,5vw,42px);
+    line-height:1.25;
+    margin:0 0 16px;
+    font-weight:700;
+    letter-spacing:.01em;
+  }
+  .lede{
+    margin:0;
+    color:var(--ink-soft);
+    font-size:16px;
+    max-width:38em;
+  }
+  .meta{
+    margin-top:22px;
+    font-family:ui-sans-serif,system-ui,"Microsoft YaHei",sans-serif;
+    font-size:13px;
+    color:#8b8377;
+  }
+
+  section{padding-top:56px;}
+  .sec-head{
+    display:flex;
+    align-items:baseline;
+    gap:14px;
+    margin-bottom:6px;
+  }
+  h2{
+    font-size:22px;
+    margin:0;
+    font-weight:700;
+    letter-spacing:.02em;
+  }
+  .tag{
+    font-family:ui-sans-serif,system-ui,"Microsoft YaHei",sans-serif;
+    font-size:11px;
+    letter-spacing:.1em;
+    padding:3px 9px;
+    border-radius:999px;
+    color:#fff;
+    transform:translateY(-2px);
+  }
+  .tag.math{background:var(--blue);}
+  .tag.cs{background:var(--green);}
+  .sec-note{
+    color:var(--ink-soft);
+    font-size:14px;
+    margin:0 0 26px;
+  }
+
+  .list{display:flex;flex-direction:column;gap:14px;}
+
+  .item{
+    display:grid;
+    grid-template-columns:1fr auto;
+    gap:20px;
+    align-items:center;
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:10px;
+    padding:20px 22px;
+    text-decoration:none;
+    color:inherit;
+    transition:border-color .18s ease, transform .18s ease, box-shadow .18s ease;
+  }
+  .item:hover{
+    border-color:#c9c2b4;
+    transform:translateY(-1px);
+    box-shadow:0 6px 18px rgba(28,36,49,.07);
+  }
+  .item h3{
+    margin:0 0 5px;
+    font-size:17px;
+    font-weight:700;
+  }
+  .item p{
+    margin:0;
+    font-size:13.5px;
+    color:var(--ink-soft);
+    line-height:1.6;
+  }
+  .pills{
+    display:flex;
+    gap:8px;
+    flex-wrap:wrap;
+    justify-content:flex-end;
+  }
+  .pill{
+    font-family:ui-sans-serif,system-ui,"Microsoft YaHei",sans-serif;
+    font-size:12.5px;
+    padding:6px 14px;
+    border-radius:6px;
+    white-space:nowrap;
+    text-decoration:none;
+    border:1px solid transparent;
+    transition:background .16s ease, color .16s ease;
+  }
+  .pill.q{background:var(--blue-soft);color:var(--blue);border-color:#cfdded;}
+  .pill.q:hover{background:var(--blue);color:#fff;border-color:var(--blue);}
+  .pill.a{background:var(--accent-soft);color:var(--accent);border-color:#edd6d1;}
+  .pill.a:hover{background:var(--accent);color:#fff;border-color:var(--accent);}
+  .pill.single{background:#f0eee8;color:#5f5850;border-color:#e2ded4;}
+  .pill.single:hover{background:#5f5850;color:#fff;border-color:#5f5850;}
+  .cs .pill.q{background:var(--green-soft);color:var(--green);border-color:#cfdcd2;}
+  .cs .pill.q:hover{background:var(--green);color:#fff;border-color:var(--green);}
+
+  footer{
+    margin-top:72px;
+    padding-top:24px;
+    border-top:1px solid var(--line);
+    font-family:ui-sans-serif,system-ui,"Microsoft YaHei",sans-serif;
+    font-size:13px;
+    color:#8b8377;
+    display:flex;
+    justify-content:space-between;
+    gap:16px;
+    flex-wrap:wrap;
+  }
+  footer a{color:var(--ink-soft);text-decoration:none;border-bottom:1px solid var(--line);}
+  footer a:hover{color:var(--accent);border-color:var(--accent);}
+
+  @media (max-width:640px){
+    header{padding:48px 0 32px;}
+    .wrap{padding:0 18px 72px;}
+    .item{grid-template-columns:1fr;gap:14px;}
+    .pills{justify-content:flex-start;}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <p class="eyebrow">Postgraduate Entrance Exam</p>
+    <h1>考研资料站</h1>
+    <p class="lede">数学二与 408 的考点梳理、命题趋势分析、专项练习卷。每套卷分「题目卷」与「答案详解册」两册。</p>
+    <p class="meta">共 3 套卷 · 持续更新</p>
+  </header>
+
+  <section>
+    <div class="sec-head">
+      <h2>数学二</h2>
+      <span class="tag math">MATH II</span>
+    </div>
+    <p class="sec-note">高频考点趋势分析，加两套专项巩固卷。</p>
+    <div class="list">
+
+      <a class="item" href="math2/trends.html">
+        <div>
+          <h3>高频考点趋势与专项练习卷</h3>
+          <p>近十五年真题的考点分布、命题轮换规律与重点预测。</p>
+        </div>
+        <div class="pills"><span class="pill single">阅读全文</span></div>
+      </a>
+
+      <div class="item">
+        <div>
+          <h3>专项练习卷 M2-01</h3>
+          <p>极限、微分中值定理、积分技巧等高频题型专项。</p>
+        </div>
+        <div class="pills">
+          <a class="pill q" href="math2/m2-01-paper.html">题目卷</a>
+          <a class="pill a" href="math2/m2-01-answers.html">答案详解</a>
+        </div>
+      </div>
+
+      <div class="item">
+        <div>
+          <h3>线性代数专项巩固卷 M2-02</h3>
+          <p>矩阵、向量组、特征值、二次型的系统巩固。</p>
+        </div>
+        <div class="pills">
+          <a class="pill q" href="math2/m2-02-paper.html">题目卷</a>
+          <a class="pill a" href="math2/m2-02-answers.html">答案详解</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="cs">
+    <div class="sec-head">
+      <h2>计算机 408</h2>
+      <span class="tag cs">CS 408</span>
+    </div>
+    <p class="sec-note">四门专业课的考点框架，加一套综合卷。</p>
+    <div class="list">
+
+      <a class="item" href="cs408/framework.html">
+        <div>
+          <h3>408 考点框架与题型全解</h3>
+          <p>数据结构、计算机组成、操作系统、网络的完整知识树。</p>
+        </div>
+        <div class="pills"><span class="pill single">阅读全文</span></div>
+      </a>
+
+      <div class="item">
+        <div>
+          <h3>综合练习卷 CS408-01</h3>
+          <p>四科交叉命题，按真题分值分布组卷。</p>
+        </div>
+        <div class="pills">
+          <a class="pill q" href="cs408/cs408-01-paper.html">题目卷</a>
+          <a class="pill a" href="cs408/cs408-01-answers.html">答案详解</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <footer>
+    <span>RZ-0410 · 建于 2026 年 12 月</span>
+    <a href="https://github.com/RZ-0410">GitHub</a>
+  </footer>
+
+</div>
+</body>
+</html>

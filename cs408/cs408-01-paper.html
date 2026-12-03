@@ -1,0 +1,751 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CS408-01 题目卷</title>
+<style>
+:root { --ink:#1a1a1a; --muted:#5b6470; --line:#d7dbe0; --band:#f5f7f9; --accent:#1f4e8c; }
+* { box-sizing: border-box; }
+body { max-width: 820px; margin: 0 auto; padding: 28px 20px 60px;
+       font-family: "Songti SC","SimSun","Times New Roman",serif;
+       font-size: 15px; line-height: 1.75; color: var(--ink); background:#fff; }
+h1 { font-size: 22px; line-height: 1.4; margin: 0 0 12px; }
+h2 { font-size: 17px; margin: 28px 0 12px; padding-bottom: 6px; border-bottom: 2px solid var(--accent); }
+.paper-meta { list-style: none; padding: 0; margin: 0 0 8px; color: var(--muted); font-size: 14px; }
+.paper-meta li { display: inline-block; margin-right: 18px; }
+.paper-note { background: var(--band); border-left: 3px solid var(--accent); padding: 8px 12px; margin: 12px 0 0; font-size: 14px; }
+table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+th, td { border: 1px solid var(--line); padding: 6px 8px; text-align: left; }
+thead th, tfoot td { background: var(--band); }
+.question, .answer { margin: 22px 0; padding: 14px 16px; border: 1px solid var(--line); border-radius: 4px; }
+.q-head, .a-head { margin: 0 0 8px; font-size: 13px; color: var(--muted); }
+.q-id { font-weight: 700; color: var(--accent); margin-right: 10px; letter-spacing: .3px; }
+.a-key { font-weight: 700; color: #a03030; }
+.q-options { list-style: none; padding-left: 0; margin: 10px 0 0; }
+.q-options li { margin: 4px 0; }
+.q-stem p { margin: 6px 0; }
+pre, code { font-family: Consolas,"Courier New",monospace; font-size: 13.5px; }
+pre { background: var(--band); padding: 10px 12px; border-radius: 4px; overflow-x: auto; }
+dl.a-body { margin: 0; }
+dl.a-body dt { font-weight: 700; margin-top: 10px; color: var(--accent); }
+dl.a-body dd { margin: 4px 0 0 0; }
+@media print {
+  body { max-width: none; padding: 0; font-size: 11.5pt; }
+  .question, .answer { border: none; border-bottom: 1px dashed var(--line); page-break-inside: avoid; }
+  h2 { page-break-after: avoid; }
+  @page { size: A4; margin: 16mm 14mm; }
+}
+</style>
+</head>
+<body>
+
+<header class="paper-head">
+  <h1>考研计算机学科专业基础综合（408）模拟试卷 · CS408-01</h1>
+  <ul class="paper-meta">
+    <li>考试时间：180 分钟</li>
+    <li>满分：150 分</li>
+    <li>题量：47 题（单选 40 题 + 综合应用 7 题）</li>
+    <li>难度分布：基础 17 题 / 中等 21 题 / 拔高 7 题 / 压轴 2 题</li>
+  </ul>
+  <p class="paper-note">答题前请先阅读全部题目。单选题每题只有一个正确选项。本卷为题目卷，不含答案与解析。</p>
+</header>
+
+<section class="coverage-table">
+  <h2>考点分布表</h2>
+  <table>
+    <thead>
+      <tr><th>科目</th><th>考点</th><th>题号</th><th>题型</th><th>分值</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>数据结构</td><td>完全二叉树的性质</td><td>CS408-01-Q01</td><td>单选</td><td>2</td></tr>
+      <tr><td>数据结构</td><td>二叉树遍历</td><td>CS408-01-Q02</td><td>单选</td><td>2</td></tr>
+      <tr><td>数据结构</td><td>哈夫曼树与编码</td><td>CS408-01-Q03</td><td>单选</td><td>2</td></tr>
+      <tr><td>数据结构</td><td>图的存储</td><td>CS408-01-Q04</td><td>单选</td><td>2</td></tr>
+      <tr><td>数据结构</td><td>图的连通性与环</td><td>CS408-01-Q05</td><td>单选</td><td>2</td></tr>
+      <tr><td>数据结构</td><td>最小生成树的性质</td><td>CS408-01-Q06</td><td>单选</td><td>2</td></tr>
+      <tr><td>数据结构</td><td>折半查找判定树</td><td>CS408-01-Q07</td><td>单选</td><td>2</td></tr>
+      <tr><td>数据结构</td><td>B 树与 B+ 树</td><td>CS408-01-Q08</td><td>单选</td><td>2</td></tr>
+      <tr><td>数据结构</td><td>平衡二叉树</td><td>CS408-01-Q09</td><td>单选</td><td>2</td></tr>
+      <tr><td>数据结构</td><td>排序算法的比较与选择</td><td>CS408-01-Q10</td><td>单选</td><td>2</td></tr>
+      <tr><td>数据结构</td><td>基数排序</td><td>CS408-01-Q11</td><td>单选</td><td>2</td></tr>
+      <tr><td>计算机组成原理</td><td>Cache 组相联映射</td><td>CS408-01-Q12</td><td>单选</td><td>2</td></tr>
+      <tr><td>计算机组成原理</td><td>多级 Cache 的平均访问时间</td><td>CS408-01-Q13</td><td>单选</td><td>2</td></tr>
+      <tr><td>计算机组成原理</td><td>IEEE 754 单精度浮点数</td><td>CS408-01-Q14</td><td>单选</td><td>2</td></tr>
+      <tr><td>计算机组成原理</td><td>移码</td><td>CS408-01-Q15</td><td>单选</td><td>2</td></tr>
+      <tr><td>计算机组成原理</td><td>补码加法与溢出判断</td><td>CS408-01-Q16</td><td>单选</td><td>2</td></tr>
+      <tr><td>计算机组成原理</td><td>寻址方式与有效地址</td><td>CS408-01-Q17</td><td>单选</td><td>2</td></tr>
+      <tr><td>计算机组成原理</td><td>主存容量扩展</td><td>CS408-01-Q18</td><td>单选</td><td>2</td></tr>
+      <tr><td>计算机组成原理</td><td>多模块交叉存储器</td><td>CS408-01-Q19</td><td>单选</td><td>2</td></tr>
+      <tr><td>计算机组成原理</td><td>指令流水线的数据冒险</td><td>CS408-01-Q20</td><td>单选</td><td>2</td></tr>
+      <tr><td>计算机组成原理</td><td>总线带宽</td><td>CS408-01-Q21</td><td>单选</td><td>2</td></tr>
+      <tr><td>计算机组成原理</td><td>中断处理过程</td><td>CS408-01-Q22</td><td>单选</td><td>2</td></tr>
+      <tr><td>操作系统</td><td>用信号量实现前驱图</td><td>CS408-01-Q23</td><td>单选</td><td>2</td></tr>
+      <tr><td>操作系统</td><td>死锁与资源分配</td><td>CS408-01-Q24</td><td>单选</td><td>2</td></tr>
+      <tr><td>操作系统</td><td>处理机调度算法特性</td><td>CS408-01-Q25</td><td>单选</td><td>2</td></tr>
+      <tr><td>操作系统</td><td>分段存储管理的越界判断</td><td>CS408-01-Q26</td><td>单选</td><td>2</td></tr>
+      <tr><td>操作系统</td><td>页面置换的 Belady 异常</td><td>CS408-01-Q27</td><td>单选</td><td>2</td></tr>
+      <tr><td>操作系统</td><td>有效访问时间（含 TLB）</td><td>CS408-01-Q28</td><td>单选</td><td>2</td></tr>
+      <tr><td>操作系统</td><td>索引结点的多级索引</td><td>CS408-01-Q29</td><td>单选</td><td>2</td></tr>
+      <tr><td>操作系统</td><td>磁盘调度算法</td><td>CS408-01-Q30</td><td>单选</td><td>2</td></tr>
+      <tr><td>操作系统</td><td>SPOOLing 技术</td><td>CS408-01-Q31</td><td>单选</td><td>2</td></tr>
+      <tr><td>操作系统</td><td>文件的物理结构</td><td>CS408-01-Q32</td><td>单选</td><td>2</td></tr>
+      <tr><td>计算机网络</td><td>DNS 查询</td><td>CS408-01-Q33</td><td>单选</td><td>2</td></tr>
+      <tr><td>计算机网络</td><td>HTTP 持久连接</td><td>CS408-01-Q34</td><td>单选</td><td>2</td></tr>
+      <tr><td>计算机网络</td><td>TCP 序号与有效数据长度</td><td>CS408-01-Q35</td><td>单选</td><td>2</td></tr>
+      <tr><td>计算机网络</td><td>TCP 流量控制与发送窗口</td><td>CS408-01-Q36</td><td>单选</td><td>2</td></tr>
+      <tr><td>计算机网络</td><td>IP 分片与重组</td><td>CS408-01-Q37</td><td>单选</td><td>2</td></tr>
+      <tr><td>计算机网络</td><td>最长前缀匹配</td><td>CS408-01-Q38</td><td>单选</td><td>2</td></tr>
+      <tr><td>计算机网络</td><td>CSMA/CD 与最小帧长</td><td>CS408-01-Q39</td><td>单选</td><td>2</td></tr>
+      <tr><td>计算机网络</td><td>CRC 循环冗余校验</td><td>CS408-01-Q40</td><td>单选</td><td>2</td></tr>
+      <tr><td>数据结构</td><td>图的拓扑排序与关键路径</td><td>CS408-01-Q41</td><td>综合</td><td>12</td></tr>
+      <tr><td>数据结构</td><td>散列表的构造与加权平均查找长度</td><td>CS408-01-Q42</td><td>综合</td><td>11</td></tr>
+      <tr><td>计算机组成原理</td><td>指令流水线</td><td>CS408-01-Q43</td><td>综合</td><td>12</td></tr>
+      <tr><td>计算机组成原理</td><td>Cache 与存储系统</td><td>CS408-01-Q44</td><td>综合</td><td>11</td></tr>
+      <tr><td>操作系统</td><td>PV 操作与前驱关系</td><td>CS408-01-Q45</td><td>综合</td><td>8</td></tr>
+      <tr><td>操作系统</td><td>页面置换与缺页率</td><td>CS408-01-Q46</td><td>综合</td><td>7</td></tr>
+      <tr><td>计算机网络</td><td>子网划分与路由聚合</td><td>CS408-01-Q47</td><td>综合</td><td>9</td></tr>
+    </tbody>
+    <tfoot>
+      <tr><td colspan="4">合计</td><td>150</td></tr>
+    </tfoot>
+  </table>
+</section>
+
+<section class="part part-1">
+  <h2>一、单项选择题（第 1—40 题，每题 2 分，共 80 分）</h2>
+  <article class="question" id="CS408-01-Q01">
+    <p class="q-head"><span class="q-id">CS408-01-Q01</span><span class="q-tags">数据结构 · 2 分 · 基础 · 考点：完全二叉树的性质</span></p>
+    <div class="q-stem">
+      <p>一棵完全二叉树共有 1000 个结点。结点按层序编号，根结点编号为 1。该二叉树中叶结点的编号区间是（　）。</p>
+    </div>
+    <ol class="q-options">
+      <li>A. 500 到 1000</li>
+      <li>B. 501 到 1000</li>
+      <li>C. 501 到 999</li>
+      <li>D. 511 到 1000</li>
+    </ol>
+  </article>
+
+  <article class="question" id="CS408-01-Q02">
+    <p class="q-head"><span class="q-id">CS408-01-Q02</span><span class="q-tags">数据结构 · 2 分 · 中等 · 考点：二叉树遍历</span></p>
+    <div class="q-stem">
+      <p>某二叉树的前序遍历序列为 ABDCE，后序遍历序列为 DBECA。该二叉树中度为 1 的结点个数是（　）。</p>
+    </div>
+    <ol class="q-options">
+      <li>A. 1</li>
+      <li>B. 2</li>
+      <li>C. 3</li>
+      <li>D. 4</li>
+    </ol>
+  </article>
+
+  <article class="question" id="CS408-01-Q03">
+    <p class="q-head"><span class="q-id">CS408-01-Q03</span><span class="q-tags">数据结构 · 2 分 · 基础 · 考点：哈夫曼树与编码</span></p>
+    <div class="q-stem">
+      <p>关于哈夫曼编码，下列说法中错误的是（　）。</p>
+    </div>
+    <ol class="q-options">
+      <li>A. 哈夫曼编码是一种前缀编码，任一编码都不是另一编码的前缀</li>
+      <li>B. 字符的出现频率越高，其哈夫曼编码的长度越短</li>
+      <li>C. 对给定的一组字符频度，哈夫曼树是唯一的，从而哈夫曼编码也是唯一的</li>
+      <li>D. 哈夫曼编码的总码长等于哈夫曼树的带权路径长度</li>
+    </ol>
+  </article>
+
+  <article class="question" id="CS408-01-Q04">
+    <p class="q-head"><span class="q-id">CS408-01-Q04</span><span class="q-tags">数据结构 · 2 分 · 基础 · 考点：图的存储</span></p>
+    <div class="q-stem">
+      <p>某无向图的邻接矩阵为 6×6 的矩阵，主对角线元素全为 0，其余元素全为 1。该图的边数是（　）。</p>
+    </div>
+    <ol class="q-options">
+      <li>A. 6</li>
+      <li>B. 15</li>
+      <li>C. 30</li>
+      <li>D. 36</li>
+    </ol>
+  </article>
+
+  <article class="question" id="CS408-01-Q05">
+    <p class="q-head"><span class="q-id">CS408-01-Q05</span><span class="q-tags">数据结构 · 2 分 · 中等 · 考点：图的连通性与环</span></p>
+    <div class="q-stem">
+      <p>一个含 8 个顶点、10 条边的无向连通图，下列判断正确的是（　）。</p>
+    </div>
+    <ol class="q-options">
+      <li>A. 该图一定是树，没有回路</li>
+      <li>B. 该图一定存在回路</li>
+      <li>C. 该图可能存在回路，也可能没有回路，无法判断</li>
+      <li>D. 该图一定是完全图</li>
+    </ol>
+  </article>
+
+  <article class="question" id="CS408-01-Q06">
+    <p class="q-head"><span class="q-id">CS408-01-Q06</span><span class="q-tags">数据结构 · 2 分 · 中等 · 考点：最小生成树的性质</span></p>
+    <div class="q-stem">
+      <p>关于带权连通无向图的最小生成树，下列说法正确的是（　）。</p>
+    </div>
+    <ol class="q-options">
+      <li>A. 若图中各条边的权值互不相同，则最小生成树是唯一的</li>
+      <li>B. 图中权值最小的边一定属于每一棵最小生成树</li>
+      <li>C. 图中权值最大的边一定不属于任何一棵最小生成树</li>
+      <li>D. 当各条边的权值都相同时，最小生成树仍然唯一</li>
+    </ol>
+  </article>
+
+  <article class="question" id="CS408-01-Q07">
+    <p class="q-head"><span class="q-id">CS408-01-Q07</span><span class="q-tags">数据结构 · 2 分 · 基础 · 考点：折半查找判定树</span></p>
+    <div class="q-stem">
+      <p>对含 11 个元素的有序表进行折半（二分）查找，其判定树的高度是（　）。设判定树的高度为根到叶结点的路径所含结点数。</p>
+    </div>
+    <ol class="q-options">
+      <li>A. 3</li>
+      <li>B. 4</li>
+      <li>C. 5</li>
+      <li>D. 6</li>
+    </ol>
+  </article>
+
+  <article class="question" id="CS408-01-Q08">
+    <p class="q-head"><span class="q-id">CS408-01-Q08</span><span class="q-tags">数据结构 · 2 分 · 基础 · 考点：B 树与 B+ 树</span></p>
+    <div class="q-stem">
+      <p>关于 m 阶 B 树与 m 阶 B+ 树，下列说法错误的是（　）。</p>
+    </div>
+    <ol class="q-options">
+      <li>A. B+ 树的所有关键字都出现在叶结点中，B 树的关键字分布在全部结点中</li>
+      <li>B. B+ 树比 B 树更适合范围查询</li>
+      <li>C. m 阶 B 树中，非叶结点的子树个数最多为 m</li>
+      <li>D. 在 B 树与 B+ 树中查找都必须到达叶结点才能命中</li>
+    </ol>
+  </article>
+
+  <article class="question" id="CS408-01-Q09">
+    <p class="q-head"><span class="q-id">CS408-01-Q09</span><span class="q-tags">数据结构 · 2 分 · 拔高 · 考点：平衡二叉树</span></p>
+    <div class="q-stem">
+      <p>高度为 5 的平衡二叉树（AVL 树），其最少结点数是（　）。设只有一个根结点的高度为 1。</p>
+    </div>
+    <ol class="q-options">
+      <li>A. 7</li>
+      <li>B. 12</li>
+      <li>C. 15</li>
+      <li>D. 20</li>
+    </ol>
+  </article>
+
+  <article class="question" id="CS408-01-Q10">
+    <p class="q-head"><span class="q-id">CS408-01-Q10</span><span class="q-tags">数据结构 · 2 分 · 基础 · 考点：排序算法的比较与选择</span></p>
+    <div class="q-stem">
+      <p>对基本有序（接近正序）的序列进行排序，若要求算法稳定且在此情形下效率较高，宜选用（　）。</p>
+    </div>
+    <ol class="q-options">
+      <li>A. 快速排序</li>
+      <li>B. 堆排序</li>
+      <li>C. 直接插入排序</li>
+      <li>D. 简单选择排序</li>
+    </ol>
+  </article>
+
+  <article class="question" id="CS408-01-Q11">
+    <p class="q-head"><span class="q-id">CS408-01-Q11</span><span class="q-tags">数据结构 · 2 分 · 中等 · 考点：基数排序</span></p>
+    <div class="q-stem">
+      <p>对序列 278、109、063、930、589、184、505、269、008、083 进行基数排序，基数为 10，按最低位优先（LSD）。第一趟按个位分配后再收集，得到的序列是（　）。</p>
+    </div>
+    <ol class="q-options">
+      <li>A. 930、063、083、184、505、278、008、109、589、269</li>
+      <li>B. 930、063、083、184、278、505、008、109、269、589</li>
+      <li>C. 008、063、083、109、184、269、278、505、589、930</li>
+      <li>D. 930、008、278、083、063、184、505、109、269、589</li>
+    </ol>
+  </article>
+
+  <article class="question" id="CS408-01-Q12">
+    <p class="q-head"><span class="q-id">CS408-01-Q12</span><span class="q-tags">计算机组成原理 · 2 分 · 中等 · 考点：Cache 组相联映射</span></p>
+    <div class="q-stem">
+      <p>某计算机主存按字节编址，地址为 32 位。Cache 采用 4 路组相联方式，共 64 组，块大小为 16 字节。现有主存地址 0x0000A34C，该地址映射到的 Cache 组号是（　）。</p>
+    </div>
+    <ol class="q-options">
+      <li>A. 52</li>
+      <li>B. 12</li>
+      <li>C. 163</li>
+      <li>D. 36</li>
+    </ol>
+  </article>
+
+  <article class="question" id="CS408-01-Q13">
+    <p class="q-head"><span class="q-id">CS408-01-Q13</span><span class="q-tags">计算机组成原理 · 2 分 · 中等 · 考点：多级 Cache 的平均访问时间</span></p>
+    <div class="q-stem">
+      <p>某计算机采用两级 Cache。L1 的命中时间为 1 个时钟周期，缺失率为 10%。L2 的命中时间为 8 个时钟周期，L2 的局部缺失率为 50%。主存的访问时间为 60 个时钟周期。该系统的平均访问时间 AMAT 为（　）个时钟周期。</p>
+    </div>
+    <ol class="q-options">
+      <li>A. 4.8</li>
+      <li>B. 5.0</li>
+      <li>C. 5.8</li>
+      <li>D. 6.8</li>
+    </ol>
+  </article>
+
+  <article class="question" id="CS408-01-Q14">
+    <p class="q-head"><span class="q-id">CS408-01-Q14</span><span class="q-tags">计算机组成原理 · 2 分 · 中等 · 考点：IEEE 754 单精度浮点数</span></p>
+    <div class="q-stem">
+      <p>某 IEEE 754 单精度浮点数的 32 位机器数用十六进制表示为 C1400000H。该浮点数表示的十进制真值是（　）。</p>
+    </div>
+    <ol class="q-options">
+      <li>A. -12.0</li>
+      <li>B. -6.0</li>
+      <li>C. 12.0</li>
+      <li>D. -96.0</li>
+    </ol>
+  </article>
+
+  <article class="question" id="CS408-01-Q15">
+    <p class="q-head"><span class="q-id">CS408-01-Q15</span><span class="q-tags">计算机组成原理 · 2 分 · 基础 · 考点：移码</span></p>
+    <div class="q-stem">
+      <p>关于移码（增码），下列说法正确的是（　）。</p>
+    </div>
+    <ol class="q-options">
+      <li>A. 同一真值的移码与补码，符号位相反，数值位相同</li>
+      <li>B. 移码的表示范围与补码不同，移码不能表示 0</li>
+      <li>C. 移码一般不用于表示浮点数的阶码</li>
+      <li>D. 同一真值的移码与补码，数值位也完全不同</li>
+    </ol>
+  </article>
+
+  <article class="question" id="CS408-01-Q16">
+    <p class="q-head"><span class="q-id">CS408-01-Q16</span><span class="q-tags">计算机组成原理 · 2 分 · 基础 · 考点：补码加法与溢出判断</span></p>
+    <div class="q-stem">
+      <p>设机器字长为 8 位，含 1 位符号位。用补码计算 96 与 64 之和，结果与溢出情况是（　）。</p>
+    </div>
+    <ol class="q-options">
+      <li>A. 10100000，发生溢出</li>
+      <li>B. 10100000，未发生溢出</li>
+      <li>C. 01100000，发生溢出</li>
+      <li>D. 00100000，未发生溢出</li>
+    </ol>
+  </article>
+
+  <article class="question" id="CS408-01-Q17">
+    <p class="q-head"><span class="q-id">CS408-01-Q17</span><span class="q-tags">计算机组成原理 · 2 分 · 中等 · 考点：寻址方式与有效地址</span></p>
+    <div class="q-stem">
+      <p>某机按字节编址，指令长 2 字节，采用相对寻址。当前指令的地址为 2000H，其第二字节（地址偏移量）为 F6H，用补码表示。取指后 PC 自增指向下一条指令。该转移指令的目标地址是（　）。</p>
+    </div>
+    <ol class="q-options">
+      <li>A. 1FF8H</li>
+      <li>B. 1FF6H</li>
+      <li>C. 2008H</li>
+      <li>D. 1FFAH</li>
+    </ol>
+  </article>
+
+  <article class="question" id="CS408-01-Q18">
+    <p class="q-head"><span class="q-id">CS408-01-Q18</span><span class="q-tags">计算机组成原理 · 2 分 · 基础 · 考点：主存容量扩展</span></p>
+    <div class="q-stem">
+      <p>某存储器容量为 1M × 16 位。现用 256K × 8 位的存储芯片构成该存储器，则所需芯片数是（　）。</p>
+    </div>
+    <ol class="q-options">
+      <li>A. 4</li>
+      <li>B. 8</li>
+      <li>C. 16</li>
+      <li>D. 32</li>
+    </ol>
+  </article>
+
+  <article class="question" id="CS408-01-Q19">
+    <p class="q-head"><span class="q-id">CS408-01-Q19</span><span class="q-tags">计算机组成原理 · 2 分 · 中等 · 考点：多模块交叉存储器</span></p>
+    <div class="q-stem">
+      <p>某存储器有 4 个存储模块，每个模块的存取周期为 T。采用低位交叉编址，连续传送 8 个字，所需的时间为（　）。</p>
+    </div>
+    <ol class="q-options">
+      <li>A. 2.75T</li>
+      <li>B. 2T</li>
+      <li>C. 3.25T</li>
+      <li>D. 8T</li>
+    </ol>
+  </article>
+
+  <article class="question" id="CS408-01-Q20">
+    <p class="q-head"><span class="q-id">CS408-01-Q20</span><span class="q-tags">计算机组成原理 · 2 分 · 拔高 · 考点：指令流水线的数据冒险</span></p>
+    <div class="q-stem">
+      <p>某 5 段流水线分为取指 IF、译码 ID、执行 EX、访存 MEM、写回 WB，流水线支持全转发（旁路），但取数指令（Load）的数据须到 MEM 段结束才能得到。对下列指令序列，为消除数据冒险需要插入的气泡周期数是（　）。</p>
+      <pre><code>I1: LW   R1, 0(R3)
+I2: ADD  R2, R1, R4
+I3: SUB  R5, R2, R6</code></pre>
+    </div>
+    <ol class="q-options">
+      <li>A. 0</li>
+      <li>B. 1</li>
+      <li>C. 2</li>
+      <li>D. 3</li>
+    </ol>
+  </article>
+
+  <article class="question" id="CS408-01-Q21">
+    <p class="q-head"><span class="q-id">CS408-01-Q21</span><span class="q-tags">计算机组成原理 · 2 分 · 基础 · 考点：总线带宽</span></p>
+    <div class="q-stem">
+      <p>某同步总线的时钟频率为 100MHz，数据线宽度为 32 位，每个时钟周期传送一次数据。该总线的带宽是（　）。</p>
+    </div>
+    <ol class="q-options">
+      <li>A. 400MB/s</li>
+      <li>B. 100MB/s</li>
+      <li>C. 3200MB/s</li>
+      <li>D. 50MB/s</li>
+    </ol>
+  </article>
+
+  <article class="question" id="CS408-01-Q22">
+    <p class="q-head"><span class="q-id">CS408-01-Q22</span><span class="q-tags">计算机组成原理 · 2 分 · 基础 · 考点：中断处理过程</span></p>
+    <div class="q-stem">
+      <p>在中断响应过程中，由硬件自动完成（即中断隐指令）的操作不包括（　）。</p>
+    </div>
+    <ol class="q-options">
+      <li>A. 保存程序断点（PC 的内容）</li>
+      <li>B. 关中断</li>
+      <li>C. 将中断服务程序的入口地址送入 PC</li>
+      <li>D. 保存通用寄存器的内容</li>
+    </ol>
+  </article>
+
+  <article class="question" id="CS408-01-Q23">
+    <p class="q-head"><span class="q-id">CS408-01-Q23</span><span class="q-tags">操作系统 · 2 分 · 基础 · 考点：用信号量实现前驱图</span></p>
+    <div class="q-stem">
+      <p>进程 P1、P2、P3、P4 的前驱关系为 P1→P2、P1→P3、P2→P4、P3→P4。若用信号量实现该前驱关系，所需同步信号量的个数是（　）。</p>
+    </div>
+    <ol class="q-options">
+      <li>A. 2</li>
+      <li>B. 3</li>
+      <li>C. 4</li>
+      <li>D. 5</li>
+    </ol>
+  </article>
+
+  <article class="question" id="CS408-01-Q24">
+    <p class="q-head"><span class="q-id">CS408-01-Q24</span><span class="q-tags">操作系统 · 2 分 · 中等 · 考点：死锁与资源分配</span></p>
+    <div class="q-stem">
+      <p>系统中有 5 个并发进程，每个进程最多需要 3 个某类资源。为保证系统在任何推进顺序下都不发生死锁，该类资源至少应有的个数是（　）。</p>
+    </div>
+    <ol class="q-options">
+      <li>A. 10</li>
+      <li>B. 11</li>
+      <li>C. 12</li>
+      <li>D. 15</li>
+    </ol>
+  </article>
+
+  <article class="question" id="CS408-01-Q25">
+    <p class="q-head"><span class="q-id">CS408-01-Q25</span><span class="q-tags">操作系统 · 2 分 · 基础 · 考点：处理机调度算法特性</span></p>
+    <div class="q-stem">
+      <p>关于处理机调度算法，下列说法错误的是（　）。</p>
+    </div>
+    <ol class="q-options">
+      <li>A. 短作业优先（SJF）可能导致长作业长期得不到调度</li>
+      <li>B. 时间片轮转（RR）对短作业较有利，响应时间较短</li>
+      <li>C. 高响应比优先兼顾了作业的等待时间与运行时间</li>
+      <li>D. 先来先服务（FCFS）有利于短作业，能降低平均周转时间</li>
+    </ol>
+  </article>
+
+  <article class="question" id="CS408-01-Q26">
+    <p class="q-head"><span class="q-id">CS408-01-Q26</span><span class="q-tags">操作系统 · 2 分 · 基础 · 考点：分段存储管理的越界判断</span></p>
+    <div class="q-stem">
+      <p>某分段系统中，某进程的段表如下。逻辑地址（段号、段内偏移）为（1，0150H），该地址是（　）。</p>
+      <pre><code>段号   基址      段长
+ 0    1000H     0200H
+ 1    3000H     0100H
+ 2    5000H     0080H</code></pre>
+    </div>
+    <ol class="q-options">
+      <li>A. 合法，物理地址为 3150H</li>
+      <li>B. 越界，为非法地址</li>
+      <li>C. 合法，物理地址为 3050H</li>
+      <li>D. 合法，物理地址为 315000H</li>
+    </ol>
+  </article>
+
+  <article class="question" id="CS408-01-Q27">
+    <p class="q-head"><span class="q-id">CS408-01-Q27</span><span class="q-tags">操作系统 · 2 分 · 中等 · 考点：页面置换的 Belady 异常</span></p>
+    <div class="q-stem">
+      <p>某进程的页面访问序列为 1、2、3、4、1、2、5、1、2、3、4、5。当分配给该进程的物理块数由 3 块增加到 4 块时，采用下列哪种页面置换算法，其缺页次数反而可能增加？</p>
+    </div>
+    <ol class="q-options">
+      <li>A. 最近最久未使用（LRU）</li>
+      <li>B. 最佳置换（OPT）</li>
+      <li>C. 先进先出（FIFO）</li>
+      <li>D. 以上三种算法都可能</li>
+    </ol>
+  </article>
+
+  <article class="question" id="CS408-01-Q28">
+    <p class="q-head"><span class="q-id">CS408-01-Q28</span><span class="q-tags">操作系统 · 2 分 · 中等 · 考点：有效访问时间（含 TLB）</span></p>
+    <div class="q-stem">
+      <p>某分页系统采用快表（TLB）。访问一次 TLB 需 5ns，访问一次主存需 100ns，TLB 命中率为 95%。未命中 TLB 时，需先访问主存中的页表再访问主存取数。不考虑缺页。该系统的有效访问时间 EAT 是（　）。</p>
+    </div>
+    <ol class="q-options">
+      <li>A. 105ns</li>
+      <li>B. 110ns</li>
+      <li>C. 115ns</li>
+      <li>D. 205ns</li>
+    </ol>
+  </article>
+
+  <article class="question" id="CS408-01-Q29">
+    <p class="q-head"><span class="q-id">CS408-01-Q29</span><span class="q-tags">操作系统 · 2 分 · 拔高 · 考点：索引结点的多级索引</span></p>
+    <div class="q-stem">
+      <p>某文件系统的索引结点含 12 个直接地址项、1 个一级间接地址项、1 个二级间接地址项、1 个三级间接地址项，每个地址项占 4 字节，磁盘块大小为 4KB。要访问一个 100KB 的文件（不考虑其他开销），需要用到（　）。</p>
+    </div>
+    <ol class="q-options">
+      <li>A. 仅直接地址项</li>
+      <li>B. 直接地址项和一级间接地址项</li>
+      <li>C. 直接地址项、一级间接和二级间接地址项</li>
+      <li>D. 仅一级间接地址项</li>
+    </ol>
+  </article>
+
+  <article class="question" id="CS408-01-Q30">
+    <p class="q-head"><span class="q-id">CS408-01-Q30</span><span class="q-tags">操作系统 · 2 分 · 中等 · 考点：磁盘调度算法</span></p>
+    <div class="q-stem">
+      <p>磁头当前位于 100 号磁道。磁盘访问请求的磁道序列为 55、58、39、18、90、160、150、38、184。采用最短寻道时间优先（SSTF）算法，第 3 个被访问的磁道号是（　）。</p>
+    </div>
+    <ol class="q-options">
+      <li>A. 55</li>
+      <li>B. 58</li>
+      <li>C. 90</li>
+      <li>D. 39</li>
+    </ol>
+  </article>
+
+  <article class="question" id="CS408-01-Q31">
+    <p class="q-head"><span class="q-id">CS408-01-Q31</span><span class="q-tags">操作系统 · 2 分 · 基础 · 考点：SPOOLing 技术</span></p>
+    <div class="q-stem">
+      <p>关于 SPOOLing 技术（假脱机技术），下列说法正确的是（　）。</p>
+    </div>
+    <ol class="q-options">
+      <li>A. SPOOLing 将独占设备虚拟为可共享的设备，需要磁盘上的输入井与输出井</li>
+      <li>B. SPOOLing 中用户进程直接与打印机等设备交互</li>
+      <li>C. SPOOLing 只能用于输出设备，不能用于输入设备</li>
+      <li>D. SPOOLing 是一种纯硬件技术，不需要操作系统的支持</li>
+    </ol>
+  </article>
+
+  <article class="question" id="CS408-01-Q32">
+    <p class="q-head"><span class="q-id">CS408-01-Q32</span><span class="q-tags">操作系统 · 2 分 · 基础 · 考点：文件的物理结构</span></p>
+    <div class="q-stem">
+      <p>关于文件的链接分配（隐式链接）与索引分配，下列说法正确的是（　）。</p>
+    </div>
+    <ol class="q-options">
+      <li>A. 链接分配支持高效的随机访问</li>
+      <li>B. 索引分配中，访问第 i 个逻辑块必须依次读取其前面的所有块</li>
+      <li>C. 索引分配支持随机访问，隐式链接分配只能顺序访问</li>
+      <li>D. 两种分配方式都不支持文件的动态增长</li>
+    </ol>
+  </article>
+
+  <article class="question" id="CS408-01-Q33">
+    <p class="q-head"><span class="q-id">CS408-01-Q33</span><span class="q-tags">计算机网络 · 2 分 · 中等 · 考点：DNS 查询</span></p>
+    <div class="q-stem">
+      <p>主机 X 首次解析某域名，其本地域名服务器为 L，L 的缓存中没有该域名的记录。若 L 采用迭代方式进行查询，则 L 发出查询请求的服务器顺序是（　）。</p>
+    </div>
+    <ol class="q-options">
+      <li>A. 根域名服务器、顶级域名服务器、权威域名服务器</li>
+      <li>B. 权威域名服务器、根域名服务器、顶级域名服务器</li>
+      <li>C. 只向根域名服务器查询一次即可得到最终结果</li>
+      <li>D. 顶级域名服务器、根域名服务器、权威域名服务器</li>
+    </ol>
+  </article>
+
+  <article class="question" id="CS408-01-Q34">
+    <p class="q-head"><span class="q-id">CS408-01-Q34</span><span class="q-tags">计算机网络 · 2 分 · 基础 · 考点：HTTP 持久连接</span></p>
+    <div class="q-stem">
+      <p>HTTP/1.1 默认使用持久连接。关于持久连接，下列说法错误的是（　）。</p>
+    </div>
+    <ol class="q-options">
+      <li>A. 持久连接允许在同一个 TCP 连接上传输多个请求与响应</li>
+      <li>B. 在非流水线方式下，客户收到上一个响应后才发送下一个请求</li>
+      <li>C. 在流水线方式下，客户可以连续发送多个请求而不必等待响应</li>
+      <li>D. 持久连接下，每个请求都需要重新建立一次 TCP 连接</li>
+    </ol>
+  </article>
+
+  <article class="question" id="CS408-01-Q35">
+    <p class="q-head"><span class="q-id">CS408-01-Q35</span><span class="q-tags">计算机网络 · 2 分 · 中等 · 考点：TCP 序号与有效数据长度</span></p>
+    <div class="q-stem">
+      <p>主机 A 向主机 B 发送一个 TCP 报文段，其首部中序号字段为 2001，标志位中 SYN = 0、FIN = 1、ACK = 1，该报文段携带的数据长度为 300 字节。A 发送该报文段后，其下一个报文段的序号应为（　）。</p>
+    </div>
+    <ol class="q-options">
+      <li>A. 2300</li>
+      <li>B. 2301</li>
+      <li>C. 2302</li>
+      <li>D. 2002</li>
+    </ol>
+  </article>
+
+  <article class="question" id="CS408-01-Q36">
+    <p class="q-head"><span class="q-id">CS408-01-Q36</span><span class="q-tags">计算机网络 · 2 分 · 中等 · 考点：TCP 流量控制与发送窗口</span></p>
+    <div class="q-stem">
+      <p>主机 A 向主机 B 发送数据。B 通知的接收窗口 rwnd 为 2000 字节，A 当前的拥塞窗口 cwnd 为 3000 字节，A 已发送但尚未收到确认的数据为 500 字节。A 此时还可以继续发送的数据量最多为（　）字节。</p>
+    </div>
+    <ol class="q-options">
+      <li>A. 2500</li>
+      <li>B. 2000</li>
+      <li>C. 1500</li>
+      <li>D. 1000</li>
+    </ol>
+  </article>
+
+  <article class="question" id="CS408-01-Q37">
+    <p class="q-head"><span class="q-id">CS408-01-Q37</span><span class="q-tags">计算机网络 · 2 分 · 中等 · 考点：IP 分片与重组</span></p>
+    <div class="q-stem">
+      <p>一个 IP 数据报总长度为 3000 字节，其中首部占 20 字节。该数据报要经过一个 MTU 为 1500 字节的网络。分片时片偏移字段以 8 字节为单位。第二个分片的片偏移字段的值是（　）。</p>
+    </div>
+    <ol class="q-options">
+      <li>A. 185</li>
+      <li>B. 1480</li>
+      <li>C. 370</li>
+      <li>D. 1</li>
+    </ol>
+  </article>
+
+  <article class="question" id="CS408-01-Q38">
+    <p class="q-head"><span class="q-id">CS408-01-Q38</span><span class="q-tags">计算机网络 · 2 分 · 中等 · 考点：最长前缀匹配</span></p>
+    <div class="q-stem">
+      <p>某路由器的路由表如下。现收到一个目的地址为 172.16.64.100 的分组，该分组应转发到的接口是（　）。</p>
+      <pre><code>目的网络              下一跳/接口
+172.16.0.0/16        接口 1
+172.16.64.0/18       接口 2
+172.16.64.0/24       接口 3
+0.0.0.0/0            接口 4</code></pre>
+    </div>
+    <ol class="q-options">
+      <li>A. 接口 1</li>
+      <li>B. 接口 2</li>
+      <li>C. 接口 3</li>
+      <li>D. 接口 4</li>
+    </ol>
+  </article>
+
+  <article class="question" id="CS408-01-Q39">
+    <p class="q-head"><span class="q-id">CS408-01-Q39</span><span class="q-tags">计算机网络 · 2 分 · 中等 · 考点：CSMA/CD 与最小帧长</span></p>
+    <div class="q-stem">
+      <p>某以太网的单程传播时延为 25.6μs，数据传输速率为 10Mbps。该网络的最小帧长是（　）。</p>
+    </div>
+    <ol class="q-options">
+      <li>A. 256bit</li>
+      <li>B. 512bit</li>
+      <li>C. 1024bit</li>
+      <li>D. 64bit</li>
+    </ol>
+  </article>
+
+  <article class="question" id="CS408-01-Q40">
+    <p class="q-head"><span class="q-id">CS408-01-Q40</span><span class="q-tags">计算机网络 · 2 分 · 中等 · 考点：CRC 循环冗余校验</span></p>
+    <div class="q-stem">
+      <p>采用 CRC 校验，生成多项式 G(x) = x⁴ + x + 1（对应二进制 10011），要发送的数据为 10110。计算得到的 CRC 校验码（余数）是（　）。</p>
+    </div>
+    <ol class="q-options">
+      <li>A. 1111</li>
+      <li>B. 1011</li>
+      <li>C. 0111</li>
+      <li>D. 1100</li>
+    </ol>
+  </article>
+
+</section>
+
+<section class="part part-2">
+  <h2>二、综合应用题（第 41—47 题，共 70 分）</h2>
+  <article class="question" id="CS408-01-Q41">
+    <p class="q-head"><span class="q-id">CS408-01-Q41</span><span class="q-tags">数据结构 · 12 分 · 压轴 · 考点：图的拓扑排序与关键路径</span></p>
+    <div class="q-stem">
+      <p>某工程用带权有向无环图（AOE 网）表示。全部事件用顶点 V1 至 V6 表示，全部活动用有向边表示。各活动的持续时间如下表。</p>
+      <pre><code>活动   起点→终点   持续时间
+ a1     V1→V2       3
+ a2     V1→V3       2
+ a3     V2→V4       2
+ a4     V3→V4       4
+ a5     V2→V5       3
+ a6     V4→V6       2
+ a7     V5→V6       3</code></pre>
+      <p>请回答下列问题：</p>
+      <p>（1）求各事件（顶点）的最早发生时间 ve 与最迟发生时间 vl，并写出该工程的总工期。（5 分）</p>
+      <p>（2）求出该网的全部关键活动与关键路径。（4 分）</p>
+      <p>（3）判断该工程的关键路径是否唯一，并求活动 a4（V3→V4）的时间余量。（3 分）</p>
+    </div>
+  </article>
+
+  <article class="question" id="CS408-01-Q42">
+    <p class="q-head"><span class="q-id">CS408-01-Q42</span><span class="q-tags">数据结构 · 11 分 · 拔高 · 考点：散列表的构造与加权平均查找长度</span></p>
+    <div class="q-stem">
+      <p>依次将关键字 47、7、29、11、16、92、22、8、3 插入一个长度为 11 的散列表。散列函数为 H(key) = key mod 11，采用线性探测法处理冲突。各关键字的查找概率为：关键字 3 的概率为 0.2，其余 8 个关键字的概率均为 0.1。</p>
+      <p>请回答下列问题：</p>
+      <p>（1）画出构造完成后的散列表（下标 0 至 10），并写出每个关键字在插入时的探测次数。（5 分）</p>
+      <p>（2）求查找成功的加权平均查找长度。（3 分）</p>
+      <p>（3）设各散列地址（0 至 10）被查找的概率相等，求查找失败的平均查找长度（结果用分数表示）。（3 分）</p>
+    </div>
+  </article>
+
+  <article class="question" id="CS408-01-Q43">
+    <p class="q-head"><span class="q-id">CS408-01-Q43</span><span class="q-tags">计算机组成原理 · 12 分 · 压轴 · 考点：指令流水线</span></p>
+    <div class="q-stem">
+      <p>某计算机采用 5 段指令流水线，分为取指 IF、译码/取数 ID、执行 EX、访存 MEM、写回 WB，每段耗时一个时钟周期。流水线支持全转发（旁路），但取数指令（LW）的结果须到 MEM 段结束才能得到。现有如下指令序列：</p>
+      <pre><code>I1: LW   R1, 0(R2)
+I2: ADD  R3, R1, R4
+I3: SUB  R5, R3, R6
+I4: AND  R7, R5, R8
+I5: OR   R9, R7, R10
+I6: SLT  R11, R9, R12</code></pre>
+      <p>请回答下列问题：</p>
+      <p>（1）分析该指令序列中的数据冒险，指出需要插入气泡的位置及数量。（4 分）</p>
+      <p>（2）画出该序列执行完毕的流水线时空图，在图中标出气泡。（4 分）</p>
+      <p>（3）求执行完该序列所需的总时钟周期数、实际吞吐率（指令/周期）与实际加速比。（4 分）</p>
+    </div>
+  </article>
+
+  <article class="question" id="CS408-01-Q44">
+    <p class="q-head"><span class="q-id">CS408-01-Q44</span><span class="q-tags">计算机组成原理 · 11 分 · 拔高 · 考点：Cache 与存储系统</span></p>
+    <div class="q-stem">
+      <p>某计算机主存按字节编址，地址为 32 位。Cache 的数据区容量为 32KB，采用 2 路组相联，块大小为 32 字节。Cache 与主存之间以块为单位传送，采用写回（write-back）策略并对写缺失采用写分配。</p>
+      <p>请回答下列问题：</p>
+      <p>（1）求 Cache 的组数、每组包含的块数，以及主存地址中标记、组号、块内地址各占多少位。（4 分）</p>
+      <p>（2）程序依次访问下列主存地址（十六进制）：00000000H、00000020H、00000040H、00001000H、00000020H、00000044H。设初始时 Cache 为空。求该访问序列的 Cache 命中率。（4 分）</p>
+      <p>（3）若改用写直达（write-through）策略，说明写操作对主存写流量的影响与写回策略的差别。（3 分）</p>
+    </div>
+  </article>
+
+  <article class="question" id="CS408-01-Q45">
+    <p class="q-head"><span class="q-id">CS408-01-Q45</span><span class="q-tags">操作系统 · 8 分 · 拔高 · 考点：PV 操作与前驱关系</span></p>
+    <div class="q-stem">
+      <p>某系统有 5 个进程 P1、P2、P3、P4、P5，它们之间存在如下前驱关系：</p>
+      <pre><code>P1 → P2
+P1 → P3
+P2 → P4
+P3 → P4
+P4 → P5</code></pre>
+      <p>请用信号量（P、V 操作）描述这些进程的同步关系。</p>
+      <p>（1）定义所需的信号量，并给出各信号量的初值。（3 分）</p>
+      <p>（2）写出各进程的同步代码框架。（5 分）</p>
+    </div>
+  </article>
+
+  <article class="question" id="CS408-01-Q46">
+    <p class="q-head"><span class="q-id">CS408-01-Q46</span><span class="q-tags">操作系统 · 7 分 · 中等 · 考点：页面置换与缺页率</span></p>
+    <div class="q-stem">
+      <p>某进程的页面访问序列为 3、4、2、3、5、3、4、2。分配给该进程的物理块数为 3，初始时物理块为空。</p>
+      <p>（1）采用最近最久未使用（LRU）算法，写出每一步物理块的状态，并求缺页次数与缺页率。（4 分）</p>
+      <p>（2）分别采用先进先出（FIFO）算法与最佳置换（OPT）算法，求缺页次数。（3 分）</p>
+    </div>
+  </article>
+
+  <article class="question" id="CS408-01-Q47">
+    <p class="q-head"><span class="q-id">CS408-01-Q47</span><span class="q-tags">计算机网络 · 9 分 · 拔高 · 考点：子网划分与路由聚合</span></p>
+    <div class="q-stem">
+      <p>某单位获得一个地址块 192.168.16.0/22。现要把该地址块划分给 3 个子网，各子网所需的主机数分别为 500、250、120。</p>
+      <p>（1）按所需主机数从大到小依次分配，写出各子网的网络地址与子网掩码（或前缀长度）。（6 分）</p>
+      <p>（2）写出所需主机数为 120 的子网的可用主机地址范围与广播地址。（3 分）</p>
+    </div>
+  </article>
+
+</section>
+
+<footer class="paper-foot">
+  <p>本卷由「考研计算机408命题研判团」命制。本卷为题目卷，不含答案与解析。答案与详解见独立答案册文件。</p>
+</footer>
+
+</body>
+</html>

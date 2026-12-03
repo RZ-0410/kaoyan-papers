@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>考研数学二 · 线性代数专项巩固卷 M2-02（题目卷）</title>
+<script>
+  window.MathJax = {
+    tex: { inlineMath: [['$','$'], ['\\(','\\)']], displayMath: [['$$','$$'], ['\\[','\\]']] },
+    chtml: { mtextInheritFont: true, unknownFamily: 'serif' },
+    options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+  };
+</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+<style>
+  :root{
+    --ink:#1c2233; --ink2:#4a5568; --ink3:#718096;
+    --line:#e2e8f0; --bg:#f5f7fa; --card:#ffffff;
+    --brand:#26407a; --brand2:#3b6bd6; --accent:#c8892b;
+    --base:#14804a; --mid:#1a56b8; --hard:#c0392b;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei","PingFang SC","Hiragino Sans GB",sans-serif;
+    font-size:15.5px; line-height:1.9;
+  }
+  .wrap{max-width:980px; margin:0 auto; padding:0 22px 80px;}
+
+  header.hero{
+    background:linear-gradient(135deg,#1f3566 0%,#2d4d96 55%,#3b6bd6 100%);
+    color:#fff; padding:42px 40px 34px; border-radius:0 0 20px 20px;
+    box-shadow:0 10px 30px rgba(31,53,102,.22); margin-bottom:26px;
+  }
+  header.hero .kicker{font-size:13px; letter-spacing:.22em; opacity:.82;}
+  header.hero h1{margin:10px 0 6px; font-size:30px; line-height:1.4; font-weight:700; letter-spacing:.5px;}
+  header.hero .sub{font-size:15.5px; opacity:.93; margin-top:8px;}
+  header.hero .meta{margin-top:18px; font-size:13.5px; opacity:.88; border-top:1px solid rgba(255,255,255,.25); padding-top:14px; display:flex; flex-wrap:wrap; gap:8px 26px;}
+
+  section{
+    background:var(--card); border:1px solid var(--line); border-radius:16px;
+    padding:28px 34px; margin-bottom:26px; box-shadow:0 2px 12px rgba(28,34,51,.05);
+  }
+  h2{
+    font-size:21px; margin:0 0 18px; padding-bottom:12px; color:var(--brand);
+    border-bottom:2px solid var(--line); display:flex; align-items:center; gap:12px;
+  }
+  h2 .no{
+    display:inline-flex; align-items:center; justify-content:center;
+    min-width:34px; height:34px; border-radius:9px; background:var(--brand); color:#fff;
+    font-size:14.5px; font-weight:600; padding:0 8px;
+  }
+  h3{font-size:16.5px; color:var(--brand); margin:26px 0 10px; padding-left:12px; border-left:4px solid var(--accent);}
+  p{margin:9px 0;}
+  ul,ol{padding-left:24px; margin:9px 0;}
+  li{margin:4px 0;}
+
+  table{width:100%; border-collapse:collapse; margin:16px 0; font-size:14px;}
+  thead th{background:#eef3fb; color:var(--brand); font-weight:600; text-align:left; padding:10px 12px; border-bottom:2px solid #d7e2f4; white-space:nowrap;}
+  tbody td{padding:9px 12px; border-bottom:1px solid var(--line); vertical-align:top;}
+  tbody tr:nth-child(even){background:#fafbfd;}
+
+  .badge{display:inline-block; font-size:12.5px; padding:1px 9px; border-radius:20px; font-weight:600; line-height:1.75; white-space:nowrap;}
+  .b-base{background:#e6f5ec; color:var(--base);}
+  .b-mid{background:#e7effc; color:var(--mid);}
+  .b-hard{background:#fdecea; color:var(--hard);}
+  .b-tag{background:#f3f0e6; color:#8a6d1f;}
+
+  .callout{
+    background:#f3f7ff; border-left:4px solid var(--brand2); border-radius:0 10px 10px 0;
+    padding:14px 18px; margin:16px 0; font-size:14.5px; color:var(--ink2);
+  }
+  .callout.warn{background:#fff8f0; border-left-color:var(--accent);}
+  .callout strong{color:var(--ink);}
+
+  .prob{border:1px solid var(--line); border-radius:12px; padding:16px 20px 14px; margin:16px 0; background:#fdfefe;}
+  .prob .head{display:flex; align-items:center; gap:10px; flex-wrap:wrap; margin-bottom:8px;}
+  .prob .num{display:inline-flex; align-items:center; justify-content:center; min-width:74px; height:28px; border-radius:8px; background:var(--brand2); color:#fff; font-weight:700; font-size:13px; padding:0 8px; letter-spacing:.4px;}
+  .prob .tagline{font-size:12.8px; color:var(--ink3);}
+  .body{margin-top:2px;}
+  .opts{display:grid; grid-template-columns:1fr 1fr; gap:2px 18px; margin-top:8px;}
+  .opts.wide{grid-template-columns:1fr;}
+  @media (max-width:640px){ .opts{grid-template-columns:1fr;} }
+
+  .secmeta{font-size:13.5px; color:var(--ink3); margin:-6px 0 14px;}
+
+  .status{display:flex; gap:10px; align-items:center; font-size:13px; color:var(--ink3); margin-top:8px;}
+  .box{display:inline-block; width:20px; height:20px; border:1.5px solid #c3cede; border-radius:4px; background:#fff;}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="kicker">KAOYAN MATH II · LINEAR ALGEBRA CONSOLIDATION SET</div>
+  <h1>考研数学二 · 线性代数专项巩固卷</h1>
+  <div class="sub">卷号 <strong>M2-02</strong> ｜ 线性代数六大章节全覆盖 · 专项精简卷</div>
+  <div class="meta">
+    <span>考生类别：数学二</span>
+    <span>满分：100 分</span>
+    <span>题量：16 题</span>
+    <span>建议用时：120 分钟</span>
+    <span>本卷为题目卷，不含答案与解析</span>
+  </div>
+</header>
+
+<div class="wrap">
+
+<section>
+  <h2><span class="no">卷首</span>使用说明与试卷信息</h2>
+  <table>
+    <tbody>
+      <tr><td style="width:130px;color:var(--ink3)">卷号</td><td><strong>M2-02</strong></td><td style="width:130px;color:var(--ink3)">考生类别</td><td>数学二</td></tr>
+      <tr><td style="color:var(--ink3)">命题范围</td><td>线性代数专项：行列式 · 矩阵 · 向量 · 线性方程组 · 特征值与特征向量 · 二次型</td><td style="color:var(--ink3)">难度定位</td><td>专项巩固（基础—中等为主，含压轴）</td></tr>
+      <tr><td style="color:var(--ink3)">题目构成</td><td>选择 8 + 填空 4 + 解答 4 = 16 题</td><td style="color:var(--ink3)">满分 / 时间</td><td>100 分 / 120 分钟</td></tr>
+      <tr><td style="color:var(--ink3)">分值构成</td><td>选择 8×5=40 分 · 填空 4×5=20 分 · 解答 8+10+10+12=40 分</td><td style="color:var(--ink3)">难度配比</td><td>基础 5 · 中等 7 · 中等偏难 3 · 压轴 1</td></tr>
+    </tbody>
+  </table>
+
+  <div class="callout warn">
+    <strong>本卷为「题目卷」，题目到本页结束，不含任何答案、解析与思路提示。</strong>
+    请先独立限时作答。完成后再单独获取《答案与详解册》——两册通过统一题号 <code>M2-02-Q01 … M2-02-Q16</code> 一一对应，可放心分开使用。
+  </div>
+
+  <div class="callout">
+    <strong>作答提示（不含解法信息）：</strong>本卷为线性代数专项巩固卷，刻意在若干处设置了概念辨析与隐蔽陷阱——$|kA|$ 的次数、$|A^{*}|$ 与阶数的关系、齐次方程组基础解系所含向量「是 $n-r$ 还是 $r$」、可对角化的充要条件「$n$ 个线性无关特征向量」与「$n$ 个互异特征值」的区别、正定性判定用的是「顺序主子式」还是「所有主子式」。凡遇含参问题，请把「参数取何值时矩阵降秩」当作自检项。
+  </div>
+</section>
+
+<section>
+  <h2><span class="no">考点</span>考点分布表</h2>
+  <p class="secmeta">本表仅含考点名称与分值信息，不含任何解法提示。</p>
+  <table>
+    <thead>
+      <tr><th>题号</th><th>题型</th><th>分值</th><th>章节</th><th>考点</th><th>难度</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>M2-02-Q01</td><td>选择</td><td>5</td><td>行列式</td><td>数字型行列式计算（三对角结构）</td><td><span class="badge b-base">基础</span></td></tr>
+      <tr><td>M2-02-Q02</td><td>选择</td><td>5</td><td>矩阵</td><td>伴随矩阵 $A^{*}$ 的性质、$|kA|$ 与 $|A^{*}|$</td><td><span class="badge b-base">基础</span></td></tr>
+      <tr><td>M2-02-Q03</td><td>选择</td><td>5</td><td>矩阵</td><td>矩阵的秩（定义与行关系）</td><td><span class="badge b-mid">中等</span></td></tr>
+      <tr><td>M2-02-Q04</td><td>选择</td><td>5</td><td>向量</td><td>向量组线性相关性的判定（组合向量组）</td><td><span class="badge b-base">基础</span></td></tr>
+      <tr><td>M2-02-Q05</td><td>选择</td><td>5</td><td>线性方程组</td><td>齐次方程组只有零解的充要条件</td><td><span class="badge b-mid">中等</span></td></tr>
+      <tr><td>M2-02-Q06</td><td>选择</td><td>5</td><td>特征值与特征向量</td><td>抽象矩阵特征值的求法（行和型）</td><td><span class="badge b-base">基础</span></td></tr>
+      <tr><td>M2-02-Q07</td><td>选择</td><td>5</td><td>特征值与特征向量</td><td>矩阵可相似对角化的判定</td><td><span class="badge b-mid">中等</span></td></tr>
+      <tr><td>M2-02-Q08</td><td>选择</td><td>5</td><td>二次型</td><td>二次型正定性判定（顺序主子式，含参）</td><td><span class="badge b-hard">中等偏难</span></td></tr>
+      <tr><td>M2-02-Q09</td><td>填空</td><td>5</td><td>行列式</td><td>抽象行列式（$|A^{*}|$、$|kA^{*}|$）</td><td><span class="badge b-base">基础</span></td></tr>
+      <tr><td>M2-02-Q10</td><td>填空</td><td>5</td><td>线性方程组</td><td>非齐次方程组有解的判定与自由未知量个数</td><td><span class="badge b-mid">中等</span></td></tr>
+      <tr><td>M2-02-Q11</td><td>填空</td><td>5</td><td>特征值与特征向量</td><td>矩阵多项式 $f(A)$ 的行列式与秩</td><td><span class="badge b-mid">中等</span></td></tr>
+      <tr><td>M2-02-Q12</td><td>填空</td><td>5</td><td>二次型</td><td>二次型的惯性指数（正、负惯性指数）</td><td><span class="badge b-mid">中等</span></td></tr>
+      <tr><td>M2-02-Q13</td><td>解答</td><td>8</td><td>矩阵</td><td>逆矩阵（伴随法）与矩阵方程 $AX=B$</td><td><span class="badge b-mid">中等</span></td></tr>
+      <tr><td>M2-02-Q14</td><td>解答</td><td>10</td><td>线性方程组</td><td>含参数方程组的讨论与求解（分类讨论）</td><td><span class="badge b-hard">中等偏难</span></td></tr>
+      <tr><td>M2-02-Q15</td><td>解答</td><td>10</td><td>特征值与特征向量</td><td>相似对角化（求可逆矩阵 $P$）</td><td><span class="badge b-hard">中等偏难</span></td></tr>
+      <tr><td>M2-02-Q16</td><td>解答</td><td>12</td><td>二次型</td><td>正交变换化标准形、正定性讨论（含参）</td><td><span class="badge b-hard">压轴</span></td></tr>
+      <tr><td colspan="2"><strong>合计</strong></td><td><strong>100</strong></td><td colspan="3">选择 40 + 填空 20 + 解答 40（8+10+10+12）</td></tr>
+    </tbody>
+  </table>
+
+  <h3>按章节核对（线性代数内部配比）</h3>
+  <table>
+    <thead><tr><th>章节</th><th>涉及题号</th><th>分值</th><th>占比</th></tr></thead>
+    <tbody>
+      <tr><td>行列式</td><td>Q01、Q09</td><td>10</td><td>10%</td></tr>
+      <tr><td>矩阵</td><td>Q02、Q03、Q13</td><td>18</td><td>18%</td></tr>
+      <tr><td>向量</td><td>Q04</td><td>5</td><td>5%</td></tr>
+      <tr><td>线性方程组</td><td>Q05、Q10、Q14</td><td>20</td><td>20%</td></tr>
+      <tr><td>特征值与特征向量</td><td>Q06、Q07、Q11、Q15</td><td>25</td><td>25%</td></tr>
+      <tr><td>二次型</td><td>Q08、Q12、Q16</td><td>22</td><td>22%</td></tr>
+    </tbody>
+  </table>
+
+  <div class="callout">
+    <strong>范围说明：</strong>线性代数为数一、数二、数三共有内容，考查范围完全一致（不含概率论与数理统计）。本卷不涉及数二大纲之外的内容。
+  </div>
+</section>
+
+<section>
+  <h2><span class="no">一</span>选择题（1—8 小题，每小题 5 分，共 40 分）</h2>
+  <p class="secmeta">下列每题给出的四个选项中，只有一个选项符合题目要求。</p>
+
+  <div class="prob">
+    <div class="head"><span class="num">M2-02-Q01</span><span class="tagline">5 分 · 基础 · 考点：数字型行列式计算（三对角结构）</span></div>
+    <div class="body">
+      <p>设 $4$ 阶行列式</p>
+      <p>$$D_4=\begin{vmatrix}2&1&0&0\\ 1&2&1&0\\ 0&1&2&1\\ 0&0&1&2\end{vmatrix},$$</p>
+      <p>则 $D_4=$</p>
+      <div class="opts">
+        <div>(A) $3$</div><div>(B) $4$</div>
+        <div>(C) $5$</div><div>(D) $6$</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="prob">
+    <div class="head"><span class="num">M2-02-Q02</span><span class="tagline">5 分 · 基础 · 考点：伴随矩阵 $A^{*}$ 的性质</span></div>
+    <div class="body">
+      <p>设 $A$ 为 $3$ 阶矩阵，$|A|=2$，$A^{*}$ 为 $A$ 的伴随矩阵，则 $|-2A^{*}|=$</p>
+      <div class="opts">
+        <div>(A) $-32$</div><div>(B) $-16$</div>
+        <div>(C) $16$</div><div>(D) $32$</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="prob">
+    <div class="head"><span class="num">M2-02-Q03</span><span class="tagline">5 分 · 中等 · 考点：矩阵的秩</span></div>
+    <div class="body">
+      <p>设 $A=\begin{pmatrix}1&2&3&4\\ 2&3&4&5\\ 3&4&5&6\\ 4&5&6&7\end{pmatrix}$，则 $r(A)=$</p>
+      <div class="opts">
+        <div>(A) $1$</div><div>(B) $2$</div>
+        <div>(C) $3$</div><div>(D) $4$</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="prob">
+    <div class="head"><span class="num">M2-02-Q04</span><span class="tagline">5 分 · 基础 · 考点：向量组线性相关性的判定</span></div>
+    <div class="body">
+      <p>设向量组 $\alpha_1,\alpha_2,\alpha_3$ 线性无关，则下列向量组中一定线性无关的是</p>
+      <div class="opts wide">
+        <div>(A) $\alpha_1+\alpha_2,\ \alpha_2+\alpha_3,\ \alpha_3+\alpha_1$</div>
+        <div>(B) $\alpha_1-\alpha_2,\ \alpha_2-\alpha_3,\ \alpha_3-\alpha_1$</div>
+        <div>(C) $\alpha_1+\alpha_2,\ \alpha_2+\alpha_3,\ \alpha_1+2\alpha_2+\alpha_3$</div>
+        <div>(D) $\alpha_1+\alpha_2,\ \alpha_2-\alpha_3,\ \alpha_1+\alpha_3$</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="prob">
+    <div class="head"><span class="num">M2-02-Q05</span><span class="tagline">5 分 · 中等 · 考点：齐次方程组只有零解的充要条件</span></div>
+    <div class="body">
+      <p>设 $A=\begin{pmatrix}1&1&1\\ 1&2&3\\ 1&3&a\end{pmatrix}$。若齐次线性方程组 $Ax=0$ 只有零解，则 $a$ 满足</p>
+      <div class="opts">
+        <div>(A) $a\neq5$</div><div>(B) $a=5$</div>
+        <div>(C) $a\neq1$</div><div>(D) $a\neq3$</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="prob">
+    <div class="head"><span class="num">M2-02-Q06</span><span class="tagline">5 分 · 基础 · 考点：抽象矩阵特征值的求法</span></div>
+    <div class="body">
+      <p>设 $A$ 为 $3$ 阶矩阵，且 $A$ 的每一行元素之和都等于 $2$，则 $A$ 必有一个特征值等于</p>
+      <div class="opts">
+        <div>(A) $-2$</div><div>(B) $0$</div>
+        <div>(C) $1$</div><div>(D) $2$</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="prob">
+    <div class="head"><span class="num">M2-02-Q07</span><span class="tagline">5 分 · 中等 · 考点：矩阵可相似对角化的判定</span></div>
+    <div class="body">
+      <p>下列矩阵中，不能相似对角化的是</p>
+      <div class="opts wide">
+        <div>(A) $\begin{pmatrix}1&2&3\\ 0&4&5\\ 0&0&6\end{pmatrix}$</div>
+        <div>(B) $\begin{pmatrix}2&1&0\\ 0&2&0\\ 0&0&3\end{pmatrix}$</div>
+        <div>(C) $\begin{pmatrix}1&0&0\\ 0&1&0\\ 0&0&1\end{pmatrix}$</div>
+        <div>(D) $\begin{pmatrix}0&0&1\\ 0&1&0\\ 1&0&0\end{pmatrix}$</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="prob">
+    <div class="head"><span class="num">M2-02-Q08</span><span class="tagline">5 分 · 中等偏难 · 考点：二次型正定性判定（含参）</span></div>
+    <div class="body">
+      <p>设二次型 $f(x_1,x_2,x_3)=x_1^{2}+x_2^{2}+5x_3^{2}+2tx_1x_2-2x_1x_3+2x_2x_3$ 正定，则 $t$ 的取值范围是</p>
+      <div class="opts">
+        <div>(A) $-1&lt;t&lt;\dfrac{3}{5}$</div><div>(B) $|t|&lt;1$</div>
+        <div>(C) $t&lt;\dfrac{3}{5}$</div><div>(D) $-1&lt;t&lt;1$</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2><span class="no">二</span>填空题（9—12 小题，每小题 5 分，共 20 分）</h2>
+
+  <div class="prob">
+    <div class="head"><span class="num">M2-02-Q09</span><span class="tagline">5 分 · 基础 · 考点：抽象行列式</span></div>
+    <div class="body">
+      <p>设 $A$ 为 $4$ 阶矩阵，$|A|=2$，$A^{*}$ 为 $A$ 的伴随矩阵，则 $|A^{*}|=\underline{\qquad}$，$|2A^{*}|=\underline{\qquad}$。</p>
+    </div>
+  </div>
+
+  <div class="prob">
+    <div class="head"><span class="num">M2-02-Q10</span><span class="tagline">5 分 · 中等 · 考点：非齐次方程组有解的判定</span></div>
+    <div class="body">
+      <p>设线性方程组</p>
+      <p>$$\begin{cases}x_1+2x_2-2x_3=1,\\[2pt] 2x_1+5x_2+x_3=3,\\[2pt] 3x_1+7x_2-x_3=a.\end{cases}$$</p>
+      <p>则当 $a=\underline{\qquad}$ 时，方程组有无穷多解；此时其通解中自由未知量的个数为 $\underline{\qquad}$。</p>
+    </div>
+  </div>
+
+  <div class="prob">
+    <div class="head"><span class="num">M2-02-Q11</span><span class="tagline">5 分 · 中等 · 考点：矩阵多项式 $f(A)$ 的行列式与秩</span></div>
+    <div class="body">
+      <p>设 $3$ 阶矩阵 $A$ 的特征值为 $1,-1,2$，令 $B=A^{2}+A-2E$，则 $|B|=\underline{\qquad}$，$r(B)=\underline{\qquad}$。</p>
+    </div>
+  </div>
+
+  <div class="prob">
+    <div class="head"><span class="num">M2-02-Q12</span><span class="tagline">5 分 · 中等 · 考点：二次型的惯性指数</span></div>
+    <div class="body">
+      <p>二次型 $f(x_1,x_2,x_3)=x_1^{2}+x_2^{2}+x_3^{2}+4x_1x_2$ 的正惯性指数为 $\underline{\qquad}$，负惯性指数为 $\underline{\qquad}$。</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2><span class="no">三</span>解答题（13—16 小题，共 40 分）</h2>
+  <p class="secmeta">解答应写出文字说明、证明过程或演算步骤。</p>
+
+  <div class="prob">
+    <div class="head"><span class="num">M2-02-Q13</span><span class="tagline">8 分 · 中等 · 考点：逆矩阵与矩阵方程</span></div>
+    <div class="body">
+      <p>设 $A=\begin{pmatrix}1&2&3\\ 2&2&1\\ 1&1&1\end{pmatrix}$，$B=\begin{pmatrix}4&-1\\ 3&1\\ 2&0\end{pmatrix}$。</p>
+      <p>(Ⅰ)（3 分）判断 $A$ 是否可逆；若可逆，求 $A^{-1}$；</p>
+      <p>(Ⅱ)（5 分）解矩阵方程 $AX=B$。</p>
+    </div>
+  </div>
+
+  <div class="prob">
+    <div class="head"><span class="num">M2-02-Q14</span><span class="tagline">10 分 · 中等偏难 · 考点：含参数方程组的讨论与求解</span></div>
+    <div class="body">
+      <p>设线性方程组</p>
+      <p>$$\begin{cases}x_1+x_2+x_3=1,\\[2pt] x_1+2x_2+2x_3=2,\\[2pt] x_1+x_2+(a+1)x_3=b,\end{cases}$$</p>
+      <p>其中 $a,b$ 为参数。问 $a,b$ 取何值时，方程组有唯一解、有无穷多解、无解？并分别在唯一解与无穷多解的情形下求出它的解。</p>
+    </div>
+  </div>
+
+  <div class="prob">
+    <div class="head"><span class="num">M2-02-Q15</span><span class="tagline">10 分 · 中等偏难 · 考点：相似对角化</span></div>
+    <div class="body">
+      <p>设 $A=\begin{pmatrix}2&2&-2\\ 2&5&-4\\ -2&-4&5\end{pmatrix}$。</p>
+      <p>(Ⅰ)（4 分）求 $A$ 的全部特征值与特征向量；</p>
+      <p>(Ⅱ)（6 分）求可逆矩阵 $P$，使 $P^{-1}AP$ 为对角矩阵，并写出该对角矩阵。</p>
+    </div>
+  </div>
+
+  <div class="prob">
+    <div class="head"><span class="num">M2-02-Q16</span><span class="tagline">12 分 · 压轴 · 考点：正交变换化标准形、正定性讨论（含参）</span></div>
+    <div class="body">
+      <p>设二次型</p>
+      <p>$$f(x_1,x_2,x_3)=x_1^{2}+x_2^{2}+x_3^{2}+2a\left(x_1x_2+x_1x_3+x_2x_3\right),$$</p>
+      <p>其中 $a$ 为实参数。</p>
+      <p>(Ⅰ)（4 分）写出二次型 $f$ 的矩阵 $A$，并求 $A$ 的全部特征值；</p>
+      <p>(Ⅱ)（4 分）求一个正交变换 $X=QY$，将 $f$ 化为标准形，并写出该标准形；</p>
+      <p>(Ⅲ)（4 分）确定 $a$ 的取值范围，使 $f$ 为正定二次型。</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2><span class="no">交卷</span>交卷提示</h2>
+  <div class="callout">
+    本卷为<strong>题目卷</strong>，题目到此结束，全卷共 16 题、100 分。<br>
+    需要参考答案与逐题详解（含思路分析、分步详解、易错点、一题多解）时，请<strong>单独获取答案册</strong>并指明卷号 <code>M2-02</code>；答案册题号与本卷<strong>字符级一致</strong>，可逐题对照。
+  </div>
+  <div class="callout warn">
+    <strong>限时建议：</strong>选择 + 填空共 12 题控制在 45 分钟内（线代选择填空多为概念与速算，超过 3 分钟无思路先标记后跳）；解答题 Q13—Q16 按顺序作答，为压轴题 Q16 预留 12 分钟以上。答完后务必回填选择题与填空题的最终结果，避免因计算优势而丢概念分。
+  </div>
+</section>
+
+</div>
+</body>
+</html>

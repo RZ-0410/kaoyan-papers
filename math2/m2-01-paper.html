@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>考研数学二 · 高频考点专项练习卷 M2-01（题目卷）</title>
+<script>
+  window.MathJax = {
+    tex: { inlineMath: [['$','$'], ['\\(','\\)']], displayMath: [['$$','$$'], ['\\[','\\]']] },
+    chtml: { mtextInheritFont: true, unknownFamily: 'serif' },
+    options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+  };
+</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+<style>
+  :root{
+    --ink:#1c2233; --ink2:#4a5568; --ink3:#718096;
+    --line:#e2e8f0; --bg:#f5f7fa; --card:#ffffff;
+    --brand:#26407a; --brand2:#3b6bd6; --accent:#c8892b;
+    --base:#14804a; --mid:#1a56b8; --hard:#c0392b;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei","PingFang SC","Hiragino Sans GB",sans-serif;
+    font-size:15.5px; line-height:1.9;
+  }
+  .wrap{max-width:980px; margin:0 auto; padding:0 22px 80px;}
+
+  header.hero{
+    background:linear-gradient(135deg,#1f3566 0%,#2d4d96 55%,#3b6bd6 100%);
+    color:#fff; padding:42px 40px 34px; border-radius:0 0 20px 20px;
+    box-shadow:0 10px 30px rgba(31,53,102,.22); margin-bottom:26px;
+  }
+  header.hero .kicker{font-size:13px; letter-spacing:.22em; opacity:.82;}
+  header.hero h1{margin:10px 0 6px; font-size:30px; line-height:1.4; font-weight:700; letter-spacing:.5px;}
+  header.hero .sub{font-size:15.5px; opacity:.93; margin-top:8px;}
+  header.hero .meta{margin-top:18px; font-size:13.5px; opacity:.88; border-top:1px solid rgba(255,255,255,.25); padding-top:14px; display:flex; flex-wrap:wrap; gap:8px 26px;}
+
+  section{
+    background:var(--card); border:1px solid var(--line); border-radius:16px;
+    padding:28px 34px; margin-bottom:26px; box-shadow:0 2px 12px rgba(28,34,51,.05);
+  }
+  h2{
+    font-size:21px; margin:0 0 18px; padding-bottom:12px; color:var(--brand);
+    border-bottom:2px solid var(--line); display:flex; align-items:center; gap:12px;
+  }
+  h2 .no{
+    display:inline-flex; align-items:center; justify-content:center;
+    min-width:34px; height:34px; border-radius:9px; background:var(--brand); color:#fff;
+    font-size:14.5px; font-weight:600; padding:0 8px;
+  }
+  h3{font-size:16.5px; color:var(--brand); margin:26px 0 10px; padding-left:12px; border-left:4px solid var(--accent);}
+  p{margin:9px 0;}
+  ul,ol{padding-left:24px; margin:9px 0;}
+  li{margin:4px 0;}
+
+  table{width:100%; border-collapse:collapse; margin:16px 0; font-size:14px;}
+  thead th{background:#eef3fb; color:var(--brand); font-weight:600; text-align:left; padding:10px 12px; border-bottom:2px solid #d7e2f4; white-space:nowrap;}
+  tbody td{padding:9px 12px; border-bottom:1px solid var(--line); vertical-align:top;}
+  tbody tr:nth-child(even){background:#fafbfd;}
+
+  .badge{display:inline-block; font-size:12.5px; padding:1px 9px; border-radius:20px; font-weight:600; line-height:1.75; white-space:nowrap;}
+  .b-base{background:#e6f5ec; color:var(--base);}
+  .b-mid{background:#e7effc; color:var(--mid);}
+  .b-hard{background:#fdecea; color:var(--hard);}
+  .b-tag{background:#f3f0e6; color:#8a6d1f;}
+
+  .callout{
+    background:#f3f7ff; border-left:4px solid var(--brand2); border-radius:0 10px 10px 0;
+    padding:14px 18px; margin:16px 0; font-size:14.5px; color:var(--ink2);
+  }
+  .callout.warn{background:#fff8f0; border-left-color:var(--accent);}
+  .callout strong{color:var(--ink);}
+
+  .prob{border:1px solid var(--line); border-radius:12px; padding:16px 20px 14px; margin:16px 0; background:#fdfefe;}
+  .prob .head{display:flex; align-items:center; gap:10px; flex-wrap:wrap; margin-bottom:8px;}
+  .prob .num{display:inline-flex; align-items:center; justify-content:center; min-width:74px; height:28px; border-radius:8px; background:var(--brand2); color:#fff; font-weight:700; font-size:13px; padding:0 8px; letter-spacing:.4px;}
+  .prob .tagline{font-size:12.8px; color:var(--ink3);}
+  .body{margin-top:2px;}
+  .opts{display:grid; grid-template-columns:1fr 1fr; gap:2px 18px; margin-top:8px;}
+  .opts.wide{grid-template-columns:1fr;}
+  @media (max-width:640px){ .opts{grid-template-columns:1fr;} }
+
+  .secmeta{font-size:13.5px; color:var(--ink3); margin:-6px 0 14px;}
+
+  .status{display:flex; gap:10px; align-items:center; font-size:13px; color:var(--ink3); margin-top:8px;}
+  .box{display:inline-block; width:20px; height:20px; border:1.5px solid #c3cede; border-radius:4px; background:#fff;}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="kicker">KAOYAN MATH II · SPECIALIZED DRILL SET</div>
+  <h1>考研数学二 · 高频考点专项练习卷</h1>
+  <div class="sub">卷号 <strong>M2-01</strong> ｜ 全范围覆盖 · 强化阶段 · 深度加强版</div>
+  <div class="meta">
+    <span>考生类别：数学二</span>
+    <span>满分：150 分</span>
+    <span>题量：22 题</span>
+    <span>建议用时：180 分钟</span>
+    <span>本卷为题目卷，不含答案与解析</span>
+  </div>
+</header>
+
+<div class="wrap">
+
+<section>
+  <h2><span class="no">卷首</span>使用说明与试卷信息</h2>
+  <table>
+    <tbody>
+      <tr><td style="width:130px;color:var(--ink3)">卷号</td><td><strong>M2-01</strong></td><td style="width:130px;color:var(--ink3)">考生类别</td><td>数学二（不考概率论与数理统计）</td></tr>
+      <tr><td style="color:var(--ink3)">命题范围</td><td>高等数学 + 线性代数 全范围覆盖</td><td style="color:var(--ink3)">难度定位</td><td>中等偏难（强化阶段专项突破）</td></tr>
+      <tr><td style="color:var(--ink3)">题目构成</td><td>选择 10 + 填空 6 + 解答 6 = 22 题</td><td style="color:var(--ink3)">满分 / 时间</td><td>150 分 / 180 分钟</td></tr>
+      <tr><td style="color:var(--ink3)">难度配比</td><td colspan="3">基础 4 题（18%）· 中等 9 题（41%）· 中等偏难 8 题（36%）· 压轴 1 题（5%）</td></tr>
+    </tbody>
+  </table>
+
+  <div class="callout warn">
+    <strong>本卷为「题目卷」，题目到本页结束，不含任何答案、解析与思路提示。</strong>
+    请先独立限时作答（建议 180 分钟，或按专项分块计时）。完成后再单独获取《答案与详解册》——两册通过统一题号 <code>M2-01-Q01 … M2-01-Q22</code> 一一对应，可放心分开使用。
+  </div>
+
+  <div class="callout">
+    <strong>作答提示（不含解法信息）：</strong>本卷刻意在若干处设置了"隐蔽陷阱"——定义域与端点、分段点处的判定、积分区域的分块与因子、参数的临界值与秩的比较。凡遇分段、含参、区域围成类问题，请把"条件是否用全"当作自检项。
+  </div>
+</section>
+
+<section>
+  <h2><span class="no">考点</span>考点分布表</h2>
+  <p class="secmeta">本表仅含考点名称与分值信息，不含任何解法提示。</p>
+  <table>
+    <thead>
+      <tr><th>题号</th><th>题型</th><th>分值</th><th>专项</th><th>考点</th><th>难度</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>M2-01-Q01</td><td>选择</td><td>5</td><td>专项一 极限与连续</td><td>未定式极限（$1^{\infty}$ 型）、泰勒展开</td><td><span class="badge b-mid">中等</span></td></tr>
+      <tr><td>M2-01-Q02</td><td>选择</td><td>5</td><td>专项一 极限与连续</td><td>无穷小阶的比较、变限积分</td><td><span class="badge b-base">基础</span></td></tr>
+      <tr><td>M2-01-Q03</td><td>选择</td><td>5</td><td>专项二 一元函数微分学</td><td>导数定义、分段点处的可导性判定</td><td><span class="badge b-base">基础</span></td></tr>
+      <tr><td>M2-01-Q04</td><td>选择</td><td>5</td><td>专项三 一元函数积分学</td><td>定积分计算技巧（区间再现）</td><td><span class="badge b-mid">中等</span></td></tr>
+      <tr><td>M2-01-Q05</td><td>选择</td><td>5</td><td>专项三 一元函数积分学</td><td>反常积分的敛散性判定（含参）</td><td><span class="badge b-hard">中等偏难</span></td></tr>
+      <tr><td>M2-01-Q06</td><td>选择</td><td>5</td><td>专项四 多元函数积分学</td><td>二重积分交换积分次序</td><td><span class="badge b-hard">中等偏难</span></td></tr>
+      <tr><td>M2-01-Q07</td><td>选择</td><td>5</td><td>专项五 常微分方程</td><td>二阶线性微分方程解的结构</td><td><span class="badge b-base">基础</span></td></tr>
+      <tr><td>M2-01-Q08</td><td>选择</td><td>5</td><td>专项二 一元函数微分学</td><td>曲线的渐近线、可去间断点</td><td><span class="badge b-mid">中等</span></td></tr>
+      <tr><td>M2-01-Q09</td><td>选择</td><td>5</td><td>专项六 线性代数</td><td>向量组线性相关性的判定（含参）</td><td><span class="badge b-base">基础</span></td></tr>
+      <tr><td>M2-01-Q10</td><td>选择</td><td>5</td><td>专项六 线性代数</td><td>二次型的正定性（顺序主子式）</td><td><span class="badge b-hard">中等偏难</span></td></tr>
+      <tr><td>M2-01-Q11</td><td>填空</td><td>5</td><td>专项一 极限与连续</td><td>含参极限的存在性、泰勒公式</td><td><span class="badge b-mid">中等</span></td></tr>
+      <tr><td>M2-01-Q12</td><td>填空</td><td>5</td><td>专项二 一元函数微分学</td><td>参数方程确定的函数的二阶导数</td><td><span class="badge b-mid">中等</span></td></tr>
+      <tr><td>M2-01-Q13</td><td>填空</td><td>5</td><td>专项三 一元函数积分学</td><td>旋转体体积（壳层法）</td><td><span class="badge b-mid">中等</span></td></tr>
+      <tr><td>M2-01-Q14</td><td>填空</td><td>5</td><td>专项四 多元函数积分学</td><td>二重积分计算（极坐标）</td><td><span class="badge b-mid">中等</span></td></tr>
+      <tr><td>M2-01-Q15</td><td>填空</td><td>5</td><td>专项五 常微分方程</td><td>二阶常系数非齐次方程（共振）</td><td><span class="badge b-mid">中等</span></td></tr>
+      <tr><td>M2-01-Q16</td><td>填空</td><td>5</td><td>专项六 线性代数</td><td>矩阵的高次幂</td><td><span class="badge b-hard">中等偏难</span></td></tr>
+      <tr><td>M2-01-Q17</td><td>解答</td><td>12</td><td>专项四 多元函数微分学</td><td>多元函数条件极值（拉格朗日乘数法）·应用建模</td><td><span class="badge b-hard">中等偏难</span></td></tr>
+      <tr><td>M2-01-Q18</td><td>解答</td><td>12</td><td>专项三 一元函数积分学</td><td>定积分计算技巧、分部积分</td><td><span class="badge b-hard">中等偏难</span></td></tr>
+      <tr><td>M2-01-Q19</td><td>解答</td><td>12</td><td>专项二 一元函数微分学</td><td>微分中值定理、泰勒公式的证明题</td><td><span class="badge b-hard">压轴</span></td></tr>
+      <tr><td>M2-01-Q20</td><td>解答</td><td>11</td><td>专项四 多元函数积分学</td><td>二重积分（交换次序、极坐标）</td><td><span class="badge b-hard">中等偏难</span></td></tr>
+      <tr><td>M2-01-Q21</td><td>解答</td><td>12</td><td>专项六 线性代数</td><td>含参数线性方程组的讨论与求解</td><td><span class="badge b-mid">中等</span></td></tr>
+      <tr><td>M2-01-Q22</td><td>解答</td><td>11</td><td>专项五 常微分方程</td><td>积分方程、二阶常系数线性方程</td><td><span class="badge b-hard">中等偏难</span></td></tr>
+      <tr><td colspan="2"><strong>合计</strong></td><td><strong>150</strong></td><td colspan="3">选择 50 + 填空 30 + 解答 70（12+12+12+11+12+11）</td></tr>
+    </tbody>
+  </table>
+
+  <h3>按分值核对（数二科目配比）</h3>
+  <table>
+    <thead><tr><th>科目</th><th>涉及题号</th><th>分值</th><th>占比</th></tr></thead>
+    <tbody>
+      <tr><td>高等数学</td><td>Q01—Q08、Q11—Q15、Q17—Q20、Q22</td><td>120</td><td>约 80%</td></tr>
+      <tr><td>线性代数</td><td>Q09、Q10、Q16、Q21</td><td>30</td><td>约 20%</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section>
+  <h2><span class="no">一</span>选择题（1—10 小题，每小题 5 分，共 50 分）</h2>
+  <p class="secmeta">下列每题给出的四个选项中，只有一个选项符合题目要求。</p>
+
+  <div class="prob">
+    <div class="head"><span class="num">M2-01-Q01</span><span class="tagline">5 分 · 中等 · 考点：未定式极限（$1^{\infty}$ 型）、泰勒展开</span></div>
+    <div class="body">
+      <p>$\displaystyle\lim_{x\to0}\left(\dfrac{\arcsin x}{\tan x}\right)^{\frac{1}{x^{2}}}=$</p>
+      <div class="opts">
+        <div>(A) $1$</div><div>(B) $e^{-1/6}$</div>
+        <div>(C) $e^{1/6}$</div><div>(D) $e^{-1/3}$</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="prob">
+    <div class="head"><span class="num">M2-01-Q02</span><span class="tagline">5 分 · 基础 · 考点：无穷小阶的比较、变限积分</span></div>
+    <div class="body">
+      <p>设 $\displaystyle\alpha(x)=\int_{0}^{x}\ln(1+t^{3})\,dt$，$\beta(x)=x^{4}$，则当 $x\to0$ 时，$\alpha(x)$ 是 $\beta(x)$ 的</p>
+      <div class="opts wide">
+        <div>(A) 高阶无穷小　　(B) 低阶无穷小</div>
+        <div>(C) 同阶但非等价无穷小　　(D) 等价无穷小</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="prob">
+    <div class="head"><span class="num">M2-01-Q03</span><span class="tagline">5 分 · 基础 · 考点：导数定义、分段点处的可导性判定</span></div>
+    <div class="body">
+      <p>设 $f(x)=\begin{cases}x^{2}\sin\dfrac{1}{x},&x\neq0\\[2pt]0,&x=0\end{cases}$，则</p>
+      <div class="opts wide">
+        <div>(A) $f$ 在 $x=0$ 处不连续</div>
+        <div>(B) $f$ 在 $x=0$ 处可导，且 $f'$ 在 $x=0$ 处连续</div>
+        <div>(C) $f$ 在 $x=0$ 处可导，但 $f'$ 在 $x=0$ 处不连续</div>
+        <div>(D) $f$ 在 $x=0$ 处不可导</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="prob">
+    <div class="head"><span class="num">M2-01-Q04</span><span class="tagline">5 分 · 中等 · 考点：定积分计算技巧（区间再现）</span></div>
+    <div class="body">
+      <p>$\displaystyle\int_{0}^{\pi}\dfrac{x\sin x}{1+\cos^{2}x}\,dx=$</p>
+      <div class="opts">
+        <div>(A) $\dfrac{\pi^{2}}{2}$</div><div>(B) $\dfrac{\pi^{2}}{4}$</div>
+        <div>(C) $\dfrac{\pi^{2}}{8}$</div><div>(D) $\pi^{2}$</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="prob">
+    <div class="head"><span class="num">M2-01-Q05</span><span class="tagline">5 分 · 中等偏难 · 考点：反常积分的敛散性判定（含参）</span></div>
+    <div class="body">
+      <p>反常积分 $\displaystyle\int_{0}^{+\infty}\dfrac{dx}{x^{p}(1+x)}$ 收敛的充分必要条件是</p>
+      <div class="opts">
+        <div>(A) $p&lt;1$</div><div>(B) $0&lt;p&lt;1$</div>
+        <div>(C) $p&gt;0$</div><div>(D) 对任意实数 $p$ 都收敛</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="prob">
+    <div class="head"><span class="num">M2-01-Q06</span><span class="tagline">5 分 · 中等偏难 · 考点：二重积分交换积分次序</span></div>
+    <div class="body">
+      <p>设 $f(x,y)$ 连续，则 $\displaystyle\int_{0}^{1}dx\int_{x}^{2x}f(x,y)\,dy=$</p>
+      <div class="opts wide">
+        <div>(A) $\displaystyle\int_{0}^{1}dy\int_{y/2}^{y}f(x,y)\,dx+\int_{1}^{2}dy\int_{y/2}^{1}f(x,y)\,dx$</div>
+        <div>(B) $\displaystyle\int_{0}^{2}dy\int_{y/2}^{y}f(x,y)\,dx$</div>
+        <div>(C) $\displaystyle\int_{0}^{1}dy\int_{y}^{2y}f(x,y)\,dx+\int_{1}^{2}dy\int_{y}^{2}f(x,y)\,dx$</div>
+        <div>(D) $\displaystyle\int_{0}^{1}dy\int_{y/2}^{1}f(x,y)\,dx+\int_{1}^{2}dy\int_{y/2}^{y}f(x,y)\,dx$</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="prob">
+    <div class="head"><span class="num">M2-01-Q07</span><span class="tagline">5 分 · 基础 · 考点：二阶线性微分方程解的结构</span></div>
+    <div class="body">
+      <p>设 $y_1,y_2,y_3$ 是二阶非齐次线性微分方程 $y''+p(x)y'+q(x)y=f(x)$ 的三个解，且 $y_1-y_2$ 与 $y_1-y_3$ 线性无关，则该方程的通解为</p>
+      <div class="opts wide">
+        <div>(A) $C_1(y_1-y_2)+C_2(y_2-y_3)$</div>
+        <div>(B) $y_1+C_1(y_1-y_2)+C_2(y_1-y_3)$</div>
+        <div>(C) $y_1+C_1y_2+C_2y_3$</div>
+        <div>(D) $C_1y_1+C_2y_2+y_3$</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="prob">
+    <div class="head"><span class="num">M2-01-Q08</span><span class="tagline">5 分 · 中等 · 考点：曲线的渐近线、可去间断点</span></div>
+    <div class="body">
+      <p>曲线 $\displaystyle y=\dfrac{x^{2}+x}{x^{2}-1}$ 的渐近线共有</p>
+      <div class="opts">
+        <div>(A) $0$ 条</div><div>(B) $1$ 条</div>
+        <div>(C) $2$ 条</div><div>(D) $3$ 条</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="prob">
+    <div class="head"><span class="num">M2-01-Q09</span><span class="tagline">5 分 · 基础 · 考点：向量组线性相关性的判定（含参）</span></div>
+    <div class="body">
+      <p>设 $\alpha_1=(1,1,a)^{T}$，$\alpha_2=(1,a,1)^{T}$，$\alpha_3=(a,1,1)^{T}$。若向量组 $\alpha_1,\alpha_2,\alpha_3$ 线性相关，则 $a$ 的取值集合为</p>
+      <div class="opts">
+        <div>(A) $\{1\}$</div><div>(B) $\{-2\}$</div>
+        <div>(C) $\{1,-2\}$</div><div>(D) $\{1,2\}$</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="prob">
+    <div class="head"><span class="num">M2-01-Q10</span><span class="tagline">5 分 · 中等偏难 · 考点：二次型的正定性（顺序主子式）</span></div>
+    <div class="body">
+      <p>设二次型 $f(x_1,x_2,x_3)=2x_1^{2}+2x_2^{2}+2x_3^{2}+2tx_1x_2+2x_2x_3$ 正定，则 $t$ 的取值范围是</p>
+      <div class="opts">
+        <div>(A) $|t|&lt;2$</div><div>(B) $|t|&lt;\sqrt{3}$</div>
+        <div>(C) $|t|&lt;1$</div><div>(D) $|t|&lt;\sqrt{2}$</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2><span class="no">二</span>填空题（11—16 小题，每小题 5 分，共 30 分）</h2>
+
+  <div class="prob">
+    <div class="head"><span class="num">M2-01-Q11</span><span class="tagline">5 分 · 中等 · 考点：含参极限的存在性、泰勒公式</span></div>
+    <div class="body">
+      <p>若 $\displaystyle\lim_{x\to0}\dfrac{\ln(1+x)-\sin x+ax^{2}}{x^{3}}$ 存在且有限，则 $a=\underline{\qquad}$，该极限值为 $\underline{\qquad}$。</p>
+    </div>
+  </div>
+
+  <div class="prob">
+    <div class="head"><span class="num">M2-01-Q12</span><span class="tagline">5 分 · 中等 · 考点：参数方程确定的函数的二阶导数</span></div>
+    <div class="body">
+      <p>设 $\begin{cases}x=\ln(1+t^{2})\\ y=t-\arctan t\end{cases}$，则 $\left.\dfrac{dy}{dx}\right|_{t=1}=\underline{\qquad}$，$\left.\dfrac{d^{2}y}{dx^{2}}\right|_{t=1}=\underline{\qquad}$。</p>
+    </div>
+  </div>
+
+  <div class="prob">
+    <div class="head"><span class="num">M2-01-Q13</span><span class="tagline">5 分 · 中等 · 考点：旋转体体积（壳层法）</span></div>
+    <div class="body">
+      <p>由曲线 $y=\sqrt{x}$ 与直线 $y=x$ 所围成的平面图形绕 $y$ 轴旋转一周所得旋转体的体积为 $\underline{\qquad}$。</p>
+    </div>
+  </div>
+
+  <div class="prob">
+    <div class="head"><span class="num">M2-01-Q14</span><span class="tagline">5 分 · 中等 · 考点：二重积分计算（极坐标）</span></div>
+    <div class="body">
+      <p>设 $D=\{(x,y)\mid 1\le x^{2}+y^{2}\le4,\ x\ge0,\ y\ge0\}$，则 $\displaystyle\iint_{D}\dfrac{y}{x^{2}+y^{2}}\,dxdy=\underline{\qquad}$。</p>
+    </div>
+  </div>
+
+  <div class="prob">
+    <div class="head"><span class="num">M2-01-Q15</span><span class="tagline">5 分 · 中等 · 考点：二阶常系数非齐次方程（共振）</span></div>
+    <div class="body">
+      <p>微分方程 $y''-2y'+y=e^{x}$ 的通解为 $\underline{\qquad}$。</p>
+    </div>
+  </div>
+
+  <div class="prob">
+    <div class="head"><span class="num">M2-01-Q16</span><span class="tagline">5 分 · 中等偏难 · 考点：矩阵的高次幂</span></div>
+    <div class="body">
+      <p>设 $A=\begin{pmatrix}1&0&1\\ 0&2&0\\ 1&0&1\end{pmatrix}$，则 $A^{n}=\underline{\qquad}$（$n$ 为正整数）。</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2><span class="no">三</span>解答题（17—22 小题，共 70 分）</h2>
+  <p class="secmeta">解答应写出文字说明、证明过程或演算步骤。</p>
+
+  <div class="prob">
+    <div class="head"><span class="num">M2-01-Q17</span><span class="tagline">12 分 · 中等偏难 · 考点：多元函数条件极值（拉格朗日乘数法）·应用建模</span></div>
+    <div class="body">
+      <p>用钢板焊接一个容积为 $V$（$V&gt;0$ 为常数）的<strong>无盖</strong>长方体水箱（即含底面四个壁、不含顶面）。问水箱的长、宽、高各取何值时用料最省？并求出最省时的用料面积。</p>
+    </div>
+  </div>
+
+  <div class="prob">
+    <div class="head"><span class="num">M2-01-Q18</span><span class="tagline">12 分 · 中等偏难 · 考点：定积分计算技巧、分部积分</span></div>
+    <div class="body">
+      <p>(Ⅰ)（6 分）计算 $\displaystyle I=\int_{0}^{1}\dfrac{\ln(1+x)}{1+x^{2}}\,dx$；</p>
+      <p>(Ⅱ)（6 分）计算 $\displaystyle J=\int_{0}^{1}\dfrac{\arctan x}{1+x}\,dx$。</p>
+    </div>
+  </div>
+
+  <div class="prob">
+    <div class="head"><span class="num">M2-01-Q19</span><span class="tagline">12 分 · 压轴 · 考点：微分中值定理、泰勒公式的证明题</span></div>
+    <div class="body">
+      <p>设函数 $f(x)$ 在 $[0,1]$ 上二阶连续可导，且 $f(0)=0$，$f(1)=1$，$f'(0)=f'(1)=0$。</p>
+      <p>(Ⅰ)（4 分）证明：存在 $\xi_1\in(0,1)$，使 $f'(\xi_1)=1$；</p>
+      <p>(Ⅱ)（8 分）证明：存在 $\xi_2\in(0,1)$，使 $\left|f''(\xi_2)\right|\ge4$。</p>
+    </div>
+  </div>
+
+  <div class="prob">
+    <div class="head"><span class="num">M2-01-Q20</span><span class="tagline">11 分 · 中等偏难 · 考点：二重积分（交换次序、极坐标）</span></div>
+    <div class="body">
+      <p>(Ⅰ)（6 分）计算 $\displaystyle\int_{0}^{1}dx\int_{x}^{1}e^{-y^{2}}\,dy$；</p>
+      <p>(Ⅱ)（5 分）计算 $\displaystyle\iint_{D}\sqrt{x^{2}+y^{2}}\,dxdy$，其中 $D=\{(x,y)\mid x^{2}+y^{2}\le2x\}$。</p>
+    </div>
+  </div>
+
+  <div class="prob">
+    <div class="head"><span class="num">M2-01-Q21</span><span class="tagline">12 分 · 中等 · 考点：含参数线性方程组的讨论与求解</span></div>
+    <div class="body">
+      <p>设线性方程组</p>
+      <p>$$\begin{cases}ax_1+x_2+x_3=1,\\[2pt] x_1+ax_2+x_3=1,\\[2pt] x_1+x_2+ax_3=1.\end{cases}$$</p>
+      <p>问：当 $a$ 取何值时，方程组有唯一解、有无穷多解、无解？在有解时求出它的解（无穷多解时写出通解）。</p>
+    </div>
+  </div>
+
+  <div class="prob">
+    <div class="head"><span class="num">M2-01-Q22</span><span class="tagline">11 分 · 中等偏难 · 考点：积分方程、二阶常系数线性方程</span></div>
+    <div class="body">
+      <p>设函数 $f(x)$ 在 $[0,+\infty)$ 上可导，$f(0)=1$，且对一切 $x\ge0$ 都有</p>
+      <p>$$f'(x)=f(x)+\int_{0}^{x}f(t)\,dt.$$</p>
+      <p>(Ⅰ)（6 分）求 $f(x)$ 的表达式；</p>
+      <p>(Ⅱ)（5 分）求 $\displaystyle\lim_{x\to+\infty}\dfrac{f'(x)}{f(x)}$。</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2><span class="no">交卷</span>交卷提示</h2>
+  <div class="callout">
+    本卷为<strong>题目卷</strong>，题目到此结束，全卷共 22 题、150 分。<br>
+    需要参考答案与逐题详解（含思路分析、分步详解、易错点、一题多解）时，请<strong>单独获取答案册</strong>并指明卷号 <code>M2-01</code>；答案册题号与本卷<strong>字符级一致</strong>，可逐题对照。
+  </div>
+  <div class="callout warn">
+    <strong>限时建议：</strong>选择 + 填空共 16 题控制在 70 分钟内；解答题按 Q17—Q22 顺序作答，为压轴题 Q19 预留 15 分钟以上。若某题超过 8 分钟仍无思路，先标记后跳，全卷做完再回头。
+  </div>
+</section>
+
+</div>
+</body>
+</html>

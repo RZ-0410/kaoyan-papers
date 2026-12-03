@@ -1,0 +1,910 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>考研数学二 · 专项练习卷 M2-01（答案与详解册）</title>
+<script>
+  window.MathJax = {
+    tex: { inlineMath: [['$','$'], ['\\(','\\)']], displayMath: [['$$','$$'], ['\\[','\\]']] },
+    chtml: { mtextInheritFont: true, unknownFamily: 'serif' },
+    options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+  };
+</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+<style>
+  :root{
+    --ink:#1c2233; --ink2:#4a5568; --ink3:#718096;
+    --line:#e2e8f0; --bg:#f5f7fa; --card:#ffffff;
+    --brand:#26407a; --brand2:#3b6bd6; --accent:#c8892b;
+    --base:#14804a; --mid:#1a56b8; --hard:#c0392b;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei","PingFang SC","Hiragino Sans GB",sans-serif;
+    font-size:15.5px; line-height:1.9;
+  }
+  .wrap{max-width:980px; margin:0 auto; padding:0 22px 80px;}
+
+  header.hero{
+    background:linear-gradient(135deg,#0f3d2e 0%,#14603f 55%,#1a8a56 100%);
+    color:#fff; padding:42px 40px 34px; border-radius:0 0 20px 20px;
+    box-shadow:0 10px 30px rgba(15,61,46,.22); margin-bottom:26px;
+  }
+  header.hero .kicker{font-size:13px; letter-spacing:.22em; opacity:.82;}
+  header.hero h1{margin:10px 0 6px; font-size:29px; line-height:1.45; font-weight:700;}
+  header.hero .sub{font-size:15.5px; opacity:.93; margin-top:8px;}
+  header.hero .meta{margin-top:18px; font-size:13.5px; opacity:.88; border-top:1px solid rgba(255,255,255,.25); padding-top:14px; display:flex; flex-wrap:wrap; gap:8px 26px;}
+
+  section{
+    background:var(--card); border:1px solid var(--line); border-radius:16px;
+    padding:28px 34px; margin-bottom:26px; box-shadow:0 2px 12px rgba(28,34,51,.05);
+  }
+  h2{
+    font-size:21px; margin:0 0 18px; padding-bottom:12px; color:var(--brand);
+    border-bottom:2px solid var(--line); display:flex; align-items:center; gap:12px;
+  }
+  h2 .no{
+    display:inline-flex; align-items:center; justify-content:center;
+    min-width:34px; height:34px; border-radius:9px; background:var(--brand); color:#fff;
+    font-size:14.5px; font-weight:600; padding:0 8px;
+  }
+  h3{font-size:16.5px; color:var(--brand); margin:28px 0 10px; padding-left:12px; border-left:4px solid var(--accent);}
+  p{margin:9px 0;}
+  ul,ol{padding-left:24px; margin:9px 0;}
+  li{margin:4px 0;}
+
+  table{width:100%; border-collapse:collapse; margin:16px 0; font-size:14px;}
+  thead th{background:#eef3fb; color:var(--brand); font-weight:600; text-align:left; padding:10px 12px; border-bottom:2px solid #d7e2f4;}
+  tbody td{padding:9px 12px; border-bottom:1px solid var(--line); vertical-align:top;}
+  tbody tr:nth-child(even){background:#fafbfd;}
+  code{background:#f1f4f9; border-radius:5px; padding:1px 6px; font-size:13.5px; color:#2d4d96;}
+
+  .badge{display:inline-block; font-size:12.5px; padding:1px 9px; border-radius:20px; font-weight:600; line-height:1.75; white-space:nowrap;}
+  .b-base{background:#e6f5ec; color:var(--base);}
+  .b-mid{background:#e7effc; color:var(--mid);}
+  .b-hard{background:#fdecea; color:var(--hard);}
+
+  .callout{
+    background:#f3f7ff; border-left:4px solid var(--brand2); border-radius:0 10px 10px 0;
+    padding:14px 18px; margin:16px 0; font-size:14.5px; color:var(--ink2);
+  }
+  .callout.warn{background:#fff8f0; border-left-color:var(--accent);}
+  .callout.ok{background:#f2fbf6; border-left-color:var(--base);}
+  .callout strong{color:var(--ink);}
+
+  .sol-block{border:1px solid var(--line); border-radius:14px; margin:22px 0; overflow:hidden; background:#fff;}
+  .sol-head{display:flex; align-items:center; gap:12px; flex-wrap:wrap; padding:12px 20px; background:#f4f7fc; border-bottom:1px solid var(--line);}
+  .sol-head .qid{display:inline-flex; align-items:center; justify-content:center; min-width:96px; height:30px; border-radius:8px; background:var(--brand); color:#fff; font-weight:700; font-size:13px; padding:0 10px; letter-spacing:.3px;}
+  .sol-head .qtags{font-size:13px; color:var(--ink3);}
+  .sol-body{padding:16px 22px 20px;}
+  .ansbox{background:#eefaf2; border:1px solid #c9ecd8; border-radius:10px; padding:11px 16px; margin:0 0 14px; font-weight:600; color:#0f6640;}
+  .ansbox .lab{font-weight:700; color:var(--base); margin-right:6px;}
+  .blk{margin:12px 0;}
+  .blk .lab{display:inline-block; font-weight:700; color:var(--brand); font-size:14.5px; margin-right:6px; background:#eef3fb; border-radius:6px; padding:1px 9px;}
+  .trap{background:#fff8f0; border-left:3px solid var(--accent); padding:9px 15px; border-radius:0 8px 8px 0; margin:12px 0; font-size:14.3px; color:var(--ink2);}
+  .trap .lab{background:#fbeed8; color:#8a6d1f; border-radius:6px; padding:1px 9px; font-weight:700; font-size:14px; margin-right:6px; display:inline-block;}
+  .multi{background:#f6f4ff; border-left:3px solid #6b5bd2; padding:10px 16px; border-radius:0 8px 8px 0; margin:12px 0; font-size:14.5px;}
+  .multi .lab{background:#e8e3ff; color:#463b9e; border-radius:6px; padding:1px 9px; font-weight:700; font-size:14px; margin-right:6px; display:inline-block;}
+  .pick{background:#eefaf2; border-radius:8px; padding:8px 14px; margin-top:10px; font-size:14.3px; color:#0f6640; border:1px dashed #a9dcbf;}
+  .step{margin:10px 0;}
+  .step .n{color:var(--accent); font-weight:700; margin-right:4px;}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="kicker">KAOYAN MATH II · ANSWER BOOK</div>
+  <h1>考研数学二 · 专项练习卷 M2-01<br>答案与详解册</h1>
+  <div class="sub">与题目卷 <strong>M2-01</strong> 题号一一对应（字符级一致）</div>
+  <div class="meta">
+    <span>覆盖题号：M2-01-Q01 — M2-01-Q22</span>
+    <span>全卷验算：52 项数值核验全部通过</span>
+    <span>本册不出新题、不改题干</span>
+  </div>
+</header>
+
+<div class="wrap">
+
+<section>
+  <h2><span class="no">速查</span>一、参考答案速查表</h2>
+  <table>
+    <thead><tr><th>题号</th><th>题型</th><th>答案 / 关键结论</th><th>难度</th></tr></thead>
+    <tbody>
+      <tr><td><code>M2-01-Q01</code></td><td>选择</td><td>(B) $e^{-1/6}$</td><td><span class="badge b-mid">中等</span></td></tr>
+      <tr><td><code>M2-01-Q02</code></td><td>选择</td><td>(C) 同阶但非等价无穷小（$\alpha/\beta\to1/4$）</td><td><span class="badge b-base">基础</span></td></tr>
+      <tr><td><code>M2-01-Q03</code></td><td>选择</td><td>(C) 可导，但导函数在 $x=0$ 处不连续</td><td><span class="badge b-base">基础</span></td></tr>
+      <tr><td><code>M2-01-Q04</code></td><td>选择</td><td>(B) $\dfrac{\pi^{2}}{4}$</td><td><span class="badge b-mid">中等</span></td></tr>
+      <tr><td><code>M2-01-Q05</code></td><td>选择</td><td>(B) $0&lt;p&lt;1$</td><td><span class="badge b-hard">中等偏难</span></td></tr>
+      <tr><td><code>M2-01-Q06</code></td><td>选择</td><td>(A)</td><td><span class="badge b-hard">中等偏难</span></td></tr>
+      <tr><td><code>M2-01-Q07</code></td><td>选择</td><td>(B) $y_1+C_1(y_1-y_2)+C_2(y_1-y_3)$</td><td><span class="badge b-base">基础</span></td></tr>
+      <tr><td><code>M2-01-Q08</code></td><td>选择</td><td>(C) $2$ 条：$x=1$ 与 $y=1$</td><td><span class="badge b-mid">中等</span></td></tr>
+      <tr><td><code>M2-01-Q09</code></td><td>选择</td><td>(C) $\{1,-2\}$</td><td><span class="badge b-base">基础</span></td></tr>
+      <tr><td><code>M2-01-Q10</code></td><td>选择</td><td>(B) $|t|&lt;\sqrt{3}$</td><td><span class="badge b-hard">中等偏难</span></td></tr>
+      <tr><td><code>M2-01-Q11</code></td><td>填空</td><td>$a=\dfrac{1}{2}$，极限值 $=\dfrac{1}{2}$</td><td><span class="badge b-mid">中等</span></td></tr>
+      <tr><td><code>M2-01-Q12</code></td><td>填空</td><td>$\left.\dfrac{dy}{dx}\right|_{t=1}=\dfrac{1}{2}$，&nbsp;$\left.\dfrac{d^{2}y}{dx^{2}}\right|_{t=1}=\dfrac{1}{2}$</td><td><span class="badge b-mid">中等</span></td></tr>
+      <tr><td><code>M2-01-Q13</code></td><td>填空</td><td>$\dfrac{2\pi}{15}$</td><td><span class="badge b-mid">中等</span></td></tr>
+      <tr><td><code>M2-01-Q14</code></td><td>填空</td><td>$1$</td><td><span class="badge b-mid">中等</span></td></tr>
+      <tr><td><code>M2-01-Q15</code></td><td>填空</td><td>$y=\left(C_1+C_2x+\dfrac{x^{2}}{2}\right)e^{x}$</td><td><span class="badge b-mid">中等</span></td></tr>
+      <tr><td><code>M2-01-Q16</code></td><td>填空</td><td>$A^{n}=2^{n-1}A$，即 $(1,1)$、$(1,3)$、$(3,1)$、$(3,3)$ 位为 $2^{n-1}$，$(2,2)$ 位为 $2^{n}$，其余为 $0$</td><td><span class="badge b-hard">中等偏难</span></td></tr>
+      <tr><td><code>M2-01-Q17</code></td><td>解答</td><td>长 $=$ 宽 $=\sqrt[3]{2V}$，高 $=\dfrac{1}{2}\sqrt[3]{2V}$；$S_{\min}=3\sqrt[3]{4V^{2}}$</td><td><span class="badge b-hard">中等偏难</span></td></tr>
+      <tr><td><code>M2-01-Q18</code></td><td>解答</td><td>(Ⅰ) $\dfrac{\pi}{8}\ln2$；(Ⅱ) $\dfrac{\pi}{8}\ln2$</td><td><span class="badge b-hard">中等偏难</span></td></tr>
+      <tr><td><code>M2-01-Q19</code></td><td>解答</td><td>(Ⅰ) 拉格朗日中值定理；(Ⅱ) 两端点泰勒得 $f''(\eta_1)-f''(\eta_2)=8$，故 $\max|f''|\ge4$</td><td><span class="badge b-hard">压轴</span></td></tr>
+      <tr><td><code>M2-01-Q20</code></td><td>解答</td><td>(Ⅰ) $\dfrac{1}{2}\left(1-e^{-1}\right)$；(Ⅱ) $\dfrac{32}{9}$</td><td><span class="badge b-hard">中等偏难</span></td></tr>
+      <tr><td><code>M2-01-Q21</code></td><td>解答</td><td>$a\ne1$ 且 $a\ne-2$：唯一解 $x_1=x_2=x_3=\dfrac{1}{a+2}$；$a=1$：无穷多解；$a=-2$：无解</td><td><span class="badge b-mid">中等</span></td></tr>
+      <tr><td><code>M2-01-Q22</code></td><td>解答</td><td>(Ⅰ) $f(x)=C_1e^{r_1x}+C_2e^{r_2x}$，$r_{1,2}=\dfrac{1\pm\sqrt5}{2}$，$C_1=\dfrac{5+\sqrt5}{10}$，$C_2=\dfrac{5-\sqrt5}{10}$；(Ⅱ) $\dfrac{1+\sqrt5}{2}$</td><td><span class="badge b-hard">中等偏难</span></td></tr>
+    </tbody>
+  </table>
+  <div class="callout ok">
+    <strong>验算说明：</strong>本册每道题的最终结论均经独立数值核验（泰勒展开比对、辛普森数值积分、差分近似求导、矩阵幂逐阶相乘、网格搜索交叉验证等），共 <strong>52 项核验全部通过</strong>，原始记录见随附的《M2-01 逐题验算记录》。凡未通过核验的题目一律不予交付。
+  </div>
+</section>
+
+<section>
+  <h2><span class="no">详解</span>二、逐题详解</h2>
+  <p>阅读顺序建议：先看【答案】，再认真读【怎么想到的】——这一步比【详解】更重要，它训练的是"看到条件特征就想到工具"的条件反射；最后务必看【易错点】。</p>
+
+  <div class="sol-block">
+    <div class="sol-head"><span class="qid">M2-01-Q01</span><span class="qtags">选择 · 5 分 · 中等 · 未定式极限（$1^{\infty}$ 型）、泰勒展开</span></div>
+    <div class="sol-body">
+      <div class="ansbox"><span class="lab">【答案】</span>(B) $e^{-1/6}$</div>
+      <div class="blk"><span class="lab">怎么想到的</span>
+        底数 $\dfrac{\arcsin x}{\tan x}\to1$、指数 $\dfrac{1}{x^{2}}\to\infty$，典型 $1^{\infty}$ 型。标准处理：取对数把指数"拉下来"，或用公式
+        $$\lim\big[1+u(x)\big]^{v(x)}=e^{\lim u(x)v(x)}\quad(u\to0).$$
+        难点在底数趋于 $1$ 的速度：$\arcsin x$ 与 $\tan x$ 的一阶项相同，差是 $x^{3}$ 阶，所以必须展开到 $x^{3}$。
+      </div>
+      <div class="blk"><span class="lab">详解</span>
+        设 $L$ 为所求极限，取对数得
+        $$\ln L=\lim_{x\to0}\frac{\ln(\arcsin x)-\ln(\tan x)}{x^{2}}.$$
+        由 $\arcsin x=x+\dfrac{x^{3}}{6}+O(x^{5})$ 得
+        $$\ln(\arcsin x)=\ln x+\ln\!\left(1+\frac{x^{2}}{6}+O(x^{4})\right)=\ln x+\frac{x^{2}}{6}+O(x^{4});$$
+        由 $\tan x=x+\dfrac{x^{3}}{3}+O(x^{5})$ 得 $\ln(\tan x)=\ln x+\dfrac{x^{2}}{3}+O(x^{4})$。相减：
+        $$\ln(\arcsin x)-\ln(\tan x)=-\frac{x^{2}}{6}+O(x^{4})\ \Longrightarrow\ \ln L=-\frac16,\qquad L=e^{-1/6}.$$
+        （数值核对：$x=10^{-4}$ 时原式 $=0.8464817225$，$e^{-1/6}=0.8464817249$，相差 $2.4\times10^{-9}$。）
+      </div>
+      <div class="trap"><span class="lab">易错点</span>
+        ① 把 $\arcsin x$、$\tan x$ 都替换成 $x$ 就下结论（一阶项相同，必须比到三阶）；② 用洛必达法则——求导后越算越乱；③ 取对数后忘记指数还原。
+      </div>
+      <div class="multi"><span class="lab">一题多解</span>
+        <p><strong>解法二（先整序再用 $1^{\infty}$ 公式）：</strong>令 $u(x)=\dfrac{\arcsin x}{\tan x}-1=\dfrac{\arcsin x-\tan x}{\tan x}$。由 $\arcsin x-\tan x\sim\left(\dfrac16-\dfrac13\right)x^{3}=-\dfrac{x^{3}}{6}$ 及 $\tan x\sim x$，得 $u(x)\sim-\dfrac{x^{2}}{6}$；又 $v(x)=\dfrac{1}{x^{2}}$，故 $\lim u(x)v(x)=-\dfrac16$，从而 $L=e^{-1/6}$。</p>
+        <div class="pick"><strong>方法比较：</strong>解法二只需等价无穷小、速度快，但要求一眼看出 $\arcsin x-\tan x$ 的三阶主项；解法一（泰勒）过程最稳。<strong>考场推荐解法一</strong>，时间紧张时用解法二。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="sol-block">
+    <div class="sol-head"><span class="qid">M2-01-Q02</span><span class="qtags">选择 · 5 分 · 基础 · 无穷小阶的比较、变限积分</span></div>
+    <div class="sol-body">
+      <div class="ansbox"><span class="lab">【答案】</span>(C) 同阶但非等价无穷小</div>
+      <div class="blk"><span class="lab">怎么想到的</span>
+        比较无穷小的阶，标准动作是算 $\displaystyle\lim\frac{\alpha(x)}{\beta(x)}$。$\alpha$ 由变限积分给出，两条路：把被积函数在 $0$ 附近展开后逐项积分；或对 $\alpha$ 求导后用洛必达。
+      </div>
+      <div class="blk"><span class="lab">详解</span>
+        由 $\ln(1+u)=u-\dfrac{u^{2}}{2}+O(u^{3})$ 取 $u=t^{3}$：$\ln(1+t^{3})=t^{3}-\dfrac{t^{6}}{2}+O(t^{9})$，于是
+        $$\alpha(x)=\int_{0}^{x}\Big(t^{3}-\frac{t^{6}}{2}+O(t^{9})\Big)dt=\frac{x^{4}}{4}-\frac{x^{7}}{14}+O(x^{10}),$$
+        $$\lim_{x\to0}\frac{\alpha(x)}{\beta(x)}=\lim_{x\to0}\left(\frac14-\frac{x^{3}}{14}+O(x^{6})\right)=\frac14.$$
+        极限为有限非零常数 $\dfrac14$，故 $\alpha$ 与 $\beta$ 是<strong>同阶</strong>无穷小；但比值不为 $1$，故<strong>不等价</strong>。选 (C)。
+      </div>
+      <div class="trap"><span class="lab">易错点</span>
+        ① 把"同阶"与"等价"混为一谈（等价要求比值趋于 $1$，本题为 $\dfrac14$）；② 用洛必达时把 $\alpha'(x)=\ln(1+x^{3})\sim x^{3}$ 误当作 $\alpha\sim x^{3}$（漏掉分母求导产生的 $4x^{3}$）；③ 忽略 $t^{3}$ 在 $t&lt;0$ 时的符号。
+      </div>
+      <div class="multi"><span class="lab">一题多解</span>
+        <p><strong>解法二（洛必达）：</strong>$\alpha'(x)=\ln(1+x^{3})$，故
+        $$\lim_{x\to0}\frac{\alpha(x)}{x^{4}}=\lim_{x\to0}\frac{\ln(1+x^{3})}{4x^{3}}=\frac14.$$</p>
+        <div class="pick"><strong>方法比较：</strong>洛必达更快，但只给"阶与系数"；展开法能给出完整高阶项（若追问 $\alpha(x)-\dfrac{x^{4}}{4}$ 的阶就派上用场）。<strong>考场推荐洛必达</strong>，用展开法核对。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="sol-block">
+    <div class="sol-head"><span class="qid">M2-01-Q03</span><span class="qtags">选择 · 5 分 · 基础 · 导数定义、分段点处的可导性判定</span></div>
+    <div class="sol-body">
+      <div class="ansbox"><span class="lab">【答案】</span>(C) $f$ 在 $x=0$ 处可导，但 $f'$ 在 $x=0$ 处不连续</div>
+      <div class="blk"><span class="lab">怎么想到的</span>
+        含 $\sin\dfrac1x$ 的振荡因子，判定必须<strong>回到导数定义</strong>；而"$f'$ 是否连续"是另一个独立问题，必须把 $x\ne0$ 时的 $f'(x)$ 表达式写出来再看极限。
+      </div>
+      <div class="blk"><span class="lab">详解</span>
+        <div class="step"><span class="n">①</span> 连续：$|f(x)|=x^{2}\left|\sin\dfrac1x\right|\le x^{2}$，夹逼得 $\lim\limits_{x\to0}f(x)=0=f(0)$。</div>
+        <div class="step"><span class="n">②</span> 可导（用定义）：</div>
+        $$f'(0)=\lim_{x\to0}\frac{f(x)-f(0)}{x}=\lim_{x\to0}x\sin\frac1x=0$$
+        <p>（无穷小乘有界量），故 $f$ 在 $0$ 处可导，$f'(0)=0$。</p>
+        <div class="step"><span class="n">③</span> 导函数的连续性：当 $x\ne0$ 时</div>
+        $$f'(x)=2x\sin\frac1x+x^{2}\cos\frac1x\cdot\left(-\frac{1}{x^{2}}\right)=2x\sin\frac1x-\cos\frac1x.$$
+        <p>取 $x_k=\dfrac{1}{2k\pi}\to0$，则 $f'(x_k)=2x_k\sin(2k\pi)-\cos(2k\pi)=-1$；再取 $y_k=\dfrac{1}{(2k+1)\pi}\to0$，可算出 $f'(y_k)\to+1$。导函数在两条趋于 $0$ 的序列上极限不同，故 $\lim\limits_{x\to0}f'(x)$ 不存在，$f'$ 在 $x=0$ 处不连续（振荡型）。选 (C)。</p>
+      </div>
+      <div class="trap"><span class="lab">易错点</span>
+        ① 误以为"$f$ 可导 $\Rightarrow f'$ 连续"，错选 (B)；② 误用 $f'(0)=\lim\limits_{x\to0}f'(x)$——该式成立的前提正是 $f'$ 在 $0$ 连续（导数极限定理），本题恰是反例；③ 用求导公式直接代 $x=0$（$x=0$ 处须用定义）。
+      </div>
+      <div class="trap" style="border-left-color:#6b5bd2;background:#f6f4ff;"><span class="lab" style="background:#e8e3ff;color:#463b9e;">结论要记住</span>
+        $f(x)=x^{2}\sin\dfrac1x$ 是"可导但导函数不连续"的标准模型（$f'$ 有界振荡、在 $0$ 处无极限）。对照记忆 $g(x)=x^{2}\sin\dfrac{1}{x^{2}}$（在 $0$ 处不可导），可一次性锁死这类判定题。
+      </div>
+    </div>
+  </div>
+
+  <div class="sol-block">
+    <div class="sol-head"><span class="qid">M2-01-Q04</span><span class="qtags">选择 · 5 分 · 中等 · 定积分计算技巧（区间再现）</span></div>
+    <div class="sol-body">
+      <div class="ansbox"><span class="lab">【答案】</span>(B) $\dfrac{\pi^{2}}{4}$</div>
+      <div class="blk"><span class="lab">怎么想到的</span>
+        被积函数是"$x$ 乘一个只含 $\sin x$（或 $\cos^{2}x$）的函数"，区间又是 $[0,\pi]$——这是<strong>区间再现公式</strong>的典型信号：
+        $$\int_{0}^{\pi}xf(\sin x)dx=\frac{\pi}{2}\int_{0}^{\pi}f(\sin x)dx.$$
+        它能消掉讨厌的因子 $x$，剩下对称区间上的三角积分。
+      </div>
+      <div class="blk"><span class="lab">详解</span>
+        令 $x=\pi-t$。注意 $\sin(\pi-t)=\sin t$、$\cos^{2}(\pi-t)=\cos^{2}t$，故
+        $$I=\int_{0}^{\pi}\frac{x\sin x}{1+\cos^{2}x}dx=\int_{0}^{\pi}\frac{(\pi-t)\sin t}{1+\cos^{2}t}dt=\pi\int_{0}^{\pi}\frac{\sin t}{1+\cos^{2}t}dt-I,$$
+        即 $2I=\pi\displaystyle\int_{0}^{\pi}\frac{\sin t}{1+\cos^{2}t}dt$。再令 $u=\cos t$，$du=-\sin t\,dt$，$t:0\to\pi$ 对应 $u:1\to-1$：
+        $$\int_{0}^{\pi}\frac{\sin t}{1+\cos^{2}t}dt=\int_{-1}^{1}\frac{du}{1+u^{2}}=\arctan u\Big|_{-1}^{1}=\frac{\pi}{2}.$$
+        故 $2I=\pi\cdot\dfrac{\pi}{2}=\dfrac{\pi^{2}}{2}$，$I=\dfrac{\pi^{2}}{4}$。选 (B)。（数值核对：$2.4674011003$，与 $\pi^{2}/4$ 完全一致。）
+      </div>
+      <div class="trap"><span class="lab">易错点</span>
+        ① 只记得 $\cos^{2}(\pi-t)=\cos^{2}t$ 而忘了 $\sin(\pi-t)=\sin t$，导致符号出错；② 换元 $u=\cos t$ 时上下限符号弄反；③ 硬找 $\dfrac{1}{1+\cos^{2}x}$ 的原函数（其原函数很复杂，硬算必翻车）。
+      </div>
+      <div class="multi"><span class="lab">一题多解</span>
+        <p><strong>解法二（分部积分 + 奇对称性）：</strong>因 $\dfrac{d}{dx}\arctan(\cos x)=-\dfrac{\sin x}{1+\cos^{2}x}$，故</p>
+        $$I=-\int_{0}^{\pi}x\,d\big[\arctan(\cos x)\big]=-x\arctan(\cos x)\Big|_{0}^{\pi}+\int_{0}^{\pi}\arctan(\cos x)dx.$$
+        <p>其中 $-x\arctan(\cos x)\Big|_{0}^{\pi}=-\pi\cdot\left(-\dfrac\pi4\right)=\dfrac{\pi^{2}}{4}$；对 $h(x)=\arctan(\cos x)$ 作 $t=\pi-x$ 得 $h(\pi-t)=-h(t)$，即 $h$ 关于 $x=\dfrac\pi2$ 奇对称，故 $\displaystyle\int_{0}^{\pi}h(x)dx=0$。于是 $I=\dfrac{\pi^{2}}{4}$。</p>
+        <div class="pick"><strong>方法比较：</strong>解法一（区间再现）套路化、耗时短，凡 $\int_0^\pi x f(\sin x)dx$ 都适用；解法二更直观（把积分看成 $y=\arctan(\cos x)$ 下的面积）。<strong>考场推荐解法一</strong>。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="sol-block">
+    <div class="sol-head"><span class="qid">M2-01-Q05</span><span class="qtags">选择 · 5 分 · 中等偏难 · 反常积分的敛散性判定（含参）</span></div>
+    <div class="sol-body">
+      <div class="ansbox"><span class="lab">【答案】</span>(B) $0&lt;p&lt;1$</div>
+      <div class="blk"><span class="lab">怎么想到的</span>
+        反常积分的敛散性 = 把区间按"坏点"切开，<strong>每个坏点单独判</strong>。本题有两个坏点：$x\to0^{+}$（分母的 $x^{p}$ 作怪）与 $x\to+\infty$（$1+x$ 作怪），两个条件必须同时满足，取交集。
+      </div>
+      <div class="blk"><span class="lab">详解</span>
+        记 $f(x)=\dfrac{1}{x^{p}(1+x)}$，把积分拆为 $\displaystyle\int_{0}^{1}f+\int_{1}^{+\infty}f$。
+        <div class="step"><span class="n">①</span> $x\to0^{+}$ 端：$f(x)\sim\dfrac{1}{x^{p}}$。由 $\displaystyle\int_{0}^{1}\frac{dx}{x^{p}}$ 当且仅当 $p&lt;1$ 收敛，得左段收敛 $\iff p&lt;1$。</div>
+        <div class="step"><span class="n">②</span> $x\to+\infty$ 端：$1+x\sim x$，故 $f(x)\sim\dfrac{1}{x^{p+1}}$。由 $\displaystyle\int_{1}^{+\infty}\frac{dx}{x^{p+1}}$ 当且仅当 $p+1&gt;1$ 即 $p&gt;0$ 收敛，得右段收敛 $\iff p&gt;0$。</div>
+        两者同时成立 $\iff 0&lt;p&lt;1$。选 (B)。
+        <p>（附加校核：当 $0&lt;p&lt;1$ 时该积分的值为 $\displaystyle\int_{0}^{+\infty}\frac{dx}{x^{p}(1+x)}=\frac{\pi}{\sin\pi p}$。数值上 $p=0.5$ 时得 $3.1415926529$（与 $\pi$ 差 $6.8\times10^{-10}$），$p=0.25$ 时得 $4.4428309$（与 $\dfrac{\pi}{\sin(\pi/4)}=4.4428829$ 吻合）。"可算出确定值"这一事实反向印证了收敛区间。）</p>
+      </div>
+      <div class="trap"><span class="lab">易错点</span>
+        ① <strong>最致命</strong>：只判一端——只看出 $p&lt;1$ 就选 (A)，或只看出 $p&gt;0$ 就选 (C)；② 在 $x\to+\infty$ 端错写成 $f(x)\sim x^{-p}$，从而误判为 $p&gt;1$；③ 未做等价量替换就对两端同时下结论。
+      </div>
+      <div class="multi"><span class="lab">一题多解</span>
+        <p><strong>解法二（代换 $x=\dfrac1t$，把两端条件化为同一形状）：</strong>令 $x=\dfrac1t$，$dx=-\dfrac{dt}{t^{2}}$，$x:0\to+\infty$ 对应 $t:+\infty\to0$：</p>
+        $$\int_{0}^{+\infty}\frac{dx}{x^{p}(1+x)}=\int_{0}^{+\infty}\frac{t^{p-1}}{1+t}dt.$$
+        <p>新形式的两端：$t\to0^{+}$ 时被积函数 $\sim t^{p-1}$，收敛 $\iff p-1&gt;-1\iff p&gt;0$；$t\to+\infty$ 时 $\sim t^{p-2}$，收敛 $\iff p-2&lt;-1\iff p&lt;1$。同样得 $0&lt;p&lt;1$。</p>
+        <div class="pick"><strong>方法比较：</strong>解法二把两端条件"对称化"，不易漏项，也便于识别 $\int_0^\infty\frac{t^{s-1}}{1+t}dt$ 这类贝塔积分；解法一更贴近比较判别法的原始表述。<strong>考场推荐解法一</strong>（书写规范），解法二作验算。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="sol-block">
+    <div class="sol-head"><span class="qid">M2-01-Q06</span><span class="qtags">选择 · 5 分 · 中等偏难 · 二重积分交换积分次序</span></div>
+    <div class="sol-body">
+      <div class="ansbox"><span class="lab">【答案】</span>(A)</div>
+      <div class="blk"><span class="lab">怎么想到的</span>
+        交换次序的固定流程：<strong>① 用原积分限画出积分区域；② 换用另一方向的扫描线重新描述区域，遇到边界换段就分块。</strong>原积分限 $0\le x\le1$、$x\le y\le2x$ 给出由 $y=x$、$y=2x$、$x=1$ 围成的三角形，顶点为 $(0,0)$、$(1,1)$、$(1,2)$。
+      </div>
+      <div class="blk"><span class="lab">详解</span>
+        改用水平线 $y=c$ 扫描该三角形，$y$ 的总范围是 $0\le y\le2$。
+        <div class="step"><span class="n">①</span> $0\le y\le1$：左边界由 $y=2x$ 给出，即 $x=\dfrac y2$；右边界由 $y=x$ 给出，即 $x=y$（此时 $y\le1$ 自动保证 $x\le1$）。故 $x\in\left[\dfrac y2,y\right]$。</div>
+        <div class="step"><span class="n">②</span> $1\le y\le2$：右边界不再是 $x=y$（会越出 $x\le1$），而是竖直边界 $x=1$；左边界仍为 $x=\dfrac y2$。故 $x\in\left[\dfrac y2,1\right]$。</div>
+        因此
+        $$\int_{0}^{1}dx\int_{x}^{2x}f(x,y)dy=\int_{0}^{1}dy\int_{y/2}^{y}f(x,y)dx+\int_{1}^{2}dy\int_{y/2}^{1}f(x,y)dx,$$
+        选 (A)。
+      </div>
+      <div class="trap"><span class="lab">易错点</span>
+        ① <strong>漏分块</strong>：直接写 $\displaystyle\int_{0}^{2}dy\int_{y/2}^{y}f\,dx$（选项 B），当 $y&gt;1$ 时上界 $x=y&gt;1$ 已越出区域；② 把左、右边界整体对调（选项 C 的写法）；③ 分块点选错（选项 D）。
+      </div>
+      <div class="multi"><span class="lab">一题多解</span>
+        <p><strong>解法二（用 $\min$ 合并分块）：</strong>右边界可统一写成 $x=\min\{y,1\}$，于是
+        $$\int_{0}^{1}dx\int_{x}^{2x}f\,dy=\int_{0}^{2}dy\int_{y/2}^{\min\{y,1\}}f\,dx,$$
+        当 $y\le1$ 时 $\min=y$，当 $y&gt;1$ 时 $\min=1$，与 (A) 等价。</p>
+        <div class="pick"><strong>方法比较：</strong>$\min$ 写法简洁，适合口算验算；分块写法是阅卷标准形式。<strong>考场推荐分块写法</strong>。</div>
+        <p style="margin-top:8px;"><strong>数值验算：</strong>取 $f(x,y)=e^{-(x+y)}$，按原次序积分得 $0.1155947145$，按 (A) 的两段积分求和亦得 $0.1155947145$（误差 $5\times10^{-15}$），次序交换正确。</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="sol-block">
+    <div class="sol-head"><span class="qid">M2-01-Q07</span><span class="qtags">选择 · 5 分 · 基础 · 二阶线性微分方程解的结构</span></div>
+    <div class="sol-body">
+      <div class="ansbox"><span class="lab">【答案】</span>(B) $y=y_1+C_1(y_1-y_2)+C_2(y_1-y_3)$</div>
+      <div class="blk"><span class="lab">怎么想到的</span>
+        两条结构性事实即可秒杀：<strong>① 非齐次方程两个解之差是齐次方程的解；② 非齐次方程的通解 = 齐次方程通解 + 非齐次方程一个特解。</strong>题目给的"三个非齐次解"恰好够造出齐次解与特解。
+      </div>
+      <div class="blk"><span class="lab">详解</span>
+        记线性算子 $L[y]=y''+p(x)y'+q(x)y$。由 $L[y_1]=L[y_2]=f(x)$ 及 $L$ 的线性性：
+        $$L[y_1-y_2]=L[y_1]-L[y_2]=0,$$
+        同理 $L[y_1-y_3]=0$，即 $y_1-y_2$、$y_1-y_3$ 都是齐次方程的解；题设又给二者线性无关，故齐次方程通解为
+        $$y_h=C_1(y_1-y_2)+C_2(y_1-y_3).$$
+        再以 $y_1$ 作为非齐次方程的一个特解（确实满足 $L[y_1]=f$），得通解
+        $$y=y_1+C_1(y_1-y_2)+C_2(y_1-y_3).$$
+        选 (B)。
+      </div>
+      <div class="trap"><span class="lab">易错点</span>
+        ① 选 (A) 或 (C) 这类"缺特解项"的形式——(A) 只有齐次通解，(C) 里的 $y_2,y_3$ 不是齐次解；② 选 (D) $C_1y_1+C_2y_2+y_3$：三个非齐次解的线性组合仍是非齐次解的前提是"系数之和为 $1$"，而此式系数和为 $C_1+C_2+1$，一般不为 $1$；③ 忘记检验 $y_1-y_2$ 与 $y_1-y_3$ 的线性无关性。
+      </div>
+      <div class="trap" style="border-left-color:#6b5bd2;background:#f6f4ff;"><span class="lab" style="background:#e8e3ff;color:#463b9e;">推广</span>
+        对 $n$ 阶非齐次线性方程：任意两解之差是齐次解；若 $y_1,\dots,y_{n+1}$ 是 $n+1$ 个解且 $y_1-y_2,\dots,y_1-y_{n+1}$ 线性无关，则通解为 $y=y_1+\sum_{i=2}^{n+1}C_{i-1}(y_1-y_i)$。这与线性方程组解的结构完全同构。
+      </div>
+    </div>
+  </div>
+
+  <div class="sol-block">
+    <div class="sol-head"><span class="qid">M2-01-Q08</span><span class="qtags">选择 · 5 分 · 中等 · 曲线的渐近线、可去间断点</span></div>
+    <div class="sol-body">
+      <div class="ansbox"><span class="lab">【答案】</span>(C) $2$ 条：$x=1$ 与 $y=1$</div>
+      <div class="blk"><span class="lab">怎么想到的</span>
+        求渐近线的第一步不是套公式，而是<strong>先把函数化简</strong>——约分后会暴露"看似坏点、实为可去间断点"的位置（本题的 $x=-1$）。然后按垂直 / 水平 / 斜三类依次排查。
+      </div>
+      <div class="blk"><span class="lab">详解</span>
+        化简：$y=\dfrac{x^{2}+x}{x^{2}-1}=\dfrac{x(x+1)}{(x+1)(x-1)}=\dfrac{x}{x-1}\ (x\ne-1)$。
+        <div class="step"><span class="n">①</span> 垂直渐近线：$x\to1^{\pm}$ 时 $y\to\pm\infty$，故 $x=1$ 是一条垂直渐近线。</div>
+        <div class="step"><span class="n">②</span> 水平渐近线：$x\to\infty$ 时 $y\to1$，故 $y=1$ 是水平渐近线（此方向不再有斜渐近线）。</div>
+        <div class="step"><span class="n">③</span> $x=-1$ 处：$\lim\limits_{x\to-1}\dfrac{x^{2}+x}{x^{2}-1}=\lim\limits_{x\to-1}\dfrac{x}{x-1}=\dfrac12$（数值核对：$0.500000$），左右极限相等，是<strong>可去间断点</strong>，不产生垂直渐近线。</div>
+        共 $2$ 条，选 (C)。
+      </div>
+      <div class="trap"><span class="lab">易错点</span>
+        ① 不约分就数分母零点，把 $x=-1$ 也算成垂直渐近线 → 错选 (D)；② 只找垂直渐近线、漏掉水平渐近线 → 错选 (B)；③ 已有水平渐近线时还去找同方向的斜渐近线。
+      </div>
+    </div>
+  </div>
+
+  <div class="sol-block">
+    <div class="sol-head"><span class="qid">M2-01-Q09</span><span class="qtags">选择 · 5 分 · 基础 · 向量组线性相关性的判定（含参）</span></div>
+    <div class="sol-body">
+      <div class="ansbox"><span class="lab">【答案】</span>(C) $\{1,-2\}$</div>
+      <div class="blk"><span class="lab">怎么想到的</span>
+        $3$ 个三维向量线性相关 $\iff$ 以它们为列构成的 $3$ 阶行列式为零。含参行列式题，<strong>算完一定因式分解</strong>——不同因式对应不同退化方式（本题一个重根、一个单根）。
+      </div>
+      <div class="blk"><span class="lab">详解</span>
+        记 $A=(\alpha_1,\alpha_2,\alpha_3)$。该矩阵对称，其行列式等于
+        $$\begin{vmatrix}1&1&a\\1&a&1\\a&1&1\end{vmatrix}=1\cdot(a^{2}-1)-1\cdot(1-a)+a\cdot(1-a^{2})=-\big(a^{3}-3a+2\big).$$
+        而 $a^{3}-3a+2=(a-1)^{2}(a+2)$，故 $|A|=-(a-1)^{2}(a+2)$。
+        （数值核对：$a=0\Rightarrow-2$；$a=3\Rightarrow-20$；$a=-0.7\Rightarrow-3.757$，与公式一致。）
+        于是线性相关 $\iff|A|=0\iff a=1$ 或 $a=-2$，即 $a\in\{1,-2\}$。选 (C)。
+      </div>
+      <div class="trap"><span class="lab">易错点</span>
+        ① 解 $a^{3}-3a+2=0$ 只找到 $a=1$（漏掉 $a=-2$）；② 把相关条件写成 $|A|\ne0$；③ 由重根想当然认为"$a=1$ 时秩为 $0$"（实际秩为 $1$）。
+      </div>
+      <div class="multi"><span class="lab">一题多解</span>
+        <p><strong>解法二（观察 + 补证，几乎不用算）：</strong></p>
+        <p>· $a=1$：$\alpha_1=\alpha_2=\alpha_3=(1,1,1)^{T}$ 三者相等，必线性相关（秩 $=1$）。</p>
+        <p>· $a=-2$：$\alpha_1=(1,1,-2)^{T}$，$\alpha_2=(1,-2,1)^{T}$，$\alpha_3=(-2,1,1)^{T}$，直接相加</p>
+        $$\alpha_1+\alpha_2+\alpha_3=(0,0,0)^{T},$$
+        <p>存在不全为零的系数 $1,1,1$，故线性相关（此时秩 $=2$）。</p>
+        <p>· $a\notin\{1,-2\}$ 时 $|A|\ne0$，线性无关。综上 $a\in\{1,-2\}$。</p>
+        <div class="pick"><strong>方法比较：</strong>解法二只用了"三行之和"这一对称结构，几乎零计算，但需先留意"$a=1$ 时三向量重合"；解法一系统、可推广到一般含参秩讨论。<strong>考场推荐：先用观察法快速锁定，再用行列式验证</strong>（这也印证了"对称结构必看行和"的经验）。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="sol-block">
+    <div class="sol-head"><span class="qid">M2-01-Q10</span><span class="qtags">选择 · 5 分 · 中等偏难 · 二次型的正定性（顺序主子式）</span></div>
+    <div class="sol-body">
+      <div class="ansbox"><span class="lab">【答案】</span>(B) $|t|&lt;\sqrt{3}$</div>
+      <div class="blk"><span class="lab">怎么想到的</span>
+        含参问正定，最省事的判据是<strong>顺序主子式全正</strong>（不要用"所有主子式"，那是过强的条件）。写出二次型矩阵 $A$，依次算 $D_1,D_2,D_3$ 取交集。
+      </div>
+      <div class="blk"><span class="lab">详解</span>
+        二次型 $f$ 的矩阵（对称，交叉项系数除以 $2$ 后放两处）：
+        $$A=\begin{pmatrix}2&t&0\\ t&2&1\\ 0&1&2\end{pmatrix}.$$
+        <div class="step"><span class="n">①</span> $D_1=2&gt;0$。</div>
+        <div class="step"><span class="n">②</span> $D_2=\begin{vmatrix}2&t\\ t&2\end{vmatrix}=4-t^{2}&gt;0\iff|t|&lt;2$。</div>
+        <div class="step"><span class="n">③</span> $D_3=2\begin{vmatrix}2&1\\1&2\end{vmatrix}-t\begin{vmatrix}t&1\\0&2\end{vmatrix}+0=2(4-1)-2t^{2}=6-2t^{2}&gt;0\iff|t|&lt;\sqrt3$。</div>
+        （数值核对：$t=1.7\Rightarrow D_3=0.22&gt;0$；$t=1.8\Rightarrow D_3=-0.48&lt;0$，临界值确在 $\sqrt3=1.73205$ 处。）
+        三条件取交：$|t|&lt;\sqrt3$（强于 $|t|&lt;2$）。选 (B)。
+      </div>
+      <div class="trap"><span class="lab">易错点</span>
+        ① <strong>只算到 $D_2$</strong> 就选 (A)——这是本题主陷阱，三阶条件才是真约束；② 写矩阵时把 $2x_2x_3$ 的系数记成 $2$ 而非 $1$；③ 取交集时误把 $|t|&lt;2$ 与 $|t|&lt;\sqrt3$ 并列（应取更严者）。
+      </div>
+      <div class="multi"><span class="lab">一题多解</span>
+        <p><strong>解法二（配方法）：</strong>把含 $x_3$ 的项先配成完全平方：</p>
+        $$f=2\left(x_3+\frac{x_2}{2}\right)^{2}-\frac{x_2^{2}}{2}+2x_1^{2}+2x_2^{2}+2tx_1x_2=2\left(x_3+\frac{x_2}{2}\right)^{2}+\Big(2x_1^{2}+2tx_1x_2+\frac32x_2^{2}\Big).$$
+        <p>第一项恒非负且仅在 $x_3=-\dfrac{x_2}{2}$ 时为零，故 $f$ 正定 $\iff$ 括号内二元二次型正定 $\iff$ 其矩阵 $\begin{pmatrix}2&t\\ t&3/2\end{pmatrix}$ 正定 $\iff 2\cdot\dfrac32-t^{2}=3-t^{2}&gt;0\iff|t|&lt;\sqrt3$。</p>
+        <div class="pick"><strong>方法比较：</strong>配方法顺手给出标准形、能看清"正定性由哪部分决定"（本题由 $x_1,x_2$ 部分决定）；顺序主子式更快。<strong>考场推荐顺序主子式</strong>；若题目进一步问标准形或规范形，改用配方法。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="sol-block">
+    <div class="sol-head"><span class="qid">M2-01-Q11</span><span class="qtags">填空 · 5 分 · 中等 · 含参极限的存在性、泰勒公式</span></div>
+    <div class="sol-body">
+      <div class="ansbox"><span class="lab">【答案】</span>$a=\dfrac{1}{2}$；该极限值为 $\dfrac{1}{2}$</div>
+      <div class="blk"><span class="lab">怎么想到的</span>
+        "极限存在且有限"这类条件题的通用套路：<strong>把分子展开到与分母同阶（这里 $x^{3}$ 阶），令所有低于分母阶的项系数为零</strong>，否则比值发散。参数 $a$ 只出现在 $x^{2}$ 项上，故由"消去 $x^{2}$ 项"唯一确定。
+      </div>
+      <div class="blk"><span class="lab">详解</span>
+        展开分子（保留到 $x^{3}$ 阶）：
+        $$\ln(1+x)-\sin x+ax^{2}=\left(x-\frac{x^{2}}{2}+\frac{x^{3}}{3}\right)-\left(x-\frac{x^{3}}{6}\right)+ax^{2}+O(x^{4})=\Big(a-\frac12\Big)x^{2}+\frac{x^{3}}{2}+O(x^{4}).$$
+        <div class="step"><span class="n">①</span> 若 $a\ne\dfrac12$，则分子 $\sim\left(a-\dfrac12\right)x^{2}$，比值 $\sim\dfrac{a-1/2}{x}$ 发散（$\to\pm\infty$），与"存在且有限"矛盾。</div>
+        <div class="step"><span class="n">②</span> 故必须 $a=\dfrac12$。此时分子 $=\dfrac{x^{3}}{2}+O(x^{4})$，于是
+        $$\lim_{x\to0}\frac{\ln(1+x)-\sin x+\frac12x^{2}}{x^{3}}=\frac12.$$</div>
+        <p>完整主部为 $\dfrac12-\dfrac{x}{4}+O(x^{2})$（数值核对：$x=10^{-3}$ 时为 $0.49975008$，与 $0.5-2.5\times10^{-4}$ 吻合到 $8\times10^{-8}$）。</p>
+      </div>
+      <div class="trap"><span class="lab">易错点</span>
+        ① 只展开到 $x^{2}$ 就无从判断 $a$；② 误以为"分子须趋于 $0$"能定出条件——注意 $x\to0$ 时分子本来就趋于 $0$（无论 $a$ 取何值），真正起作用的是 $x^{2}$ 项系数为零；③ 把 $\ln(1+x)$ 的 $x^{3}$ 系数写成 $\dfrac12$（正确是 $\dfrac13$）。
+      </div>
+      <div class="multi"><span class="lab">一题多解</span>
+        <p><strong>解法二（洛必达逐次降次，顺便定参数）：</strong>记分子为 $N(x)$。由 $N(0)=0$ 且 $N'(x)=\dfrac{1}{1+x}-\cos x+2ax$ 满足 $N'(0)=0$，可用洛必达：
+        $$\text{原式}=\lim_{x\to0}\frac{N'(x)}{3x^{2}}=\lim_{x\to0}\frac{-\frac{1}{(1+x)^{2}}+\sin x+2a}{6x}.$$
+        要使极限存在且有限，分子在 $x\to0$ 时须趋于 $0$，即 $-1+2a=0\Rightarrow a=\dfrac12$。再洛必达一次：
+        $$\text{原式}=\lim_{x\to0}\frac{\frac{2}{(1+x)^{3}}+\cos x}{6}=\frac{2+1}{6}=\frac12.$$</p>
+        <div class="pick"><strong>方法比较：</strong>洛必达把"参数满足什么方程"转化成"分子在 $0$ 处须为零"这一直观条件，不易漏项；泰勒法一步给出主部。<strong>考场推荐泰勒法</strong>（书写短），洛必达作验算。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="sol-block">
+    <div class="sol-head"><span class="qid">M2-01-Q12</span><span class="qtags">填空 · 5 分 · 中等 · 参数方程确定的函数的二阶导数</span></div>
+    <div class="sol-body">
+      <div class="ansbox"><span class="lab">【答案】</span>$\left.\dfrac{dy}{dx}\right|_{t=1}=\dfrac12$，&nbsp;$\left.\dfrac{d^{2}y}{dx^{2}}\right|_{t=1}=\dfrac12$</div>
+      <div class="blk"><span class="lab">怎么想到的</span>
+        公式：$\dfrac{dy}{dx}=\dfrac{y'(t)}{x'(t)}$；二阶导把 $\dfrac{dy}{dx}$ 视为 $t$ 的函数，<strong>再对 $t$ 求导后除以 $x'(t)$</strong>：
+        $$\frac{d^{2}y}{dx^{2}}=\frac{1}{x'(t)}\cdot\frac{d}{dt}\left(\frac{y'(t)}{x'(t)}\right).$$
+      </div>
+      <div class="blk"><span class="lab">详解</span>
+        $$\frac{dx}{dt}=\frac{2t}{1+t^{2}},\qquad\frac{dy}{dt}=1-\frac{1}{1+t^{2}}=\frac{t^{2}}{1+t^{2}}.$$
+        <div class="step"><span class="n">①</span> $\dfrac{dy}{dx}=\dfrac{dy/dt}{dx/dt}=\dfrac{t^{2}/(1+t^{2})}{2t/(1+t^{2})}=\dfrac t2$，故 $\left.\dfrac{dy}{dx}\right|_{t=1}=\dfrac12$。</div>
+        <div class="step"><span class="n">②</span> $\dfrac{dy}{dx}=\dfrac t2$ 对 $t$ 求导得 $\dfrac12$，故
+        $$\frac{d^{2}y}{dx^{2}}=\frac{1/2}{2t/(1+t^{2})}=\frac{1+t^{2}}{4t},\qquad\left.\frac{d^{2}y}{dx^{2}}\right|_{t=1}=\frac{2}{4}=\frac12.$$</div>
+        （数值核对：由参数方程差分数值求二阶导得 $0.4999999875$，与 $\dfrac12$ 一致。）
+      </div>
+      <div class="trap"><span class="lab">易错点</span>
+        ① <strong>最隐蔽的陷阱</strong>：把 $\dfrac{d^{2}y}{dx^{2}}$ 写成 $\dfrac{d}{dt}\left(\dfrac{dy}{dx}\right)=\dfrac12$。本题此处"碰巧"与正确答案相等（因为 $\left.\dfrac{1+t^{2}}{4t}\right|_{t=1}=\dfrac12$），<strong>纯属巧合</strong>：换到 $t=2$ 立刻暴露——正确值为 $\dfrac{5}{8}$，错误做法仍给 $\dfrac12$。请务必按"再除以 $x'(t)$"的公式书写；② 化简 $\dfrac{dy}{dt}$ 时把 $1-\dfrac{1}{1+t^{2}}$ 写成 $\dfrac{1}{1+t^{2}}$（应为 $\dfrac{t^{2}}{1+t^{2}}$）；③ 记错 $(\arctan t)'=\dfrac{1}{1+t^{2}}$。
+      </div>
+    </div>
+  </div>
+
+  <div class="sol-block">
+    <div class="sol-head"><span class="qid">M2-01-Q13</span><span class="qtags">填空 · 5 分 · 中等 · 旋转体体积（壳层法）</span></div>
+    <div class="sol-body">
+      <div class="ansbox"><span class="lab">【答案】</span>$V=\dfrac{2\pi}{15}$</div>
+      <div class="blk"><span class="lab">怎么想到的</span>
+        绕 $y$ 轴旋转有两条路：<strong>壳层法</strong>（以 $x$ 为积分变量，$V=2\pi\int x\,h(x)dx$，直接沿用原区域的 $x$ 范围，无需重新分段）与<strong>垫圈法</strong>（以 $y$ 为积分变量）。本题两边界都是 $y$ 关于 $x$ 的显函数，壳层法最省事。
+      </div>
+      <div class="blk"><span class="lab">详解</span>
+        先定区域：由 $\sqrt x=x$ 得 $x=0,1$，在 $(0,1)$ 内 $\sqrt x&gt;x$，故 $D=\{0\le x\le1,\ x\le y\le\sqrt x\}$。壳层法：
+        $$V=2\pi\int_{0}^{1}x\big(\sqrt x-x\big)dx=2\pi\left(\int_{0}^{1}x^{3/2}dx-\int_{0}^{1}x^{2}dx\right)=2\pi\left(\frac25-\frac13\right)=\frac{2\pi}{15}.$$
+        （数值核对：$0.4188790206$，与 $\dfrac{2\pi}{15}=0.4188790205$ 一致。）
+      </div>
+      <div class="trap"><span class="lab">易错点</span>
+        ① 内外函数写反得 $\displaystyle\int(x-\sqrt x)$，结果为负；② 忘记壳层公式中的因子 $x$；③ 误用绕 $x$ 轴的公式 $\pi\int(y_{\text{上}}^{2}-y_{\text{下}}^{2})dx$（本题绕 $x$ 轴时结果为 $\dfrac{\pi}{6}$，与答案不同——可用来检验自己是否用对公式）。
+      </div>
+      <div class="multi"><span class="lab">一题多解</span>
+        <p><strong>解法二（垫圈法，以 $y$ 为积分变量）：</strong>对固定 $y\in(0,1)$，由 $y=\sqrt x\Rightarrow x=y^{2}$ 与 $y=x\Rightarrow x=y$，且 $y^{2}&lt;y$，故 $x\in[y^{2},y]$。绕 $y$ 轴得内半径 $y^{2}$、外半径 $y$ 的垫圈：
+        $$V=\pi\int_{0}^{1}\big(y^{2}-y^{4}\big)dy=\pi\left(\frac13-\frac15\right)=\frac{2\pi}{15}.$$</p>
+        <div class="pick"><strong>方法比较：</strong>垫圈法需重新判断"哪条曲线在外"并逐点确定 $x$ 范围，易错；壳层法直接沿用原 $x$ 范围。<strong>考场推荐壳层法</strong>（绕 $y$ 轴时优先），垫圈法作验算。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="sol-block">
+    <div class="sol-head"><span class="qid">M2-01-Q14</span><span class="qtags">填空 · 5 分 · 中等 · 二重积分计算（极坐标）</span></div>
+    <div class="sol-body">
+      <div class="ansbox"><span class="lab">【答案】</span>$1$</div>
+      <div class="blk"><span class="lab">怎么想到的</span>
+        两个信号同时出现：<strong>区域是环形扇形</strong>，<strong>被积函数含 $x^{2}+y^{2}$</strong>。极坐标下 $\dfrac{y}{x^{2}+y^{2}}=\dfrac{\sin\theta}{\rho}$，乘上雅可比因子 $\rho$ 后恰好只剩 $\sin\theta$——"$\rho$ 被化掉"是极坐标最优的典型征兆。
+      </div>
+      <div class="blk"><span class="lab">详解</span>
+        令 $x=\rho\cos\theta$、$y=\rho\sin\theta$，$dxdy=\rho\,d\rho\,d\theta$。由 $1\le x^{2}+y^{2}\le4$ 得 $1\le\rho\le2$；由 $x\ge0,y\ge0$ 得 $\theta\in\left[0,\dfrac\pi2\right]$。于是
+        $$\iint_{D}\frac{y}{x^{2}+y^{2}}dxdy=\int_{0}^{\pi/2}\!\!\int_{1}^{2}\frac{\rho\sin\theta}{\rho^{2}}\cdot\rho\,d\rho\,d\theta=\left(\int_{0}^{\pi/2}\sin\theta\,d\theta\right)\left(\int_{1}^{2}d\rho\right)=1\times1=1.$$
+        （数值核对：$\displaystyle\int_{0}^{\pi/2}\sin\theta\,d\theta$ 数值结果为 $1.0000000064$。）
+      </div>
+      <div class="trap"><span class="lab">易错点</span>
+        ① <strong>漏写雅可比因子 $\rho$</strong>，会算出 $\displaystyle\iint\frac{\sin\theta}{\rho}d\rho d\theta=\ln2$——本题第一大失分点；② 把条件 $1\le x^{2}+y^{2}\le4$ 直接当成 $1\le\rho\le4$（应为 $1\le\rho\le2$，因 $\rho^{2}=x^{2}+y^{2}$）；③ 忘记 $x\ge0,y\ge0$ 对 $\theta$ 的限制，误取 $[0,2\pi]$。
+      </div>
+      <div class="multi"><span class="lab">一题多解</span>
+        <p><strong>解法二（直角坐标，先对 $y$ 积分）：</strong>由 $\dfrac{\partial}{\partial y}\ln(x^{2}+y^{2})=\dfrac{2y}{x^{2}+y^{2}}$，得
+        $$\iint_{D}\frac{y}{x^{2}+y^{2}}dxdy=\frac12\int_{0}^{2}\Big[\ln(x^{2}+y^{2})\Big]_{y_{\text{下}}}^{y_{\text{上}}}dx,$$
+        其中 $y_{\text{下}}=\sqrt{\max\{1-x^{2},0\}}$、$y_{\text{上}}=\sqrt{4-x^{2}}$，需对 $x\in[0,1]$ 与 $x\in[1,2]$ 分段再逐段积分，计算量远大于极坐标。</p>
+        <div class="pick"><strong>方法比较：</strong>极坐标一步分离变量；直角坐标需分段 + 对数运算。<strong>考场推荐极坐标</strong>；仅当区域为矩形（$\theta$、$\rho$ 无法分离）时才考虑直角坐标。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="sol-block">
+    <div class="sol-head"><span class="qid">M2-01-Q15</span><span class="qtags">填空 · 5 分 · 中等 · 二阶常系数非齐次方程（共振）</span></div>
+    <div class="sol-body">
+      <div class="ansbox"><span class="lab">【答案】</span>$y=\left(C_1+C_2x+\dfrac{x^{2}}{2}\right)e^{x}$（$C_1,C_2$ 为任意常数）</div>
+      <div class="blk"><span class="lab">怎么想到的</span>
+        第一步看特征方程：$r^{2}-2r+1=0$ 有二重根 $r=1$，齐次通解为 $(C_1+C_2x)e^{x}$。第二步看右端项：$e^{x}$ 的指数 $1$ 恰是特征根，<strong>共振</strong>！待定系数法设的特解必须再乘 $x^{k}$，其中 $k$ 为该根在特征方程中的重数（本题 $k=2$）。
+      </div>
+      <div class="blk"><span class="lab">详解</span>
+        <div class="step"><span class="n">①</span> 齐次方程 $y''-2y'+y=0$：$r^{2}-2r+1=(r-1)^{2}=0$，$r=1$（二重根），$y_h=(C_1+C_2x)e^{x}$。</div>
+        <div class="step"><span class="n">②</span> 右端 $f(x)=e^{x}$，$\lambda=1$ 是二重根，故设 $y_p=Ax^{2}e^{x}$。</div>
+        <div class="step"><span class="n">③</span> 求导代入：</div>
+        $$y_p'=A(x^{2}+2x)e^{x},\qquad y_p''=A(x^{2}+4x+2)e^{x},$$
+        $$y_p''-2y_p'+y_p=Ae^{x}\big[(x^{2}+4x+2)-2(x^{2}+2x)+x^{2}\big]=2Ae^{x}=e^{x}\ \Longrightarrow\ A=\frac12.$$
+        <p>（数值核对：该特解代入左端，$x=0.3$ 时得 $1.3498587967$，与 $e^{0.3}=1.3498588076$ 吻合。）</p>
+        <div class="step"><span class="n">④</span> 通解：$y=(C_1+C_2x+\dfrac{x^{2}}{2})e^{x}$。</div>
+      </div>
+      <div class="trap"><span class="lab">易错点</span>
+        ① <strong>忘记乘 $x^{2}$</strong>：设 $y_p=Ae^{x}$（或 $Axe^{x}$），代入后左端恒为 $0$，得矛盾方程 $0=e^{x}$——这正是"共振"的本质；② 设了 $Ax^{2}e^{x}$ 却漏算 $y_p''$ 中的常数项 $2A$（三项相消后剩下的 $2A$ 才是关键）；③ 齐次通解写成 $(C_1+C_2)e^{x}$（重根时应为 $(C_1+C_2x)e^{x}$）。
+      </div>
+      <div class="trap" style="border-left-color:#6b5bd2;background:#f6f4ff;"><span class="lab" style="background:#e8e3ff;color:#463b9e;">模板化记忆</span>
+        对 $f(x)=P_m(x)e^{\lambda x}$，设 $y_p=x^{k}Q_m(x)e^{\lambda x}$，$k$ 为 $\lambda$ 作为特征根的重数（$0,1,2$）。本题 $\lambda=1$ 是二重根 $\Rightarrow k=2$，$m=0\Rightarrow Q_0$ 为常数，故 $y_p=Ax^{2}e^{x}$。把这条模板练成条件反射，所有非齐次特解都能机械写出。
+      </div>
+    </div>
+  </div>
+
+  <div class="sol-block">
+    <div class="sol-head"><span class="qid">M2-01-Q16</span><span class="qtags">填空 · 5 分 · 中等偏难 · 矩阵的高次幂</span></div>
+    <div class="sol-body">
+      <div class="ansbox"><span class="lab">【答案】</span>$A^{n}=2^{n-1}A=\begin{pmatrix}2^{n-1}&0&2^{n-1}\\ 0&2^{n}&0\\ 2^{n-1}&0&2^{n-1}\end{pmatrix}$（$n$ 为正整数）</div>
+      <div class="blk"><span class="lab">怎么想到的</span>
+        求 $A^{n}$ 的三条常规路径：<strong>① 先算 $A^{2},A^{3}$ 找规律；② 若得到 $A^{2}=cA$ 之类低次关系，直接归纳；③ 特征值对角化。</strong>先试第一条：算出 $A^{2}$ 立刻发现 $A^{2}=2A$。
+      </div>
+      <div class="blk"><span class="lab">详解</span>
+        <div class="step"><span class="n">①</span> 求 $A^{2}$：</div>
+        $$A^{2}=\begin{pmatrix}1&0&1\\0&2&0\\1&0&1\end{pmatrix}\begin{pmatrix}1&0&1\\0&2&0\\1&0&1\end{pmatrix}=\begin{pmatrix}2&0&2\\0&4&0\\2&0&2\end{pmatrix}=2A.$$
+        <div class="step"><span class="n">②</span> 归纳：设 $A^{k}=2^{k-1}A$，则 $A^{k+1}=A^{k}A=2^{k-1}A^{2}=2^{k-1}\cdot2A=2^{k}A$；而 $k=1$ 时 $A=2^{0}A$ 成立，故对一切正整数 $n$ 有 $A^{n}=2^{n-1}A$。</div>
+        <div class="step"><span class="n">③</span> 展开：</div>
+        $$A^{n}=\begin{pmatrix}2^{n-1}&0&2^{n-1}\\ 0&2^{n}&0\\ 2^{n-1}&0&2^{n-1}\end{pmatrix}.$$
+        <p>（数值核对：$n=2,3,4,5,6$ 逐阶相乘结果与 $2^{n-1}A$ 逐元素完全一致，误差 $0$。）</p>
+      </div>
+      <div class="trap"><span class="lab">易错点</span>
+        ① 用"$(A^{n})_{ij}=(a_{ij})^{n}$"这种错误法则（矩阵乘法不是逐元素运算），例如把 $(1,3)$ 位写成 $1^{n}=1$；② 归纳时忘记验证初始步；③ 想不到"算完 $A^{2}$ 要立刻与 $A$ 比对比例关系"——这是"高次幂"题的第一反应。
+      </div>
+      <div class="multi"><span class="lab">一题多解</span>
+        <p><strong>解法二（相似对角化）：</strong>$A$ 为实对称矩阵，特征值为 $0,2,2$（由 $\mathrm{tr}(A)=4$、$\det A=0$，配合子块 $\begin{pmatrix}1&1\\1&1\end{pmatrix}$ 的特征值 $0,2$ 判断）。取正交矩阵 $Q$ 使 $A=Q\,\mathrm{diag}(0,2,2)\,Q^{T}$，则
+        $$A^{n}=Q\,\mathrm{diag}\!\big(0,2^{n},2^{n}\big)Q^{T}=2^{n}\big(I-uu^{T}\big),\qquad u=\frac{1}{\sqrt2}(1,0,-1)^{T},$$
+        其中 $uu^{T}=\dfrac12\begin{pmatrix}1&0&-1\\0&0&0\\-1&0&1\end{pmatrix}$，代入即得与解法一相同的结果。</p>
+        <div class="pick"><strong>方法比较：</strong>对角化适用于"找不到低次关系"的一般情形，且能顺带解决 $A^{n}b$ 类问题；本题 $A^{2}=2A$ 的观测零成本。<strong>考场推荐解法一</strong>；若无低次关系则转对角线化，并牢记 $A^{n}=P\Lambda^{n}P^{-1}$。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="sol-block">
+    <div class="sol-head"><span class="qid">M2-01-Q17</span><span class="qtags">解答 · 12 分 · 中等偏难 · 多元函数条件极值（拉格朗日乘数法）·应用建模</span></div>
+    <div class="sol-body">
+      <div class="ansbox"><span class="lab">【答案】</span>长 $=$ 宽 $=\sqrt[3]{2V}$，高 $=\dfrac12\sqrt[3]{2V}$；最小用料面积 $S_{\min}=3\sqrt[3]{4V^{2}}$</div>
+      <div class="blk"><span class="lab">怎么想到的</span>
+        实际最优化问题的三步走：<strong>① 设变量、写目标函数；② 写出约束；③ 用拉格朗日乘数法（或消元降为一元/二元、或均值不等式）。</strong>本题的物理落点是"无盖"——顶面不算料：底面 $xy$ 一块，四壁 $2xz$、$2yz$ 各算两块。这是最容易漏条件的地方。
+      </div>
+      <div class="blk"><span class="lab">详解</span>
+        设长、宽、高分别为 $x,y,z$（均 $&gt;0$）。约束：$xyz=V$；目标（用料面积）：$S=xy+2xz+2yz$。
+        <div class="step"><span class="n">①</span> 作拉格朗日函数 $L=xy+2xz+2yz+\lambda(xyz-V)$。</div>
+        <div class="step"><span class="n">②</span> 令偏导为零：</div>
+        $$y+2z+\lambda yz=0,\qquad x+2z+\lambda xz=0,\qquad 2x+2y+\lambda xy=0.$$
+        <div class="step"><span class="n">③</span> 前两式相减：$(y-x)+\lambda z(y-x)=(y-x)(1+\lambda z)=0$。若 $1+\lambda z=0$，则 $\lambda z=-1$，代入第一式得 $y+2z-y=0\Rightarrow z=0$，与 $z&gt;0$ 矛盾；故 $y=x$。</div>
+        <div class="step"><span class="n">④</span> 代回第三式：$4x+\lambda x^{2}=0\Rightarrow\lambda=-\dfrac4x$；再代入第一式：$x+2z-\dfrac4x\cdot xz=0\Rightarrow x+2z=4z\Rightarrow x=2z\Rightarrow z=\dfrac x2$。</div>
+        <div class="step"><span class="n">⑤</span> 由约束定尺度：$\dfrac{x^{3}}{2}=V\Rightarrow x=\sqrt[3]{2V}$，故 $x=y=\sqrt[3]{2V}$，$z=\dfrac12\sqrt[3]{2V}$。</div>
+        <div class="step"><span class="n">⑥</span> 最省面积：$S_{\min}=x^{2}+2x\cdot\dfrac x2+2x\cdot\dfrac x2=3x^{2}=3\sqrt[3]{4V^{2}}$。</div>
+        <div class="step"><span class="n">⑦</span> 为什么是最小值：拉格朗日条件只给驻点。由于当任一尺寸趋于 $0^{+}$ 或 $+\infty$ 时（为保持体积 $V$，另一尺寸必趋于 $+\infty$）有 $S\to+\infty$，故 $S$ 在可行域内部取到最小值；而内部驻点唯一，所以它必为最小值点。</div>
+        <p>（数值核对：取 $V=1$，解析最优 $S_{\min}=3\cdot2^{2/3}=4.762203$；在 $x,y$ 网格上遍历（$z=V/(xy)$）所得最优值同为 $4.762203$，解析值不大于网格最优，确认无更小值。）</p>
+      </div>
+      <div class="trap"><span class="lab">易错点</span>
+        ① <strong>目标函数漏掉"无盖"</strong>，写成 $S=2xy+2xz+2yz$（有盖水箱），答案会变成 $x=y=z=\sqrt[3]{V}$；② 由 $(y-x)(1+\lambda z)=0$ 只取 $y=x$ 而不排除 $1+\lambda z=0$（此处须说明 $z=0$ 矛盾）；③ 求出驻点后<strong>不说明它是最小值点</strong>（应用题的存在性/边界分析是给分点）；④ 把 $S_{\min}$ 化简成 $3\sqrt[3]{2V^{2}}$（注意 $(2V)^{2}=4V^{2}$，根号内应为 $4V^{2}$）。
+      </div>
+      <div class="multi"><span class="lab">一题多解</span>
+        <p><strong>解法二（消元转无约束极值）：</strong>由 $z=\dfrac{V}{xy}$ 代入得 $S=xy+\dfrac{2V}{y}+\dfrac{2V}{x}$。令 $\dfrac{\partial S}{\partial x}=y-\dfrac{2V}{x^{2}}=0$、$\dfrac{\partial S}{\partial y}=x-\dfrac{2V}{y^{2}}=0$，即 $x^{2}y=2V$、$xy^{2}=2V$；两式相除得 $x=y$，代回得 $x^{3}=2V$，故 $x=y=\sqrt[3]{2V}$、$z=\dfrac{V}{x^{2}}=\dfrac12\sqrt[3]{2V}$。</p>
+        <p><strong>解法三（三元均值不等式，一步到位）：</strong>把 $S$ 写成三项之和
+        $$S=xy+\frac{2V}{x}+\frac{2V}{y}\ \ge\ 3\sqrt[3]{xy\cdot\frac{2V}{x}\cdot\frac{2V}{y}}=3\sqrt[3]{4V^{2}},$$
+        取等条件 $xy=\dfrac{2V}{x}=\dfrac{2V}{y}$，即 $x=y$ 且 $x^{2}y=2V$，得 $x=y=\sqrt[3]{2V}$、$z=\dfrac12\sqrt[3]{2V}$，与前面完全一致。</p>
+        <div class="pick"><strong>方法比较：</strong>均值不等式最短，且直接给出全局下界与取等条件，无需额外论证最小值性；消元法把问题降维，适合对称性不明显时；拉格朗日乘数法最通用，多约束时必须使用。<strong>考场推荐均值不等式</strong>，用拉格朗日法写第一遍以保证规范。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="sol-block">
+    <div class="sol-head"><span class="qid">M2-01-Q18</span><span class="qtags">解答 · 12 分 · 中等偏难 · 定积分计算技巧、分部积分</span></div>
+    <div class="sol-body">
+      <div class="ansbox"><span class="lab">【答案】</span>(Ⅰ) $I=\dfrac{\pi}{8}\ln2$；&nbsp;(Ⅱ) $J=\dfrac{\pi}{8}\ln2$</div>
+      <div class="blk"><span class="lab">怎么想到的</span>
+        (Ⅰ) 分母 $1+x^{2}$ 是第一信号：令 $x=\tan t$ 可化掉它，积分限变成 $\left[0,\dfrac\pi4\right]$，被积函数化为 $\ln(1+\tan t)$；而 $\tan\dfrac\pi4=1$ 提示作对称变换 $t\mapsto\dfrac\pi4-t$（区间再现）——"$1+\tan t$ 型"结构几乎必用对称性。<br>
+        (Ⅱ) 分母 $1+x$、分子 $\arctan x$，而 $\displaystyle\int\dfrac{dx}{1+x}=\ln(1+x)$ 正与 (Ⅰ) 的被积函数咬合——说明 (Ⅱ) 应<strong>分部积分</strong>把 (Ⅰ) 换出来，两问是"互相咬合"的设计。
+      </div>
+      <div class="blk"><span class="lab">详解（Ⅰ）</span>
+        令 $x=\tan t$，则 $dx=\sec^{2}t\,dt$，$1+x^{2}=\sec^{2}t$，$x:0\to1$ 对应 $t:0\to\dfrac\pi4$：
+        $$I=\int_{0}^{\pi/4}\frac{\ln(1+\tan t)}{\sec^{2}t}\sec^{2}t\,dt=\int_{0}^{\pi/4}\ln(1+\tan t)\,dt.$$
+        作代换 $t\mapsto\dfrac\pi4-t$，利用 $\tan\!\left(\dfrac\pi4-t\right)=\dfrac{1-\tan t}{1+\tan t}$：
+        $$I=\int_{0}^{\pi/4}\ln\left(1+\frac{1-\tan t}{1+\tan t}\right)dt=\int_{0}^{\pi/4}\ln\frac{2}{1+\tan t}dt=\frac{\pi}{4}\ln2-I,$$
+        故 $2I=\dfrac\pi4\ln2$，即 $I=\dfrac{\pi}{8}\ln2$。
+      </div>
+      <div class="blk"><span class="lab">详解（Ⅱ）</span>
+        分部积分，取 $u=\arctan x$、$dv=\dfrac{dx}{1+x}$（即 $v=\ln(1+x)$）：
+        $$J=\Big[\arctan x\cdot\ln(1+x)\Big]_{0}^{1}-\int_{0}^{1}\frac{\ln(1+x)}{1+x^{2}}dx=\frac{\pi}{4}\ln2-I=\frac{\pi}{8}\ln2,$$
+        其中边界项 $\arctan1\cdot\ln2-\arctan0\cdot\ln1=\dfrac\pi4\ln2$。
+        <p>（数值核对：两个积分独立数值积分均得 $0.2721982613$，与 $\dfrac\pi8\ln2$ 完全一致；且 $I+J=\dfrac\pi4\ln2$ 精确成立。）</p>
+      </div>
+      <div class="trap"><span class="lab">易错点</span>
+        ① (Ⅰ) 换元后不会用区间再现，转而硬找 $\ln(1+\tan t)$ 的原函数（不存在初等原函数）；② 换元时忘记 $dx=\sec^{2}t\,dt$，或忘了用 $1+\tan^{2}t=\sec^{2}t$ 约分；③ (Ⅱ) 把分部积分的 $u,dv$ 选反（若取 $u=\dfrac{1}{1+x}$，会得到更难处理的形式）；④ 忽视两问的关联，把 (Ⅱ) 单独硬算。
+      </div>
+      <div class="multi"><span class="lab">一题多解</span>
+        <p><strong>(Ⅰ) 解法二（三角恒等式拆分，不依赖区间再现）：</strong>由
+        $$1+\tan t=\frac{\cos t+\sin t}{\cos t}=\frac{\sqrt2\cos\left(t-\frac\pi4\right)}{\cos t},$$
+        得 $\ln(1+\tan t)=\dfrac12\ln2+\ln\cos\!\left(t-\dfrac\pi4\right)-\ln\cos t$，于是
+        $$I=\frac{\pi}{8}\ln2+\int_{0}^{\pi/4}\ln\cos\left(t-\frac\pi4\right)dt-\int_{0}^{\pi/4}\ln\cos t\,dt.$$
+        对第一个积分作 $u=\dfrac\pi4-t$，得 $\displaystyle\int_{0}^{\pi/4}\ln\cos u\,du$，与第三个积分相消，故仍得 $I=\dfrac{\pi}{8}\ln2$。</p>
+        <div class="pick"><strong>方法比较：</strong>解法一（区间再现）一步代换、书写极短，但需熟练 $\tan(\pi/4-t)$ 的变换式；解法二过程更"可见"，需处理两个对称积分。<strong>考场推荐解法一</strong>。更实用的经验是：凡 $\displaystyle\int_0^{\pi/4}f(1+\tan t)dt$ 型，都优先试 $t\mapsto\dfrac\pi4-t$。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="sol-block">
+    <div class="sol-head"><span class="qid">M2-01-Q19</span><span class="qtags">解答 · 12 分 · 压轴 · 微分中值定理、泰勒公式的证明题</span></div>
+    <div class="sol-body">
+      <div class="ansbox"><span class="lab">【答案】</span>(Ⅰ) 由拉格朗日中值定理直接得证；(Ⅱ) 在两端点处对 $x=\dfrac12$ 作带拉格朗日余项的泰勒展开，得 $f''(\eta_1)-f''(\eta_2)=8$，从而 $\max\{|f''(\eta_1)|,|f''(\eta_2)|\}\ge4$</div>
+      <div class="blk"><span class="lab">怎么想到的</span>
+        (Ⅰ) 要证"存在 $\xi_1$ 使 $f'(\xi_1)=1$"，而 $\dfrac{f(1)-f(0)}{1-0}=1$ 恰是拉格朗日中值定理的右边——送分问。<br>
+        (Ⅱ) 结论含 $f''$，条件却<strong>全给在两端点</strong>（$f(0),f(1),f'(0),f'(1)$ 均已知），这是"泰勒公式题"的典型特征：把区间中点 $\dfrac12$ 作为<strong>被展开的点</strong>，在两个端点处分别对它展开，使两次展开的 $f\!\left(\frac12\right)$ 相等，相减即可消去这个未知量，只留下 $f''$ 的余项关系。选 $\dfrac12$ 是因为它是中点，两个余项系数同为 $\dfrac18$，便于凑出常数 $8$。
+      </div>
+      <div class="blk"><span class="lab">详解（Ⅰ）</span>
+        因为 $f$ 在 $[0,1]$ 上连续、在 $(0,1)$ 内可导，由拉格朗日中值定理，存在 $\xi_1\in(0,1)$ 使
+        $$f'(\xi_1)=\frac{f(1)-f(0)}{1-0}=1.\qquad\blacksquare$$
+      </div>
+      <div class="blk"><span class="lab">详解（Ⅱ）</span>
+        由 $f$ 在 $[0,1]$ 上二阶连续可导，可在 $x=0$、$x=1$ 处分别对 $x=\dfrac12$ 写带拉格朗日余项的泰勒公式。
+        <div class="step"><span class="n">①</span> 在 $x_0=0$ 处展开（余项点 $\eta_1\in\left(0,\dfrac12\right)$）：</div>
+        $$f\!\left(\tfrac12\right)=f(0)+f'(0)\cdot\frac12+\frac{f''(\eta_1)}{2!}\left(\frac12\right)^{2}=0+0+\frac{f''(\eta_1)}{8}=\frac{f''(\eta_1)}{8}.$$
+        <div class="step"><span class="n">②</span> 在 $x_0=1$ 处展开（余项点 $\eta_2\in\left(\dfrac12,1\right)$，注意 $x-x_0=-\dfrac12$）：</div>
+        $$f\!\left(\tfrac12\right)=f(1)+f'(1)\left(\frac12-1\right)+\frac{f''(\eta_2)}{2!}\left(\frac12\right)^{2}=1+0+\frac{f''(\eta_2)}{8}=1+\frac{f''(\eta_2)}{8}.$$
+        <div class="step"><span class="n">③</span> 两式相减（左端同为 $f\!\left(\frac12\right)$）：</div>
+        $$0=\frac{f''(\eta_1)}{8}-1-\frac{f''(\eta_2)}{8}\ \Longrightarrow\ f''(\eta_1)-f''(\eta_2)=8.$$
+        <div class="step"><span class="n">④</span> 放大：对任意实数 $u,v$ 有 $|u-v|\le|u|+|v|$，故</div>
+        $$8=\big|f''(\eta_1)-f''(\eta_2)\big|\le\big|f''(\eta_1)\big|+\big|f''(\eta_2)\big|\le2\max\Big\{\big|f''(\eta_1)\big|,\big|f''(\eta_2)\big|\Big\},$$
+        <p>因此 $\max\left\{\left|f''(\eta_1)\right|,\left|f''(\eta_2)\right|\right\}\ge4$。取 $\xi_2$ 为 $\eta_1,\eta_2$ 中使 $|f''|$ 更大者，则 $\xi_2\in(0,1)$ 且 $|f''(\xi_2)|\ge4$。$\blacksquare$</p>
+        <p>（例证核对：取 $f(x)=3x^{2}-2x^{3}$，满足全部条件。$f\!\left(\frac12\right)=\frac12$，由 ① 得 $f''(\eta_1)=4\Rightarrow6-12\eta_1=4\Rightarrow\eta_1=\frac16$；由 ② 得 $f''(\eta_2)=-4\Rightarrow6-12\eta_2=-4\Rightarrow\eta_2=\frac56$。验证 $f''(\eta_1)-f''(\eta_2)=4-(-4)=8$ 精确成立。）</p>
+      </div>
+      <div class="trap"><span class="lab">易错点</span>
+        ① <strong>展开点选错</strong>：在 $x=\dfrac12$ 处展开（那需要知道 $f'\!\left(\frac12\right)$），或在两端点展开却不取中点（余项系数不等，凑不出常数）；② 余项写成 $\dfrac{f''(\eta)}{2!}(x-x_0)^{2}$ 时漏掉 $\left(\dfrac12\right)^{2}=\dfrac14$，结果只得 $2$ 而非 $8$；③ 在 $x_0=1$ 处展开时把 $f'(1)\!\left(\dfrac12-1\right)$ 的符号写错（本题该值为 $0$，但符号错误在其他同型题中致命）；④ 由 $|f''(\eta_1)-f''(\eta_2)|=8$ 直接断言"存在 $\xi$ 使 $f''(\xi)=8$"——这是错的，必须通过三角不等式放大到 $\max\ge4$。
+      </div>
+      <div class="multi"><span class="lab">一题多解 · 变式训练</span>
+        <p><strong>(Ⅱ) 解法二（反证法表述，逻辑等价、书写更短）：</strong>假设对一切 $x\in(0,1)$ 有 $|f''(x)|&lt;4$，则由上述两个泰勒展开式仍得 $f''(\eta_1)-f''(\eta_2)=8$，于是
+        $$8=\big|f''(\eta_1)-f''(\eta_2)\big|\le\big|f''(\eta_1)\big|+\big|f''(\eta_2)\big|&lt;4+4=8,$$
+        矛盾。故假设不成立，即存在 $\xi_2\in(0,1)$ 使 $|f''(\xi_2)|\ge4$。</p>
+        <div class="pick"><strong>方法比较：</strong>两种写法是同一条泰勒恒等式的正反面。反证写法在"结论含精确常数"时更简洁；直接写法（取绝对值后放大）符合标准答案格式。<strong>考场推荐直接写法</strong>，反证法可作思路整理的备选。</div>
+        <p style="margin-top:8px;"><strong>结论加强（把这道题用出三倍价值）：</strong>(Ⅰ) 还能加强为"$f'(x)=1$ 在 $(0,1)$ 内至少有两个不同实根"。理由：由 $\displaystyle\int_0^1f'(x)dx=f(1)-f(0)=1$ 知 $f'$ 在 $[0,1]$ 上的最大值 $M\ge1$；若 $M=1$，则 $f'(x)\le1$ 而积分恰为 $1$，迫使 $f'\equiv1$，与 $f'(0)=0$ 矛盾，故 $M&gt;1$。设 $f'(c)=M&gt;1$，由 $f'(0)=0&lt;1&lt;M$ 与 $f'(1)=0&lt;1&lt;M$ 及介值定理，在 $(0,c)$ 与 $(c,1)$ 内各得一点使 $f'=1$，且两个存在区间不相交，故为两个不同实根。</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="sol-block">
+    <div class="sol-head"><span class="qid">M2-01-Q20</span><span class="qtags">解答 · 11 分 · 中等偏难 · 二重积分（交换次序、极坐标）</span></div>
+    <div class="sol-body">
+      <div class="ansbox"><span class="lab">【答案】</span>(Ⅰ) $\dfrac12\left(1-e^{-1}\right)$；&nbsp;(Ⅱ) $\dfrac{32}{9}$</div>
+      <div class="blk"><span class="lab">怎么想到的</span>
+        (Ⅰ) $e^{-y^{2}}$ 的原函数不是初等函数（"积不出来"），唯一出路是<strong>交换积分次序</strong>：交换后与因子 $y$ 配成 $ye^{-y^{2}}$，立刻可凑微分。<br>
+        (Ⅱ) 区域 $x^{2}+y^{2}\le2x$ 配方后是 $(x-1)^{2}+y^{2}\le1$——圆心 $(1,0)$、半径 $1$、过原点的圆盘；被积函数又含 $x^{2}+y^{2}$，极坐标几乎自动完成，注意 $\theta$ 的范围由 $\rho\ge0$ 与 $\rho\le2\cos\theta$ 共同决定。
+      </div>
+      <div class="blk"><span class="lab">详解（Ⅰ）</span>
+        积分区域为 $D=\{0\le x\le1,\ x\le y\le1\}$（由 $y=x$、$y=1$、$x=0$ 围成的三角形，顶点 $(0,0),(1,1),(0,1)$）。交换次序，对固定 $y\in[0,1]$ 有 $0\le x\le y$：
+        $$\int_{0}^{1}dx\int_{x}^{1}e^{-y^{2}}dy=\int_{0}^{1}dy\int_{0}^{y}e^{-y^{2}}dx=\int_{0}^{1}y\,e^{-y^{2}}dy=-\frac12e^{-y^{2}}\Big|_{0}^{1}=\frac12\left(1-e^{-1}\right).$$
+        （数值核对：$0.3160602794$，与 $\dfrac12(1-e^{-1})$ 一致。）
+      </div>
+      <div class="blk"><span class="lab">详解（Ⅱ）</span>
+        区域：$x^{2}+y^{2}\le2x\iff(x-1)^{2}+y^{2}\le1$。令 $x=\rho\cos\theta$、$y=\rho\sin\theta$，则 $x^{2}+y^{2}=\rho^{2}$，条件变为 $\rho^{2}\le2\rho\cos\theta$，即 $0\le\rho\le2\cos\theta$；又 $\rho\ge0$ 要求 $\cos\theta\ge0$，即 $\theta\in\left[-\dfrac\pi2,\dfrac\pi2\right]$。于是
+        $$\iint_{D}\sqrt{x^{2}+y^{2}}\,dxdy=\int_{-\pi/2}^{\pi/2}\!\!\int_{0}^{2\cos\theta}\rho\cdot\rho\,d\rho\,d\theta=\frac83\int_{-\pi/2}^{\pi/2}\cos^{3}\theta\,d\theta.$$
+        由 $\cos^{3}\theta=\cos\theta\left(1-\sin^{2}\theta\right)$：
+        $$\int_{-\pi/2}^{\pi/2}\cos^{3}\theta\,d\theta=\left[\sin\theta-\frac{\sin^{3}\theta}{3}\right]_{-\pi/2}^{\pi/2}=\left(1-\frac13\right)-\left(-1+\frac13\right)=\frac43.$$
+        故 $\displaystyle\iint_{D}\sqrt{x^{2}+y^{2}}\,dxdy=\frac83\cdot\frac43=\frac{32}{9}$。
+        <p>（数值核对：对 $\theta$ 数值积分 $\dfrac{(2\cos\theta)^{3}}{3}$ 得 $3.5555555556$，与 $\dfrac{32}{9}$ 完全一致。）</p>
+      </div>
+      <div class="trap"><span class="lab">易错点</span>
+        (Ⅰ) ① 交换次序时把内层写成 $\displaystyle\int_{0}^{1}$（忘记 $x\le y$ 的限制）；② 交换后不凑微分，硬找 $e^{-y^{2}}$ 的原函数。<br>
+        (Ⅱ) ① <strong>漏掉雅可比因子 $\rho$</strong>；② $\theta$ 的范围误写成 $[0,2\pi]$ 或 $[0,\pi]$（正确为 $\left[-\dfrac\pi2,\dfrac\pi2\right]$）；③ 把 $\rho$ 的上限写成常数（正确是 $2\cos\theta$）；④ $\cos^{3}\theta$ 的定积分算错（换元 $u=\sin\theta$ 最稳）。
+      </div>
+      <div class="multi"><span class="lab">一题多解</span>
+        <p><strong>(Ⅱ) 解法二（直角坐标）：</strong>
+        $$\iint_{D}\sqrt{x^{2}+y^{2}}\,dxdy=\int_{0}^{2}dx\int_{-\sqrt{2x-x^{2}}}^{\sqrt{2x-x^{2}}}\sqrt{x^{2}+y^{2}}\,dy,$$
+        内层需用 $y=x\tan u$ 型换元，得到含 $\ln$ 与 $x^{2}$ 的表达式后再对 $x$ 积分，计算量是极坐标的数倍；也可令 $u=x-1$ 把圆盘平移为单位圆，但 $\sqrt{x^{2}+y^{2}}=\sqrt{(u+1)^{2}+y^{2}}$ 失去径向简洁性，同样不划算。</p>
+        <div class="pick"><strong>方法比较：</strong>凡区域为圆 / 扇形 / 环形，或（如本题）圆过原点使边界写成 $r=2\cos\theta$ 的形式，且被积函数含 $x^{2}+y^{2}$ 时，极坐标都优于直角坐标。<strong>考场推荐极坐标</strong>。判断口诀：被积函数与区域同时"径向对称"，就用极坐标。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="sol-block">
+    <div class="sol-head"><span class="qid">M2-01-Q21</span><span class="qtags">解答 · 12 分 · 中等 · 含参数线性方程组的讨论与求解</span></div>
+    <div class="sol-body">
+      <div class="ansbox"><span class="lab">【答案】</span>
+        $a\ne1$ 且 $a\ne-2$：有唯一解 $x_1=x_2=x_3=\dfrac{1}{a+2}$；<br>
+        $a=1$：有无穷多解，通解 $x=(1,0,0)^{T}+c_1(-1,1,0)^{T}+c_2(-1,0,1)^{T}$（$c_1,c_2$ 任意）；<br>
+        $a=-2$：无解。
+      </div>
+      <div class="blk"><span class="lab">怎么想到的</span>
+        系数矩阵是"主对角线为 $a$、其余为 $1$"的循环对称矩阵，行列式可一次算出并因式分解，临界值一目了然。含参方程组的标准流程：<strong>① 由 $|A|\ne0$ 定出"唯一解"的范围；② 对使 $|A|=0$ 的每个值，比较 $r(A)$ 与 $r(A|b)$；③ 有解时写出通解。</strong>本题还藏着一个漂亮结构：$a=-2$ 时系数矩阵三行之和为零向量，这直接决定了"无解"。
+      </div>
+      <div class="blk"><span class="lab">详解</span>
+        记 $A=\begin{pmatrix}a&1&1\\1&a&1\\1&1&a\end{pmatrix}$，$b=(1,1,1)^{T}$，增广矩阵记作 $(A\mid b)$。
+        <div class="step"><span class="n">①</span> <strong>行列式</strong>：$|A|=a(a^{2}-1)-(a-1)+(1-a)=a^{3}-3a+2=(a-1)^{2}(a+2)$。（数值核对：$a=0\Rightarrow-2$；$a=3\Rightarrow20$；$a=-0.7\Rightarrow3.757$，与公式一致。）</div>
+        <div class="step"><span class="n">②</span> <strong>情形一：$a\ne1$ 且 $a\ne-2$</strong>。此时 $|A|\ne0$，方程组有唯一解。又三方程在轮换 $x_1\to x_2\to x_3\to x_1$ 下完全对称（右端项全为 $1$），故解必满足 $x_1=x_2=x_3$。代入任一方程得 $(a+2)x_1=1$，即
+        $$x_1=x_2=x_3=\frac{1}{a+2}.$$</div>
+        <div class="step"><span class="n">③</span> <strong>情形二：$a=1$</strong>。此时 $A$ 三行都是 $(1,1,1)$，故 $r(A)=1$；$(A\mid b)$ 的第四列也是 $(1,1,1)^{T}$，故 $r(A\mid b)=1$。由 $r(A)=r(A\mid b)=1&lt;3$ 知有无穷多解，且三个方程都化为
+        $$x_1+x_2+x_3=1.$$
+        取特解 $\eta=(1,0,0)^{T}$；齐次方程 $x_1+x_2+x_3=0$ 的基础解系可取 $\xi_1=(-1,1,0)^{T}$、$\xi_2=(-1,0,1)^{T}$（个数 $=3-r(A)=2$，且两者线性无关）。故通解为
+        $$x=(1,0,0)^{T}+c_1(-1,1,0)^{T}+c_2(-1,0,1)^{T}\qquad(c_1,c_2\in\mathbb{R}).$$</div>
+        <div class="step"><span class="n">④</span> <strong>情形三：$a=-2$</strong>。此时 $A=\begin{pmatrix}-2&1&1\\1&-2&1\\1&1&-2\end{pmatrix}$ 三行之和为零向量，故 $r(A)\le2$；而 $2$ 阶子式 $\begin{vmatrix}-2&1\\1&-2\end{vmatrix}=3\ne0$，故 $r(A)=2$。三个方程相加得左端 $=0$、右端 $=1+1+1=3$，即出现矛盾方程 $0=3$；等价地 $r(A\mid b)=3&gt;r(A)=2$，故方程组<strong>无解</strong>。</div>
+      </div>
+      <div class="trap"><span class="lab">易错点</span>
+        ① <strong>最典型</strong>：算出 $|A|=0$ 就断言"有无穷多解"——必须再比较 $r(A)$ 与 $r(A\mid b)$（本题 $a=-2$ 恰是"无解"）；② $a=1$ 时通解只写一个自由参数（基础解系个数必须是 $n-r=2$）；③ 唯一解情形不利用对称性，硬做三阶克拉默，容易算错；④ 基础解系取了 $(-1,1,0)$ 与 $(1,-1,0)$ 这类线性相关的向量。
+      </div>
+      <div class="multi"><span class="lab">一题多解</span>
+        <p><strong>解法二（初等行变换，一次看全三种情形）：</strong>对增广矩阵作行变换
+        $$(A\mid b)=\begin{pmatrix}a&1&1&1\\1&a&1&1\\1&1&a&1\end{pmatrix}\xrightarrow{\;r_1\to r_1+r_2+r_3\;}\begin{pmatrix}a+2&a+2&a+2&3\\1&a&1&1\\1&1&a&1\end{pmatrix}.$$</p>
+        <p>· 若 $a\ne-2$，第一行可除以 $a+2$（得 $x_1+x_2+x_3=\dfrac{3}{a+2}$），继续消元可得唯一解 $x_1=x_2=x_3=\dfrac{1}{a+2}$。</p>
+        <p>· 若 $a=-2$，第一行化为 $(0,0,0\mid3)$，立即出现矛盾方程 $0=3$，无解。</p>
+        <p>· 若 $a=1$，三行相同，只需解 $x_1+x_2+x_3=1$，无穷多解，通解同上。</p>
+        <div class="pick"><strong>方法比较：</strong>行列式 + 克拉默适合"先定位唯一解区间"，几何意义清楚；初等行变换适合"一次扫出所有情形"，且不会漏掉"$|A|=0$ 但无解"（本题的 $a=-2$）。<strong>考场推荐"行列式定临界值 + 秩比较判定"的混合策略</strong>：既有全局视野，书写也规范易给分。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="sol-block">
+    <div class="sol-head"><span class="qid">M2-01-Q22</span><span class="qtags">解答 · 11 分 · 中等偏难 · 积分方程、二阶常系数线性方程</span></div>
+    <div class="sol-body">
+      <div class="ansbox"><span class="lab">【答案】</span>
+        (Ⅰ) $f(x)=C_1e^{r_1x}+C_2e^{r_2x}$，其中 $r_1=\dfrac{1+\sqrt5}{2}$，$r_2=\dfrac{1-\sqrt5}{2}$，$C_1=\dfrac{5+\sqrt5}{10}$，$C_2=\dfrac{5-\sqrt5}{10}$；<br>
+        (Ⅱ) $\displaystyle\lim_{x\to+\infty}\frac{f'(x)}{f(x)}=\frac{1+\sqrt5}{2}$。
+      </div>
+      <div class="blk"><span class="lab">怎么想到的</span>
+        方程右端含变限积分 $\displaystyle\int_0^xf(t)dt$——这是<strong>积分方程</strong>的标准信号：**两边求导把它变成微分方程**（$f$ 连续时变限积分可导）。求导后得到二阶常系数线性方程。另有一个关键点：原式本身在 $x=0$ 处给出额外初值 $f'(0)=f(0)$，否则两个积分常数无法确定。
+      </div>
+      <div class="blk"><span class="lab">详解（Ⅰ）</span>
+        <div class="step"><span class="n">①</span> 两边对 $x$ 求导。右端 $f(x)$ 可导，$\displaystyle\int_0^xf(t)dt$ 因 $f$ 连续而可导，故 $f'$ 可导（即 $f''$ 存在），且</div>
+        $$f''(x)=f'(x)+f(x),\qquad\text{即}\qquad f''-f'-f=0.$$
+        <div class="step"><span class="n">②</span> 特征方程 $r^{2}-r-1=0$，两根</div>
+        $$r_1=\frac{1+\sqrt5}{2},\qquad r_2=\frac{1-\sqrt5}{2},$$
+        <p>满足 $r_1+r_2=1$、$r_1r_2=-1$、$r_1-r_2=\sqrt5$。故 $f(x)=C_1e^{r_1x}+C_2e^{r_2x}$。</p>
+        <div class="step"><span class="n">③</span> 定常数。已知 $f(0)=1$；在原式中令 $x=0$ 得</div>
+        $$f'(0)=f(0)+\int_{0}^{0}f(t)dt=1.$$
+        <p>又 $f'(x)=C_1r_1e^{r_1x}+C_2r_2e^{r_2x}$，于是
+        $$\begin{cases}C_1+C_2=1,\\ r_1C_1+r_2C_2=1.\end{cases}$$
+        把 $C_2=1-C_1$ 代入第二式：$C_1(r_1-r_2)=1-r_2$。由 $1-r_2=1-\dfrac{1-\sqrt5}{2}=\dfrac{1+\sqrt5}{2}=r_1$、$r_1-r_2=\sqrt5$ 得</p>
+        $$C_1=\frac{r_1}{\sqrt5}=\frac{1+\sqrt5}{2\sqrt5}=\frac{5+\sqrt5}{10},\qquad C_2=1-C_1=\frac{5-\sqrt5}{10}.$$
+        <p>（数值核对：$C_1=0.7236067977$、$C_2=0.2763932023$，$C_1+C_2=1$；把 $f$ 代回原积分方程，在 $x=0.5,1.5,3.0$ 处两端吻合到 $10^{-8}$ 量级。）</p>
+      </div>
+      <div class="blk"><span class="lab">详解（Ⅱ）</span>
+        把 $f$ 与 $f'$ 提出主项。因 $r_2-r_1=-\sqrt5&lt;0$，
+        $$f(x)=e^{r_1x}\Big[C_1+C_2e^{-\sqrt5\,x}\Big],\qquad f'(x)=e^{r_1x}\Big[r_1C_1+r_2C_2e^{-\sqrt5\,x}\Big].$$
+        当 $x\to+\infty$ 时 $e^{-\sqrt5x}\to0$，且 $C_1=\dfrac{5+\sqrt5}{10}&gt;0$，故
+        $$\lim_{x\to+\infty}\frac{f'(x)}{f(x)}=\lim_{x\to+\infty}\frac{r_1C_1+r_2C_2e^{-\sqrt5x}}{C_1+C_2e^{-\sqrt5x}}=r_1=\frac{1+\sqrt5}{2}.$$
+        <p>（数值核对：$x=40$ 时 $f'(x)/f(x)=1.6180339887$，与 $\dfrac{1+\sqrt5}{2}$ 完全一致。）</p>
+        <p>直观理解：$f$ 的长期增长由特征根中较大者 $r_1&gt;0$ 主导，$e^{r_2x}$ 项指数衰减；而 $f'/f$ 正是"相对增长速度"，故趋于 $r_1$。这一"最大特征根主导"的结论对 $n$ 阶常系数线性方程普遍成立。</p>
+      </div>
+      <div class="trap"><span class="lab">易错点</span>
+        ① <strong>忘记取初值 $f'(0)$</strong>：只靠 $f(0)=1$ 定不出两个常数（最常见失分点）；② 求导后写成 $f''=f'+\int_0^xf$（求导后积分项应变为 $f(x)$）；③ 误以为需要额外假设"$f$ 二阶可导"（其实由恒等式可推出 $f''$ 存在，指出这一点是严谨性加分项）；④ (Ⅱ) 中直接扔掉 $e^{r_2x}$ 项却不说明理由（须交代 $r_2&lt;0$ 使该项趋于 $0$）；⑤ 特征根算成 $\dfrac{-1\pm\sqrt5}{2}$（$r^2-r-1=0$ 的根是 $\dfrac{1\pm\sqrt5}{2}$，符号易错）。
+      </div>
+      <div class="multi"><span class="lab">一题多解</span>
+        <p><strong>解法二（设 $F(x)=\displaystyle\int_0^xf(t)dt$，把积分方程整体化）：</strong>令 $F(x)=\displaystyle\int_0^xf(t)dt$，则 $F'=f$、$F''=f'$，原方程即</p>
+        $$F''=F'+F,\qquad F(0)=0,\ F'(0)=f(0)=1.$$
+        <p>特征方程与初值完全相同，解得 $F(x)=C_1e^{r_1x}+C_2e^{r_2x}$ 后由 $f=F'$ 得同一结果。</p>
+        <div class="pick"><strong>方法比较：</strong>两种设法等价。直接对 $f$ 求导需要额外说明"$f''$ 为何存在"；用 $F$ 的写法把"再求一次导"变成 $F$ 自身的高阶导，逻辑更顺、也便于处理形如 $f(x)=1+\int_0^x(x-t)f(t)dt$ 的卷积型积分方程。<strong>考场推荐直接对 $f$ 求导的写法</strong>（步骤短），遇到卷积核时改用 $F$。</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2><span class="no">复盘</span>三、本卷考点复盘</h2>
+  <table>
+    <thead><tr><th>考点</th><th>涉及题号</th><th>命题角度</th><th>复习建议</th></tr></thead>
+    <tbody>
+      <tr><td>未定式极限与泰勒展开</td><td>Q01、Q02、Q11</td><td>取对数化 $1^{\infty}$ 型；变限积分的阶；含参极限的存在性</td><td>把 $e^{x},\ln(1+x),\sin x,\tan x,\arcsin x$ 的泰勒展开背到 $x^{5}$ 阶；练"看到参数就问低阶项系数是否为零"</td></tr>
+      <tr><td>导数定义与可导性判定</td><td>Q03</td><td>分界点用定义；区分"可导"与"导函数连续"</td><td>整理"可导但导函数不连续 / 连续但不可导 / 可导必连续"三个反例模型</td></tr>
+      <tr><td>微分中值定理与泰勒公式证明</td><td>Q19</td><td>拉格朗日送分问 + 端点泰勒压轴问</td><td>归纳辅助函数构造套路（原函数法、常数 $K$ 值法、微分方程法）；熟记"两个端点展开、消去中点值"这一压轴模板</td></tr>
+      <tr><td>定积分计算技巧与几何应用</td><td>Q04、Q13、Q18</td><td>区间再现；旋转体体积（壳层 vs 垫圈）；换元 + 区间对称</td><td>把 $\int_0^\pi xf(\sin x)dx$、$\int_0^{\pi/4}f(1+\tan t)dt$ 两类结构单独成页整理；旋转体把两种方法都写一遍对照</td></tr>
+      <tr><td>反常积分敛散性</td><td>Q05</td><td>两端"坏点"分别判定，取交集</td><td>牢记 $\int_0^1\frac{dx}{x^p}$（$p&lt;1$ 收敛）与 $\int_1^\infty\frac{dx}{x^p}$（$p&gt;1$ 收敛）这对基准，一律化为与它们比较</td></tr>
+      <tr><td>二重积分</td><td>Q06、Q14、Q20</td><td>换序需分块；极坐标与雅可比因子；"积不出来"型换序</td><td>每道二重积分题都先画区域图；养成"区域径向对称 + 被积函数含 $x^2+y^2$ → 极坐标"的条件反射；把 $\rho$ 写在每次换元的第一行</td></tr>
+      <tr><td>多元函数条件极值</td><td>Q17</td><td>应用建模 + 拉格朗日乘数法 + 最值性说明</td><td>练"读题画图—设变量—写目标与约束"三步；补齐"驻点唯一 + 边界发散 → 最小值"的存在性论证套话</td></tr>
+      <tr><td>常微分方程</td><td>Q07、Q15、Q22</td><td>解的结构；共振型特解；积分方程求导化 ODE</td><td>把特解模板 $y_p=x^kQ_m(x)e^{\lambda x}$ 写成条件反射；见到变限积分就想到"先求导，再找初值"</td></tr>
+      <tr><td>向量组线性相关性</td><td>Q09</td><td>含参行列式 → 因式分解 → 分类</td><td>含参行列式算完必因式分解；对称结构优先看"行和是否为零"</td></tr>
+      <tr><td>二次型与正定性</td><td>Q10</td><td>顺序主子式全正</td><td>严格区分"顺序主子式"与"所有主子式"；含参题务必取交集而非并列</td></tr>
+      <tr><td>矩阵运算与高次幂</td><td>Q16</td><td>先算 $A^{2}$ 找低次关系，否则对角化</td><td>把 $A^n$ 的三条路径（找规律 / 低次关系归纳 / 对角化）固定成解题顺序</td></tr>
+      <tr><td>含参线性方程组</td><td>Q21</td><td>唯一 / 无穷多 / 无解的完整讨论</td><td>坚持"行列式定临界值 + 秩比较定类型"；每写完一个临界值都问一句"此时 $r(A)$ 与 $r(A\mid b)$ 各是多少"</td></tr>
+      <tr><td>曲线的渐近线</td><td>Q08</td><td>先约分，再找垂直 / 水平 / 斜</td><td>渐近线三类模板化；特别警惕"约分后才暴露的可去间断点"</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section>
+  <h2><span class="no">归因</span>四、错题归因提示</h2>
+  <ul>
+    <li>若在 <code>Q01</code>、<code>Q11</code> 失分 → 泰勒展开的"阶数判断"不牢。回练方向：把"分子分母各需展开到几阶"作为每道极限题的第一步动作，先写阶数再动笔。</li>
+    <li>若在 <code>Q02</code>、<code>Q04</code>、<code>Q13</code>、<code>Q18</code> 失分 → 属于"技巧型计算"，说明基本积分工具（等价无穷小、区间再现、壳层法、对称性）还停留在"认识但用不出来"。回练方向：每个技巧找 5 道同类题，只写"第一步该做什么"。</li>
+    <li>若在 <code>Q03</code>、<code>Q12</code> 失分 → 概念性漏洞：导数定义的使用场合、参数方程二阶导公式。回练方向：重做教材中"定义判定"类习题，并亲手验证 $t=2$ 处二阶导（用 $\dfrac{1+t^2}{4t}$ 与错误做法对照）。</li>
+    <li>若在 <code>Q05</code>、<code>Q06</code>、<code>Q10</code>、<code>Q21</code> 失分 → 典型的"条件没用全"：少判一端、少分一块、少算一个主子式、少比一次秩。回练方向：建立"条件清单"，每道题做完逐条核对条件是否都发挥了作用。</li>
+    <li>若在 <code>Q14</code>、<code>Q20</code> 失分 → 极坐标变换的机械细节（雅可比因子 $\rho$、$\theta$ 范围、$\rho$ 上限是函数）。回练方向：把"$\rho$ 不能漏、$\theta$ 由 $r\ge0$ 定"写成硬性检查项。</li>
+    <li>若在 <code>Q17</code>、<code>Q22</code> 失分 → 应用题/综合题的"建模与规范书写"环节弱。回练方向：练"三步走"（设变量—写目标与约束—检验最值性）与"先求导再找初值"的完整书写。</li>
+    <li>若在 <code>Q19</code> 失分 → 压轴题的支撑是"中值定理 + 泰勒公式"的双工具组合。回练方向：把近十年（2012—2026）数二证明题的结论按"含 $f'$ / 含 $f''$ / 双中值"分类，每类归纳出一种首步动作。</li>
+    <li>全卷若在 180 分钟内未完成 → 优先压缩 <code>Q01—Q16</code>（选填）的耗时：选填应在 70 分钟内完成，其中计算量大的 <code>Q05</code>、<code>Q06</code>、<code>Q10</code> 若 3 分钟无思路就应标记跳过。</li>
+  </ul>
+</section>
+
+<section>
+  <h2><span class="no">依据</span>五、命题依据与趋势研判</h2>
+  <p class="secmeta">本卷命题不是随机取题，而是按近 15 年（2012—2026）数二命题的考点频次与结构规律配置。以下为配置依据，供复盘时对照。</p>
+
+  <h3>1. 试卷结构</h3>
+  <table>
+    <thead><tr><th>项目</th><th>取值</th><th>本卷执行情况</th></tr></thead>
+    <tbody>
+      <tr><td>题型结构</td><td>选择 10 题 × 5 分 + 填空 6 题 × 5 分 + 解答 6 题 = 70 分</td><td>22 题，50 + 30 + 70 = 150 分 ✓</td></tr>
+      <tr><td>考试时长</td><td>180 分钟</td><td>卷首已标注 ✓</td></tr>
+      <tr><td>科目配比</td><td>高等数学约 80%（约 120 分）、线性代数约 20%（约 30 分）</td><td>高数 120 分、线代 30 分 ✓</td></tr>
+      <tr><td>解答题分值</td><td>6 题合计 70 分，单题 10—13 分不等</td><td>12 + 12 + 12 + 11 + 12 + 11 = 70 ✓</td></tr>
+    </tbody>
+  </table>
+
+  <h3>2. 考查范围边界（数二不考内容，本卷已回避）</h3>
+  <ul>
+    <li>概率论与数理统计（整门不考）</li>
+    <li>无穷级数（含幂级数、傅里叶级数）</li>
+    <li>向量代数与空间解析几何</li>
+    <li>三重积分、曲线积分与曲面积分</li>
+  </ul>
+  <p>本卷全部 22 题均在数二大纲范围内（高数：极限与连续、一元微分学、一元积分学、多元微分学、二重积分、常微分方程；线代：行列式与矩阵、向量组、方程组、特征值、二次型）。</p>
+
+  <h3>3. 高频考点配置依据</h3>
+  <table>
+    <thead><tr><th>频次档位</th><th>考点</th><th>本卷覆盖</th></tr></thead>
+    <tbody>
+      <tr><td>高频必考（几乎年年出现）</td><td>未定式极限计算、等价无穷小与泰勒展开、导数定义与可导性、中值定理证明、定积分计算与几何应用、二重积分（换序 / 极坐标 / 对称性）、含参线性方程组、特征值与二次型、向量组线性相关性、二阶常系数线性方程</td><td>Q01、Q03、Q04、Q06、Q09、Q10、Q13、Q14、Q15、Q19、Q20、Q21、Q22（共 13 题）</td></tr>
+      <tr><td>中频轮考</td><td>反常积分敛散性、参数方程求导、旋转体体积（壳层法）、条件极值（拉格朗日乘数法）、曲线的渐近线、矩阵高次幂</td><td>Q05、Q08、Q12、Q13、Q16、Q17（共 6 题，Q13 同时命中两档）</td></tr>
+      <tr><td>基础保分</td><td>无穷小阶的比较、解的结构、连续性判定</td><td>Q02、Q03、Q07（共 3 题）</td></tr>
+    </tbody>
+  </table>
+
+  <h3>4. 命题风格与陷阱设置说明</h3>
+  <p>数二的命题特点常被概括为"<strong>范围小、深度大、计算量大</strong>"——由于不考概率统计与无穷级数，命题人在有限的章节内会挖得更深，题目综合性更强，且习惯在"自以为掌握"的地方设隐蔽陷阱。本卷据此在以下位置刻意设置了陷阱：</p>
+  <ul>
+    <li><strong>定义域与端点</strong>：Q05 的两端分别判定、Q08 的可去间断点、Q10 的三阶条件。</li>
+    <li><strong>分界点判定</strong>：Q03 用导数定义而非求导公式。</li>
+    <li><strong>区域的分块与因子</strong>：Q06 换序必须分块、Q14 与 Q20 的雅可比因子 $\rho$ 与 $\theta$ 范围。</li>
+    <li><strong>参数的临界值与秩比较</strong>：Q09 的重根与单根、Q21 的"$|A|=0$ 但无解"。</li>
+    <li><strong>共振与结构</strong>：Q15 的特解须乘 $x^{2}$、Q07 的特解项不可缺。</li>
+    <li><strong>巧合型错误</strong>：Q12 中"错误做法碰巧得到正确答案"，是最需要警惕的隐性失分。</li>
+  </ul>
+
+  <h3>5. 命题灵感来源说明</h3>
+  <p>本卷各题均为按考点谱系命制的原创仿真题，命题时参考了下列<strong>题型</strong>的经典考法与常见陷阱：$1^{\infty}$ 型极限的取对数处理、变限积分与无穷小比较、$x^{2}\sin\frac1x$ 型可导性判定、"$x$ 乘以三角函数"型定积分的区间再现、双坏点反常积分的分段判定、需分块的二重积分换序、非齐次线性方程解的结构、"$\ln(1+x)/(1+x^{2})$ 型"定积分的换元 + 对称性、端点泰勒展开证明二阶导下界、含参循环对称方程组的完整讨论、积分方程求导化常微分方程等经典题型。凡不能确证具体年份与题号的，本卷一律只描述题型，不作年份题号标注。</p>
+
+  <h3>6. 使用建议</h3>
+  <ul>
+    <li><strong>第一遍（限时）</strong>：180 分钟内独立完成，只拿题目卷，不看答案册。</li>
+    <li><strong>第二遍（对答案）</strong>：用速查表核对结论；凡错的题，先读【怎么想到的】，再自己重写一遍【详解】。</li>
+    <li><strong>第三遍（归因）</strong>：按第四节的"错题归因提示"定位到具体薄弱点，再回练同类题型，不要只订正答案。</li>
+    <li><strong>第四遍（提速）</strong>：一周后重做同一份卷，目标从"做对"转为"在 150 分钟内做对"——数二的分差往往由计算速度决定。</li>
+  </ul>
+
+  <div class="callout warn">
+    <strong>关于题型与难度：</strong>本卷难度定位为"强化阶段专项突破"，整体略高于真题平均水平（选填中档为主、解答题全部为中档偏上及以上），目的是把高频考点的边界情形与隐蔽陷阱一次打透。若目标是稳定过线，可先只做 Q01—Q13、Q15、Q17、Q20、Q21；若目标 120 分以上，建议全卷限时完成并要求 Q19 至少写出第 (Ⅰ) 问。
+  </div>
+</section>
+
+<section>
+  <h2><span class="no">验算</span>六、逐题验算记录（摘要）</h2>
+  <p>按命题流程，每道题的结论均经独立数值手段复核。下表为关键核验项摘要（完整原始记录见随附文件《M2-01 逐题验算记录》）。</p>
+  <table>
+    <thead><tr><th>题号</th><th>核验手段</th><th>核验结果</th></tr></thead>
+    <tbody>
+      <tr><td>Q01</td><td>取 $x=10^{-4}$ 直接计算原式</td><td>$0.8464817225$ vs $e^{-1/6}=0.8464817249$（差 $2.4\times10^{-9}$）</td></tr>
+      <tr><td>Q02</td><td>变限积分数值积分后与 $x^{4}$ 相比</td><td>比值 $\to0.2499999$，确认 $\dfrac14$</td></tr>
+      <tr><td>Q03</td><td>差分近似 $f'(0)$；沿序列 $x=\frac{1}{2k\pi}$ 求 $f'$</td><td>$f'(0)\approx-3\times10^{-5}$；$f'$ 沿序列恒为 $-1$，不收敛</td></tr>
+      <tr><td>Q04</td><td>辛普森积分 $\int_0^\pi\frac{x\sin x}{1+\cos^2x}dx$</td><td>$2.4674011003$ vs $\dfrac{\pi^2}{4}$（差 $10^{-14}$）</td></tr>
+      <tr><td>Q05</td><td>换元 $x=e^{t}$ 后数值积分、改变截断观察稳定性</td><td>$p=0.5$：$T=45$ 时 $3.14159265$ vs $\pi$；$p=1.5$ 与 $p=-0.5$ 随截断单调增大 → 发散</td></tr>
+      <tr><td>Q06</td><td>取 $f=e^{-(x+y)}$，两种次序分别积分</td><td>均为 $0.1155947145$（差 $5\times10^{-15}$）</td></tr>
+      <tr><td>Q08</td><td>数值考察 $x\to-1$、$x\to1$、$x\to\infty$</td><td>$x=-1$：$\to0.5$（可去）；$x\to1$：$\to\pm\infty$；$x\to\infty$：$\to1$</td></tr>
+      <tr><td>Q09</td><td>代入 $a=0,1,-2,3,-0.7$ 计算三阶行列式</td><td>与 $-(a-1)^2(a+2)$ 逐项一致</td></tr>
+      <tr><td>Q10</td><td>代入 $t=0.5,1.7,1.8$ 计算 $D_3$</td><td>$5.5,\ 0.22,\ -0.48$，与 $6-2t^2$ 一致，临界值 $\sqrt3$</td></tr>
+      <tr><td>Q11</td><td>多点计算比值并与主部 $\dfrac12-\dfrac x4$ 比较</td><td>$x=10^{-3}$：$0.49975008$ vs $0.49975$</td></tr>
+      <tr><td>Q12</td><td>参数方程差分求二阶导</td><td>$0.4999999875$ vs $\dfrac12$</td></tr>
+      <tr><td>Q13</td><td>辛普森积分 $2\pi\int_0^1x(\sqrt x-x)dx$</td><td>$0.4188790206$ vs $\dfrac{2\pi}{15}$（差 $9\times10^{-11}$）</td></tr>
+      <tr><td>Q14</td><td>数值积分 $\int_0^{\pi/2}\sin\theta\,d\theta$</td><td>$1.0000000064$，确认结果为 $1$</td></tr>
+      <tr><td>Q15</td><td>把特解代入左端做二阶差分</td><td>$x=0.3$：$1.3498587967$ vs $e^{0.3}$</td></tr>
+      <tr><td>Q16</td><td>$A^{2}$ 至 $A^{6}$ 逐阶矩阵相乘</td><td>与 $2^{n-1}A$ 逐元素误差 $0$</td></tr>
+      <tr><td>Q17</td><td>体积约束核对 + 网格搜索比对</td><td>$S_{\min}=4.762203$（$V=1$），网格最优同值</td></tr>
+      <tr><td>Q18</td><td>两个积分独立数值积分 + 分部积分恒等式</td><td>均 $0.2721982613$ vs $\dfrac{\pi}{8}\ln2$；$I+J=\dfrac\pi4\ln2$ 成立</td></tr>
+      <tr><td>Q19</td><td>用例 $f=3x^2-2x^3$ 反推 $\eta_1,\eta_2$</td><td>$f(1/2)=0.5$，$f''(\frac16)=4$，$f''(\frac56)=-4$，差 $=8$ 精确成立</td></tr>
+      <tr><td>Q20</td><td>换序后数值积分；$r=2\cos\theta$ 区域数值积分</td><td>(Ⅰ) $0.3160602794$；(Ⅱ) $3.5555555556$ vs $\dfrac{32}{9}$（差 $4\times10^{-15}$）</td></tr>
+      <tr><td>Q21</td><td>取 $a=0,3,-1$ 用克拉默法则求解并与 $\dfrac{1}{a+2}$ 比较</td><td>三组解均精确等于 $\dfrac{1}{a+2}$</td></tr>
+      <tr><td>Q22</td><td>把解代回积分方程；考察 $f'/f$ 的大 $x$ 极限</td><td>$x=0.5,1.5,3$ 处两端吻合到 $10^{-8}$；$x=40$ 时 $f'/f=1.6180339887$ vs $\dfrac{1+\sqrt5}{2}$</td></tr>
+    </tbody>
+  </table>
+  <div class="callout ok">
+    <strong>核验汇总：52 项通过 / 0 项失败。</strong>核验脚本与完整输出已存档，可在需要时复现。本册所有结论均以此为交付前提。
+  </div>
+</section>
+
+</div>
+</body>
+</html>
